@@ -3,6 +3,7 @@ import articleBudget from "@/public/images/article-budget.jpg";
 import articleCroisiere from "@/public/images/article-croisiere.jpg";
 import articleEurope from "@/public/images/article-europe.jpg";
 import articleNoces from "@/public/images/article-noces.jpg";
+import articlePolynesie from "@/public/images/article-polynesie.jpg";
 import articleSeychelles from "@/public/images/article-seychelles.jpg";
 import articleSoleilHiver from "@/public/images/article-soleil-hiver.jpg";
 import articleTrain from "@/public/images/article-train.jpg";
@@ -54,6 +55,106 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  {
+    slug: "quand-partir-en-polynesie",
+    title: "Quand partir en Polynésie ? Le guide saison par saison",
+    excerpt:
+      "Saison sèche ou saison chaude, baleines, Heiva, plongée dans les Tuamotu : à quel moment partir à Tahiti, Moorea ou Bora Bora selon votre voyage.",
+    date: "2026-11-30",
+    author: siteConfig.advisor,
+    category: "Séjours",
+    image: articlePolynesie,
+    imageAlt:
+      "Les baies d'Opunohu et de Cook vues du belvédère, sur l'île de Moorea, en Polynésie française",
+    readingTime: "5 min",
+    destinations: ["polynesie-francaise"],
+    content: [
+      {
+        type: "p",
+        text: "La Polynésie française se visite toute l'année : il y fait chaud douze mois sur douze et l'eau du lagon ne descend presque jamais sous 25 °C. Mais l'archipel connaît deux saisons bien marquées, et certains moments forts (les baleines, le Heiva, les grandes plongées) n'ont lieu qu'à une période précise. Le voyage étant long et le budget important, mieux vaut choisir ses dates en connaissance de cause. Voici notre guide saison par saison.",
+      },
+      {
+        type: "h2",
+        text: "De mai à octobre : la saison sèche, la plus agréable",
+      },
+      {
+        type: "p",
+        text: "C'est l'hiver austral, et la période la plus demandée. Il fait entre 24 et 28 °C, l'air est moins humide, les pluies sont rares et les alizés rafraîchissent les journées. Le ciel est souvent dégagé, idéal pour les photos de lagon et les randonnées sur Moorea ou Tahiti. Seul bémol : le maraamu, un vent frais du sud-est qui souffle par épisodes de juin à août et peut agiter la mer pendant quelques jours. C'est aussi la haute saison, surtout en juillet et en août : les bungalows sur pilotis et les vols inter-îles se réservent tôt.",
+      },
+      {
+        type: "h2",
+        text: "De novembre à avril : la saison chaude et humide",
+      },
+      {
+        type: "p",
+        text: "C'est l'été austral. Il fait plus chaud (souvent 30 °C), l'air est lourd et les averses sont plus fréquentes, en général fortes mais courtes, suivies de belles éclaircies. La végétation est très verte et la mer est à son plus chaud. Les cyclones sont rares dans les îles de la Société, mais le risque existe surtout de décembre à mars, et davantage certaines années. En échange, les îles sont plus calmes et les hôtels proposent plus souvent des offres. Novembre et avril sont de bons compromis : la météo y est encore très correcte.",
+      },
+      {
+        type: "h2",
+        text: "Les moments à ne pas manquer",
+      },
+      {
+        type: "ul",
+        items: [
+          "Les baleines à bosse, de juillet à octobre environ : elles viennent mettre bas autour de Tahiti, de Moorea et surtout de Rurutu, aux îles Australes. Les sorties en mer pour les observer sont encadrées.",
+          "Le Heiva i Tahiti, en juillet : le grand festival de danse, de chant et de sports traditionnels, à Papeete. Un vrai moment de culture polynésienne.",
+          "Les mérous de Fakarava, en juin et juillet : à la passe sud, des milliers de mérous se rassemblent pour se reproduire, suivis par des centaines de requins gris. Une plongée unique au monde, pour plongeurs confirmés.",
+          "Les requins-marteaux de Rangiroa, plutôt de décembre à mars : une bonne raison de partir pendant la saison chaude si vous plongez.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Quelle période pour quel voyage ?",
+      },
+      {
+        type: "ul",
+        items: [
+          "Voyage de noces : de mai à octobre pour la météo la plus sûre, ou en novembre pour plus de calme. Les mariés de l'été peuvent aussi partir quelques mois plus tard : le lagon les attendra.",
+          "En famille : juillet et août tombent en pleine saison sèche, mais ce sont aussi les dates les plus chères. Réservez dès l'automne précédent.",
+          "Plongée : toute l'année, avec un pic d'intérêt en juin-juillet à Fakarava et de décembre à mars à Rangiroa.",
+          "Petit budget (relatif) : la saison chaude, hors fêtes de fin d'année, offre plus de choix et de meilleurs tarifs.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Nos conseils avant de réserver",
+      },
+      {
+        type: "ul",
+        items: [
+          "Prévoyez au moins douze jours sur place : le vol depuis la France dure une vingtaine d'heures avec l'escale, et le décalage horaire est de onze à douze heures.",
+          "Si l'escale se fait aux États-Unis, demandez l'ESTA, même sans sortir de l'aéroport.",
+          "Combinez deux ou trois îles, pas plus : chaque vol inter-îles prend une demi-journée.",
+          "Gardez une nuit à Tahiti avant le vol retour : les vols inter-îles peuvent être décalés.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Vous hésitez sur la période, les îles ou le bon ordre des étapes ? Nous partons de vos dates et de vos envies pour construire un combiné d'îles qui tombe au bon moment. Parlons-en, sans engagement.",
+        link: {
+          href: "/destinations/polynesie-francaise",
+          label: "Voir notre page Polynésie française",
+        },
+      },
+    ],
+    faq: [
+      {
+        question: "Quelle est la meilleure période pour partir en Polynésie ?",
+        answer:
+          "De mai à octobre, pendant la saison sèche : il fait entre 24 et 28 °C, il pleut peu et l'air est moins humide. Novembre et avril sont de bons compromis, plus calmes.",
+      },
+      {
+        question: "Quand voir les baleines en Polynésie ?",
+        answer:
+          "De juillet à octobre environ, autour de Tahiti, de Moorea et surtout de Rurutu, aux îles Australes.",
+      },
+      {
+        question: "Peut-on partir en Polynésie pendant la saison des pluies ?",
+        answer:
+          "Oui. De novembre à avril, il fait plus chaud et les averses sont plus fréquentes, mais elles sont souvent courtes. Les îles sont plus calmes et les tarifs souvent plus doux, hors fêtes de fin d'année.",
+      },
+    ],
+  },
   {
     slug: "plus-beaux-voyages-en-train",
     title: "Les plus beaux voyages en train : 6 itinéraires",

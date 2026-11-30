@@ -313,6 +313,14 @@ export const photoCredits: PhotoCredit[] = [
       "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
   },
   {
+    usage: "Article : Quand partir en Polynésie",
+    author: "Michael R Perry",
+    license: "CC BY 2.0",
+    licenseUrl: CC_BY_2,
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Opunohu_Bay_and_Cook%27s_Bay_Seen_From_Belvedere_Lookout_in_Moorea_(6597138321).jpg",
+  },
+  {
     usage: "Galerie : Serengeti",
     author: "Mario Falcetti",
     license: "CC BY 4.0",
