@@ -71,7 +71,7 @@ export const articles: Article[] = [
     content: [
       {
         type: "p",
-        text: "La Polynésie française se visite toute l'année : il y fait chaud douze mois sur douze et l'eau du lagon ne descend presque jamais sous 25 °C. Mais l'archipel connaît deux saisons bien marquées, et certains moments forts (les baleines, le Heiva, les grandes plongées) n'ont lieu qu'à une période précise. Le voyage étant long et le budget important, mieux vaut choisir ses dates en connaissance de cause. Voici notre guide saison par saison.",
+        text: "La Polynésie française se visite toute l'année : il y fait chaud douze mois sur douze et l'eau du lagon reste chaude toute l'année. Mais l'archipel connaît deux saisons bien marquées, et certains moments forts (les baleines, le Heiva, les grandes plongées) n'ont lieu qu'à une période précise. Le voyage étant long et le budget important, mieux vaut choisir ses dates en connaissance de cause. Voici notre guide saison par saison.",
       },
       {
         type: "h2",
@@ -87,7 +87,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "C'est l'été austral. Il fait plus chaud (souvent 30 °C), l'air est lourd et les averses sont plus fréquentes, en général fortes mais courtes, suivies de belles éclaircies. La végétation est très verte et la mer est à son plus chaud. Les cyclones sont rares dans les îles de la Société, mais le risque existe surtout de décembre à mars, et davantage certaines années. En échange, les îles sont plus calmes et les hôtels proposent plus souvent des offres. Novembre et avril sont de bons compromis : la météo y est encore très correcte.",
+        text: "C'est l'été austral. Il fait plus chaud (souvent autour de 30 °C), l'air est lourd et les averses sont plus fréquentes, en général fortes mais courtes, suivies de belles éclaircies. La végétation est très verte et la mer est à son plus chaud. Les cyclones sont rares dans les îles de la Société : le risque, faible, se concentre de décembre à mars et varie selon les années. En contrepartie, les îles sont plus calmes et les hôtels font plus souvent des promotions. Novembre et avril sont de bons compromis : la météo y est encore très correcte.",
       },
       {
         type: "h2",
@@ -109,10 +109,10 @@ export const articles: Article[] = [
       {
         type: "ul",
         items: [
-          "Voyage de noces : de mai à octobre pour la météo la plus sûre, ou en novembre pour plus de calme. Les mariés de l'été peuvent aussi partir quelques mois plus tard : le lagon les attendra.",
+          "Voyage de noces : de mai à octobre pour la météo la plus sûre, ou en novembre pour plus de calme. Un mariage en été tombe bien : c'est la pleine saison sèche, à réserver tôt.",
           "En famille : juillet et août tombent en pleine saison sèche, mais ce sont aussi les dates les plus chères. Réservez dès l'automne précédent.",
-          "Plongée : toute l'année, avec un pic d'intérêt en juin-juillet à Fakarava et de décembre à mars à Rangiroa.",
-          "Petit budget (relatif) : la saison chaude, hors fêtes de fin d'année, offre plus de choix et de meilleurs tarifs.",
+          "Plongée : toute l'année, avec deux temps forts : juin-juillet à Fakarava, de décembre à mars à Rangiroa.",
+          "Budget plus serré : la saison chaude, hors fêtes de fin d'année, offre plus de choix et de meilleurs tarifs.",
         ],
       },
       {
