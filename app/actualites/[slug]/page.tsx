@@ -8,6 +8,7 @@ import { articles, getArticle, type ArticleBlock } from "@/lib/articles";
 import { FaqList } from "@/components/faq-list";
 import { allDestinations } from "@/lib/destinations";
 import { siteConfig, siteUrl } from "@/lib/site";
+import { nbsp } from "@/lib/utils";
 
 type Params = { slug: string };
 
@@ -51,7 +52,7 @@ function Block({ block }: { block: ArticleBlock }) {
     case "h2":
       return (
         <h2 className="mt-12 mb-4 font-serif text-2xl font-bold text-gray-900 md:text-3xl">
-          {block.text}
+          {nbsp(block.text)}
         </h2>
       );
     case "ul":
@@ -60,13 +61,13 @@ function Block({ block }: { block: ArticleBlock }) {
           {block.items.map((item, i) => (
             <li key={i}>
               {typeof item === "string" ? (
-                item
+                nbsp(item)
               ) : (
                 <Link
                   href={item.href}
                   className="text-primary underline underline-offset-4"
                 >
-                  {item.text}
+                  {nbsp(item.text)}
                 </Link>
               )}
             </li>
@@ -76,7 +77,7 @@ function Block({ block }: { block: ArticleBlock }) {
     default:
       return (
         <p className="mt-6 text-lg leading-relaxed text-gray-700">
-          {block.text}
+          {nbsp(block.text)}
           {block.link && (
             <>
               {" "}
@@ -190,12 +191,14 @@ export default async function ArticlePage({
         <div className="absolute inset-0 bg-black/45" />
         <div className="absolute inset-0 flex items-end">
           <div className="container mx-auto px-4 pb-10 text-white md:pb-14">
-            <span className="bg-primary mb-4 inline-block rounded-full px-3 py-1 text-xs font-semibold">
-              {article.category}
-            </span>
-            <h1 className="max-w-3xl font-serif text-3xl font-bold md:text-5xl">
-              {article.title}
-            </h1>
+            <div className="mx-auto max-w-3xl">
+              <span className="bg-primary mb-4 inline-block rounded-full px-3 py-1 text-xs font-semibold">
+                {article.category}
+              </span>
+              <h1 className="font-serif text-3xl font-bold md:text-5xl">
+                {nbsp(article.title)}
+              </h1>
+            </div>
           </div>
         </div>
       </div>
