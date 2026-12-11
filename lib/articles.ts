@@ -2,6 +2,7 @@ import { siteConfig } from "@/lib/site";
 import articleBudget from "@/public/images/article-budget.jpg";
 import articleCroisiere from "@/public/images/article-croisiere.jpg";
 import articleEurope from "@/public/images/article-europe.jpg";
+import articleJapon from "@/public/images/article-japon.jpg";
 import articleNoces from "@/public/images/article-noces.jpg";
 import articlePolynesie from "@/public/images/article-polynesie.jpg";
 import articleSeychelles from "@/public/images/article-seychelles.jpg";
@@ -11,7 +12,10 @@ import destThailande from "@/public/images/dest-thailande.jpg";
 import type { StaticImageData } from "next/image";
 import { allDestinations } from "@/lib/destinations";
 import { formatEuros } from "@/lib/utils";
-import { getDestinationContent } from "@/lib/destination-content";
+import {
+  destinationContent,
+  getDestinationContent,
+} from "@/lib/destination-content";
 
 // Budgets come from the destination pages, so the article never drifts from them.
 const lowestBudget = Math.min(
@@ -19,6 +23,8 @@ const lowestBudget = Math.min(
     (d) => getDestinationContent(d.slug)?.budgetFrom ?? Infinity,
   ),
 );
+const japonBudget = `${formatEuros(destinationContent.japon.budgetFrom)}\u00a0€`;
+
 const destinationBudgets = allDestinations.flatMap((d) => {
   const content = getDestinationContent(d.slug);
   return content
@@ -55,6 +61,132 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  {
+    slug: "quand-partir-au-japon",
+    title: "Quand partir au Japon ? Le guide saison par saison",
+    excerpt:
+      "Cerisiers au printemps, érables rouges à l'automne, neige et onsen en hiver : à quel moment partir au Japon selon votre voyage, et les dates à éviter.",
+    date: "2026-12-11",
+    author: siteConfig.advisor,
+    category: "Circuits",
+    image: articleJapon,
+    imageAlt:
+      "La pagode rouge de Chureito et le mont Fuji au début de l'automne, au-dessus de la ville de Fujiyoshida, au Japon",
+    readingTime: "7 min",
+    destinations: ["japon"],
+    content: [
+      {
+        type: "p",
+        text: "Le Japon se visite toute l'année, et chaque saison y a son charme. Mais le pays a quatre saisons bien marquées, et ses deux moments les plus célèbres, les cerisiers en fleurs et les érables rouges de l'automne, ne durent que quelques semaines. L'archipel s'étire aussi sur près de 3 000 kilomètres, de la neige d'Hokkaido aux plages d'Okinawa : il ne fait pas le même temps partout au même moment. Voici notre guide saison par saison pour bien choisir vos dates.",
+      },
+      {
+        type: "h2",
+        text: "De fin mars à mai : le printemps et les cerisiers",
+      },
+      {
+        type: "p",
+        text: "C'est la saison la plus connue. À Tokyo et à Kyoto, les cerisiers fleurissent en général de fin mars à début avril, et la pleine floraison ne dure qu'une semaine environ. Les dates changent chaque année : les prévisions paraissent en début d'année et se précisent jusqu'au dernier moment. Plus tard dans la saison, la floraison remonte vers le nord : en avril dans les Alpes japonaises et le nord de Honshu, début mai à Hokkaido. Il fait doux, souvent entre 15 et 23 °C en journée. C'est aussi la période la plus demandée et la plus chère : hôtels et ryokans se réservent très tôt, souvent dès l'automne précédent. Mai est un excellent choix : le temps est agréable, la nature très verte et l'affluence plus faible, une fois la Golden Week passée.",
+      },
+      {
+        type: "h2",
+        text: "De juin à mi-juillet : la saison des pluies",
+      },
+      {
+        type: "p",
+        text: "C'est le tsuyu, la saison des pluies, qui touche la plus grande partie du pays (à Okinawa, elle a lieu plus tôt, en mai et en juin). Il ne pleut pas sans arrêt, mais le ciel est souvent gris et l'air humide. Les visites restent tout à fait possibles, les sites sont moins fréquentés, et c'est le moment des hortensias, superbes à Kamakura ou à Hakone. Hokkaido échappe en grande partie à cette saison des pluies : juin et juillet y comptent parmi les plus beaux mois.",
+      },
+      {
+        type: "h2",
+        text: "De mi-juillet à septembre : l'été chaud et les typhons",
+      },
+      {
+        type: "p",
+        text: "L'été japonais est chaud et très humide : il fait souvent plus de 32 °C à Tokyo, à Kyoto et à Osaka, et les nuits restent chaudes. Visiter des temples en pleine journée devient éprouvant. L'été a pourtant ses atouts : les matsuri, ces fêtes de quartier où l'on sort en yukata, les grands feux d'artifice, le Gion Matsuri qui anime Kyoto tout le mois de juillet, et l'ascension du mont Fuji, ouverte de début juillet à début septembre. Pour fuir la chaleur, Hokkaido et les Alpes japonaises sont plus fraîches. La saison des typhons va de juin à octobre, avec un pic en août et en septembre. Ils touchent surtout Okinawa, Kyushu et la côte Pacifique, et peuvent bloquer trains et vols pendant un jour ou deux.",
+      },
+      {
+        type: "h2",
+        text: "D'octobre à début décembre : l'automne, l'autre grande saison",
+      },
+      {
+        type: "p",
+        text: "Avec le printemps, l'automne est la plus belle saison pour un premier voyage. La chaleur retombe, le ciel est souvent dégagé et il fait doux. Les érables et les ginkgos se colorent d'abord au nord et en montagne : dès fin septembre à Hokkaido, en octobre et début novembre à Nikko et dans les Alpes japonaises, puis de mi-novembre à début décembre à Tokyo et à Kyoto. Les jardins et les temples de Kyoto sont alors magnifiques, mais aussi très fréquentés : comme au printemps, il faut réserver tôt. Octobre est un bon compromis : le temps est beau et la grande foule de l'automne n'arrive qu'en novembre.",
+      },
+      {
+        type: "h2",
+        text: "De décembre à février : l'hiver, entre ciel bleu et neige",
+      },
+      {
+        type: "p",
+        text: "C'est la saison la plus sous-estimée. À Tokyo, à Kyoto ou à Hiroshima, il fait froid mais sec, autour de 10 °C l'après-midi, et le ciel est souvent dégagé, surtout à Tokyo. C'est la meilleure saison pour voir le mont Fuji, souvent caché par les nuages en été. Les sites sont plus calmes et les tarifs souvent plus doux, hors fêtes de fin d'année. Au nord et en montagne, c'est le Japon de la neige : les fermes aux toits de chaume de Shirakawa-go, les singes qui se baignent dans les sources chaudes de Jigokudani, le festival de la neige de Sapporo début février et le ski à Hokkaido ou dans la région de Nagano. Et rien ne vaut un bain dans un onsen en plein air quand il neige.",
+      },
+      {
+        type: "h2",
+        text: "Les dates à éviter, ou à anticiper",
+      },
+      {
+        type: "ul",
+        items: [
+          "La Golden Week, du 29 avril au 5 mai environ : plusieurs jours fériés se suivent et tout le Japon part en vacances. Trains, hôtels et sites sont pris d'assaut, et les prix montent.",
+          "Obon, autour du 15 août : beaucoup de Japonais rentrent dans leur famille. Trains et routes sont saturés pendant quelques jours.",
+          "Le Nouvel An, du 29 décembre au 3 janvier environ : c'est la grande fête familiale. Beaucoup de musées, de restaurants et de commerces ferment, et les sanctuaires sont bondés pour la première prière de l'année. Une belle expérience, mais pas pour un premier voyage centré sur les visites.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Quelle période pour quel voyage ?",
+      },
+      {
+        type: "ul",
+        items: [
+          "Premier voyage : avril et mai, ou octobre et novembre, pour la météo la plus agréable. Fin mars ou fin novembre si vous visez les cerisiers ou les érables à Kyoto, en réservant très tôt.",
+          "Voyage de noces : le printemps ou l'automne, avec une ou deux nuits en ryokan. Pour un mariage en été, attendez l'automne ou privilégiez Hokkaido, plus frais.",
+          "En famille : pendant les vacances de printemps, les cerisiers sont souvent passés à Tokyo et à Kyoto, mais il fait doux et ils fleurissent encore plus au nord. Les vacances de la Toussaint tombent bien : il fait beau et les couleurs d'automne commencent en montagne. L'été reste possible, en ralentissant le rythme.",
+          "Neige et onsen : de décembre à mars pour le ski, janvier et février pour les paysages de neige.",
+          "Budget plus serré : l'hiver hors fêtes, ou juin : les hôtels sont plus faciles à trouver et souvent moins chers.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Nos conseils avant de réserver",
+      },
+      {
+        type: "ul",
+        items: [
+          "Prévoyez au moins deux semaines de voyage pour une première fois : le vol direct depuis Paris dure environ quatorze heures, et le décalage horaire est de sept à huit heures.",
+          "Pour les cerisiers ou les érables, gardez de la marge : des étapes à des altitudes différentes donnent plus de chances de les voir, même si la saison est en avance ou en retard.",
+          "Réservez votre ryokan en premier : les plus belles auberges ont peu de chambres et se remplissent vite, surtout au printemps et à l'automne.",
+          "Ne prenez pas le Japan Rail Pass par réflexe : depuis la forte hausse de son prix en 2023, des billets à l'unité ou des pass régionaux reviennent souvent moins cher.",
+        ],
+      },
+      {
+        type: "p",
+        text: `Cerisiers, érables ou neige : chaque saison donne un voyage différent. À titre indicatif, notre voyage de 14 jours au Japon démarre à ${japonBudget} par personne en chambre double, selon la saison, avec les vols internationaux et les trains entre les étapes. Les visites sont en supplément. Dites-nous quand vous pouvez partir et ce qui vous fait rêver : nous construisons un itinéraire qui tombe au bon moment. Parlons-en, sans engagement.`,
+        link: { href: "/destinations/japon", label: "Voir notre page Japon" },
+      },
+    ],
+    faq: [
+      {
+        question: "Quelle est la meilleure période pour partir au Japon ?",
+        answer:
+          "Le printemps, de fin mars à mai, et l'automne, d'octobre à début décembre : il fait doux, le ciel est souvent dégagé, et ce sont les saisons des cerisiers et des érables. Ce sont aussi les périodes les plus demandées : réservez tôt.",
+      },
+      {
+        question: "Quand voir les cerisiers en fleurs au Japon ?",
+        answer:
+          "À Tokyo et à Kyoto, en général de fin mars à début avril, avec une pleine floraison d'environ une semaine. Elle arrive plus tôt dans le sud et plus tard dans le nord, jusqu'à début mai à Hokkaido. Les dates changent chaque année.",
+      },
+      {
+        question: "Quand éviter de partir au Japon ?",
+        answer:
+          "Pendant la Golden Week (du 29 avril au 5 mai environ), Obon (autour du 15 août) et le Nouvel An, quand tout le pays voyage. L'été est aussi très chaud et humide, et les typhons sont plus fréquents en août et en septembre.",
+      },
+      {
+        question: "Peut-on partir au Japon en hiver ?",
+        answer:
+          "Oui, et c'est une saison sous-estimée. À Tokyo et à Kyoto, il fait froid mais sec, le ciel est souvent dégagé et il y a moins de monde. Dans les Alpes japonaises et à Hokkaido, c'est la saison de la neige, du ski et des onsen en plein air.",
+      },
+    ],
+  },
   {
     slug: "quand-partir-en-polynesie",
     title: "Quand partir en Polynésie ? Le guide saison par saison",
