@@ -321,6 +321,14 @@ export const photoCredits: PhotoCredit[] = [
       "https://commons.wikimedia.org/wiki/File:Opunohu_Bay_and_Cook%27s_Bay_Seen_From_Belvedere_Lookout_in_Moorea_(6597138321).jpg",
   },
   {
+    usage: "Article : Quand partir au Japon",
+    author: "Supanut Arunoprayote",
+    license: "CC BY 4.0",
+    licenseUrl: CC_BY_4,
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_20241022.jpg",
+  },
+  {
     usage: "Galerie : Serengeti",
     author: "Mario Falcetti",
     license: "CC BY 4.0",
