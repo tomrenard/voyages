@@ -12,7 +12,10 @@ import destThailande from "@/public/images/dest-thailande.jpg";
 import type { StaticImageData } from "next/image";
 import { allDestinations } from "@/lib/destinations";
 import { formatEuros } from "@/lib/utils";
-import { getDestinationContent } from "@/lib/destination-content";
+import {
+  destinationContent,
+  getDestinationContent,
+} from "@/lib/destination-content";
 
 // Budgets come from the destination pages, so the article never drifts from them.
 const lowestBudget = Math.min(
@@ -20,9 +23,7 @@ const lowestBudget = Math.min(
     (d) => getDestinationContent(d.slug)?.budgetFrom ?? Infinity,
   ),
 );
-const japon = getDestinationContent("japon");
-if (!japon) throw new Error("lib/destination-content.ts has no japon entry");
-const japonBudget = `${formatEuros(japon.budgetFrom)}\u00a0€`;
+const japonBudget = `${formatEuros(destinationContent.japon.budgetFrom)}\u00a0€`;
 
 const destinationBudgets = allDestinations.flatMap((d) => {
   const content = getDestinationContent(d.slug);
@@ -116,7 +117,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "C'est la saison la plus sous-estimée. Sur la côte Pacifique, à Tokyo, à Kyoto ou à Hiroshima, il fait froid mais sec, autour de 10 °C l'après-midi, avec beaucoup de soleil. C'est la meilleure saison pour voir le mont Fuji, souvent caché par les nuages en été. Les sites sont plus calmes et les tarifs souvent plus doux, hors fêtes de fin d'année. De l'autre côté des montagnes, c'est le Japon de la neige : les fermes aux toits de chaume de Shirakawa-go, les singes qui se baignent dans les sources chaudes de Jigokudani, le festival de la neige de Sapporo début février et le ski à Hokkaido ou dans la région de Nagano. Et rien ne vaut un bain dans un onsen en plein air quand il neige.",
+        text: "C'est la saison la plus sous-estimée. À Tokyo, à Kyoto ou à Hiroshima, il fait froid mais sec, autour de 10 °C l'après-midi, et le ciel est souvent dégagé, surtout à Tokyo. C'est la meilleure saison pour voir le mont Fuji, souvent caché par les nuages en été. Les sites sont plus calmes et les tarifs souvent plus doux, hors fêtes de fin d'année. Au nord et en montagne, c'est le Japon de la neige : les fermes aux toits de chaume de Shirakawa-go, les singes qui se baignent dans les sources chaudes de Jigokudani, le festival de la neige de Sapporo début février et le ski à Hokkaido ou dans la région de Nagano. Et rien ne vaut un bain dans un onsen en plein air quand il neige.",
       },
       {
         type: "h2",
@@ -151,7 +152,7 @@ export const articles: Article[] = [
       {
         type: "ul",
         items: [
-          "Prévoyez deux semaines sur place pour un premier voyage : le vol direct depuis Paris dure environ quatorze heures, et le décalage horaire est de sept à huit heures.",
+          "Prévoyez au moins deux semaines de voyage pour une première fois : le vol direct depuis Paris dure environ quatorze heures, et le décalage horaire est de sept à huit heures.",
           "Pour les cerisiers ou les érables, gardez de la marge : des étapes à des altitudes différentes donnent plus de chances de les voir, même si la saison est en avance ou en retard.",
           "Réservez votre ryokan en premier : les plus belles auberges ont peu de chambres et se remplissent vite, surtout au printemps et à l'automne.",
           "Ne prenez pas le Japan Rail Pass par réflexe : depuis la forte hausse de son prix en 2023, des billets à l'unité ou des pass régionaux reviennent souvent moins cher.",
@@ -182,7 +183,7 @@ export const articles: Article[] = [
       {
         question: "Peut-on partir au Japon en hiver ?",
         answer:
-          "Oui, et c'est une saison sous-estimée. À Tokyo et à Kyoto, il fait froid mais sec et ensoleillé, avec moins de monde. Dans les Alpes japonaises et à Hokkaido, c'est la saison de la neige, du ski et des onsen en plein air.",
+          "Oui, et c'est une saison sous-estimée. À Tokyo et à Kyoto, il fait froid mais sec, le ciel est souvent dégagé et il y a moins de monde. Dans les Alpes japonaises et à Hokkaido, c'est la saison de la neige, du ski et des onsen en plein air.",
       },
     ],
   },
