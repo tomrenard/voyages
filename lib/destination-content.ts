@@ -22,13 +22,13 @@ export type DestinationContent = {
 const coupsDeCoeurContent: Record<string, DestinationContent> = {
   "new-york": {
     slug: "new-york",
-    metaTitle: "Voyage à New York sur Mesure",
+    metaTitle: "Voyage sur mesure à New York",
     metaDescription:
       "Partez à New York avec Rêves de Voyages : séjour sur mesure, hôtels bien situés, conseils d’experte et bonnes adresses. Devis gratuit depuis Rennes.",
-    heroSubtitle: "La ville qui ne dort jamais, taillée à votre rythme",
+    heroSubtitle: "New York, à votre rythme",
     introTitle: "Pourquoi partir à New York ?",
     intro: [
-      "Première fois à Manhattan ou retour aux sources new-yorkaises : la ville se réinvente à chaque visite. Entre les classiques incontournables (Times Square, Central Park, la statue de la Liberté) et les quartiers qui montent, Brooklyn en tête, New York récompense ceux qui savent où aller.",
+      "Première fois à Manhattan ou énième visite : la ville change sans cesse. Entre les classiques incontournables (Times Square, Central Park, la statue de la Liberté) et les quartiers qui montent, Brooklyn en tête : à New York, mieux vaut savoir où aller.",
       "Nous construisons votre séjour selon vos envies : l’hôtel au bon emplacement (le nerf de la guerre à New York), les pass qui valent vraiment le coup, les réservations à faire des semaines à l’avance et les adresses que l’on ne trouve pas dans les guides.",
     ],
     highlights: [
@@ -37,12 +37,12 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
         text: "Empire State Building au coucher du soleil, Top of the Rock face à Central Park ou SUMMIT One Vanderbilt : choisir son observatoire, c’est déjà voyager.",
       },
       {
-        title: "Brooklyn authentique",
+        title: "Brooklyn et ses quartiers",
         text: "Traverser le pont de Brooklyn à pied au lever du jour, flâner à Williamsburg et Dumbo : l’autre visage de New York, créatif et attachant.",
       },
       {
         title: "Comédies musicales à Broadway",
-        text: "Un spectacle à Broadway se prépare : nous vous aidons à choisir le show et à réserver les bonnes places au bon prix.",
+        text: "Une soirée à Broadway se prépare : nous vous aidons à choisir le spectacle et à réserver les bonnes places au bon prix.",
       },
       {
         title: "La ville verte",
@@ -62,7 +62,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
       {
         question: "Quel budget prévoir pour un séjour à New York ?",
         answer:
-          "Comptez à partir de 1 400 € par personne pour un séjour de 5-6 jours (vols + hôtel bien situé), selon la saison et la catégorie d’hébergement. Le devis personnalisé affine ce budget selon vos envies.",
+          "Comptez à partir de 1 400 € par personne pour un séjour de 5 ou 6 jours (vols et hôtel bien situé), selon la saison et la catégorie d’hébergement. Le devis personnalisé affine ce budget selon vos envies.",
       },
       {
         question: "Quel quartier choisir pour dormir à New York ?",
@@ -73,24 +73,23 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
   },
   "sicile-orientale": {
     slug: "sicile-orientale",
-    metaTitle: "Voyage en Sicile Orientale sur Mesure",
+    metaTitle: "Voyage sur mesure en Sicile orientale",
     metaDescription:
       "La Sicile orientale avec Rêves de Voyages : Taormine, l’Etna, Syracuse et Noto en liberté ou en circuit sur mesure. Devis gratuit depuis Rennes.",
-    heroSubtitle:
-      "Baroque, volcans et dolce vita : la Méditerranée authentique",
+    heroSubtitle: "Baroque, volcans et dolce vita",
     introTitle: "Pourquoi partir en Sicile orientale ?",
     intro: [
-      "De Taormine, suspendue entre mer et Etna, aux ruelles baroques de Noto et de Raguse, la Sicile orientale concentre le meilleur de l’île : des paysages spectaculaires, un patrimoine exceptionnel classé à l’UNESCO et une cuisine qui, à elle seule, justifie le voyage.",
-      "En autotour, en circuit privé avec chauffeur ou en séjour rayonnant depuis une adresse de charme, nous composons l’itinéraire qui vous ressemble, avec nos maisons d’hôtes préférées, nos tables testées et les visites qui font la différence.",
+      "De Taormine, suspendue entre mer et Etna, aux ruelles baroques de Noto et de Raguse, la Sicile orientale concentre le meilleur de l’île : des paysages spectaculaires, un patrimoine classé par l’Unesco et une cuisine qui vaut à elle seule le voyage.",
+      "En autotour, en circuit privé avec chauffeur ou en séjour rayonnant depuis une adresse de charme, nous composons votre itinéraire, avec nos maisons d’hôtes préférées, nos tables testées et les visites qui valent le détour.",
     ],
     highlights: [
       {
         title: "Taormine et son théâtre antique",
-        text: "La perle de la côte ionienne : le théâtre gréco-romain face à l’Etna, les jardins de la villa Comunale et l’Isola Bella en contrebas.",
+        text: "Sur la côte ionienne, le théâtre gréco-romain face à l’Etna, les jardins de la villa Comunale et l’Isola Bella en contrebas.",
       },
       {
         title: "L’ascension de l’Etna",
-        text: "Le plus haut volcan actif d’Europe se gravit en 4x4, à pied ou en téléphérique, une expérience lunaire inoubliable, dégustation de vins de l’Etna en prime.",
+        text: "Le plus haut volcan actif d’Europe se gravit en 4×4, à pied ou en téléphérique, dans un paysage lunaire. En prime, une dégustation de vins de l’Etna.",
       },
       {
         title: "Syracuse et Ortigia",
@@ -109,7 +108,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
       {
         question: "Faut-il louer une voiture en Sicile orientale ?",
         answer:
-          "C’est la formule la plus libre pour rayonner entre Catane, Taormine, Syracuse et le Val di Noto. Si vous préférez ne pas conduire, nous organisons circuits privés avec chauffeur ou excursions à la journée.",
+          "C’est la formule la plus libre pour rayonner entre Catane, Taormine, Syracuse et le Val di Noto. Si vous préférez ne pas conduire, nous organisons des circuits privés avec chauffeur ou des excursions à la journée.",
       },
       {
         question: "Quel budget pour un voyage en Sicile ?",
@@ -125,28 +124,27 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
   },
   vietnam: {
     slug: "vietnam",
-    metaTitle: "Voyage au Vietnam sur Mesure",
+    metaTitle: "Voyage sur mesure au Vietnam",
     metaDescription:
       "Le Vietnam sur mesure avec Rêves de Voyages : baie d’Halong, rizières de Sapa, Hoi An et delta du Mékong. Circuit personnalisé, devis gratuit depuis Rennes.",
-    heroSubtitle:
-      "Du delta du Mékong à la baie d’Halong, un voyage haut en couleurs",
+    heroSubtitle: "Du delta du Mékong à la baie d’Halong",
     introTitle: "Pourquoi partir au Vietnam ?",
     intro: [
-      "Peu de pays offrent une telle densité d’émotions : les pitons karstiques de la baie d’Halong, les rizières en terrasse du Tonkin, les lanternes de Hoi An, l’énergie de Hanoï et de Saïgon, la douceur du delta du Mékong. Le Vietnam se vit du nord au sud, à votre rythme.",
-      "Avec nos partenaires francophones sur place, nous créons votre itinéraire : guides privés, jonque de charme dans la baie, nuits chez l’habitant ou adresses d’exception, rencontres authentiques loin des sentiers battus.",
+      "Peu de pays offrent autant de contrastes : les pitons karstiques de la baie d’Halong, les rizières en terrasse du Tonkin, les lanternes de Hoi An, l’énergie de Hanoï et de Saïgon, la douceur du delta du Mékong. Le Vietnam se découvre du nord au sud, à votre rythme.",
+      "Avec nos partenaires francophones sur place, nous créons votre itinéraire : guides privés, jonque de charme dans la baie, nuits chez l’habitant ou adresses d’exception, rencontres hors des sentiers battus.",
     ],
     highlights: [
       {
         title: "La baie d’Halong en jonque",
-        text: "Une nuit à bord d’une jonque traditionnelle au cœur des 2 000 pitons calcaires : préférez la baie de Lan Ha ou de Bai Tu Long, plus confidentielles.",
+        text: "Une nuit à bord d’une jonque traditionnelle au cœur des 2 000 pitons calcaires : préférez les baies de Lan Ha ou de Bai Tu Long, moins fréquentées.",
       },
       {
         title: "Les rizières du Haut-Tonkin",
-        text: "Sapa, Mu Cang Chai ou Pu Luong : randonnées douces entre villages ethniques et amphithéâtres de rizières sculptées à flanc de montagne.",
+        text: "Sapa, Mu Cang Chai ou Pu Luong : randonnées douces entre villages des minorités ethniques et amphithéâtres de rizières sculptées à flanc de montagne.",
       },
       {
         title: "Hoi An, la romantique",
-        text: "Maisons jaunes, lampions multicolores et tailleurs légendaires : la vieille ville classée UNESCO est une escale hors du temps.",
+        text: "Maisons jaunes, lampions et tailleurs réputés : la vieille ville est classée par l’Unesco.",
       },
       {
         title: "Le delta du Mékong",
@@ -177,13 +175,13 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
   },
   australie: {
     slug: "australie",
-    metaTitle: "Voyage en Australie sur Mesure",
+    metaTitle: "Voyage sur mesure en Australie",
     metaDescription:
       "L’Australie sur mesure avec Rêves de Voyages : Sydney, la Grande Barrière de corail, Uluru et la côte ouest. Autotour ou circuit privé, devis gratuit.",
-    heroSubtitle: "Le voyage d’une vie, aux antipodes",
+    heroSubtitle: "Aux antipodes, le grand voyage",
     introTitle: "Pourquoi partir en Australie ?",
     intro: [
-      "L’Australie ne se visite pas, elle se vit : plonger sur la Grande Barrière de corail, veiller le coucher de soleil sur Uluru, longer la Great Ocean Road, croiser kangourous et koalas en liberté, vibrer à Sydney et Melbourne. Un continent entier à apprivoiser.",
+      "Plonger sur la Grande Barrière de corail, regarder le soleil se coucher sur Uluru, longer la Great Ocean Road, croiser kangourous et koalas en liberté, profiter de Sydney et de Melbourne : un continent entier à apprivoiser.",
       "Parce qu’on ne part pas aux antipodes sur un coup de tête, nous construisons votre itinéraire étape par étape : le bon sens de visite selon la saison, les vols intérieurs bien enchaînés, les lodges et adresses qui font la différence, et le rythme juste pour profiter sans courir.",
     ],
     highlights: [
@@ -201,18 +199,18 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
       },
       {
         title: "La Great Ocean Road",
-        text: "Douze Apôtres, plages sauvages et forêts d’eucalyptus : l’un des plus beaux road trips du monde, au départ de Melbourne.",
+        text: "Douze Apôtres, plages sauvages et forêts d’eucalyptus : l’une des plus belles routes du monde, au départ de Melbourne.",
       },
     ],
     bestSeason:
-      "Septembre à novembre et mars à mai pour combiner sud et nord dans de bonnes conditions : nous optimisons l’itinéraire selon vos dates.",
+      "Septembre à novembre et mars à mai pour combiner sud et nord dans de bonnes conditions : nous adaptons l’itinéraire à vos dates.",
     idealDuration: "3 semaines et plus",
     budgetFrom: 3500,
     faq: [
       {
         question: "Combien de temps faut-il pour visiter l’Australie ?",
         answer:
-          "Trois semaines permettent un beau combiné Sydney – Barrière de corail – Centre Rouge – Melbourne. Deux semaines suffisent pour un focus sur la côte est. Nous priorisons ensemble selon vos envies.",
+          "En trois semaines, vous pouvez combiner Sydney, la Barrière de corail, le Centre rouge et Melbourne. Deux semaines suffisent pour la côte est. Nous choisissons ensemble l’essentiel selon vos envies.",
       },
       {
         question: "Quel budget pour un voyage en Australie ?",
@@ -228,20 +226,19 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
   },
   "polynesie-francaise": {
     slug: "polynesie-francaise",
-    metaTitle: "Voyage en Polynésie Française sur Mesure",
+    metaTitle: "Voyage sur mesure en Polynésie française",
     metaDescription:
       "La Polynésie avec Rêves de Voyages : Tahiti, Moorea, Bora Bora et les Tuamotu. Voyage de noces et combinés d’îles sur mesure, devis gratuit depuis Rennes.",
-    heroSubtitle:
-      "Lagons turquoise et bungalows sur pilotis : le paradis existe",
+    heroSubtitle: "Lagons turquoise et bungalows sur pilotis",
     introTitle: "Pourquoi partir en Polynésie française ?",
     intro: [
-      "Tahiti, Moorea, Bora Bora, Rangiroa… Ces noms font rêver depuis toujours, et la réalité dépasse l’imaginaire : lagons irréels, pensions de famille accueillantes ou resorts d’exception, culture polynésienne vivante et générosité des habitants.",
-      "Spécialistes des voyages de noces et des grands combinés d’îles, nous composons votre périple : le bon équilibre entre îles de la Société et atolls des Tuamotu, les pensions et hôtels adaptés à votre budget, les vols inter-îles et les expériences qui marquent une vie.",
+      "Tahiti, Moorea, Bora Bora, Rangiroa… Ces noms font rêver depuis toujours, et la réalité est à la hauteur : lagons d’un bleu intense, pensions de famille accueillantes ou hôtels de luxe, culture polynésienne vivante et générosité des habitants.",
+      "Spécialistes des voyages de noces et des grands combinés d’îles, nous composons votre périple : le bon équilibre entre îles de la Société et atolls des Tuamotu, les pensions et hôtels adaptés à votre budget, les vols inter-îles et les activités à ne pas manquer.",
     ],
     highlights: [
       {
         title: "Bora Bora, la mythique",
-        text: "Son lagon aux cinquante nuances de bleu et son mont Otemanu : la carte postale absolue, à vivre en bungalow sur pilotis au moins une fois.",
+        text: "Son lagon aux mille nuances de bleu et le mont Otemanu : la carte postale de la Polynésie, à voir au moins une fois depuis un bungalow sur pilotis.",
       },
       {
         title: "Moorea, l’île sœur",
@@ -264,12 +261,12 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
       {
         question: "Quel budget pour un voyage en Polynésie ?",
         answer:
-          "À partir de 4 500 € par personne pour un combiné de 3 îles en pensions et hôtels 3-4★ (vols internationaux et inter-îles inclus). Les voyages de noces en resorts avec pilotis se situent plutôt entre 6 000 et 9 000 € par personne.",
+          "À partir de 4 500 € par personne pour un combiné de 3 îles en pensions et hôtels 3 ou 4 étoiles (vols internationaux et inter-îles inclus). Les voyages de noces en resorts avec pilotis se situent plutôt entre 6 000 et 9 000 € par personne.",
       },
       {
         question: "Combien d’îles visiter en un séjour ?",
         answer:
-          "Trois à quatre îles sur deux semaines est l’équilibre idéal : au-delà, on passe son temps en transferts. Un duo Société + Tuamotu offre le plus beau contraste lagon/océan.",
+          "Sur deux semaines, trois ou quatre îles, c’est l’équilibre idéal : au-delà, on passe son temps en transferts. Associer les îles de la Société et les Tuamotu donne le plus beau contraste entre lagon et océan.",
       },
       {
         question: "La Polynésie, seulement pour les voyages de noces ?",
@@ -280,15 +277,15 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
   },
   "croisiere-sur-le-nil": {
     slug: "croisiere-sur-le-nil",
-    metaTitle: "Croisière sur le Nil sur Mesure",
+    metaTitle: "Croisière sur mesure sur le Nil",
     metaDescription:
       "Croisière sur le Nil avec Rêves de Voyages : Louxor, Assouan, temples et vallée des Rois, en bateau 5★ ou dahabieh de charme. Devis gratuit depuis Rennes.",
     heroSubtitle:
       "Remonter le fleuve des pharaons, au fil de 5 000 ans d’histoire",
     introTitle: "Pourquoi choisir une croisière sur le Nil ?",
     intro: [
-      "Entre Louxor et Assouan, le Nil déroule le plus fabuleux des musées à ciel ouvert : Karnak et la vallée des Rois, Edfou, Kom Ombo, Philae… Chaque escale est un chef-d’œuvre, chaque coucher de soleil sur le fleuve un souvenir gravé.",
-      "Bateau 5 étoiles avec pont-piscine, dahabieh intimiste à voile ou combiné Le Caire + croisière : nous choisissons avec vous la formule, la meilleure saison et l’égyptologue francophone qui donnera vie aux temples.",
+      "Entre Louxor et Assouan, les rives du Nil forment un immense musée à ciel ouvert : Karnak et la vallée des Rois, Edfou, Kom Ombo, Philae…",
+      "Bateau 5 étoiles avec pont-piscine, dahabieh intimiste à voile ou combiné Le Caire et croisière : nous choisissons avec vous la formule, la meilleure saison et l’égyptologue francophone qui donnera vie aux temples.",
     ],
     highlights: [
       {
@@ -301,11 +298,11 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
       },
       {
         title: "Assouan la nubienne",
-        text: "Felouques autour de l’île Éléphantine, jardins de Kitchener, villages nubiens colorés, sans oublier l’excursion inoubliable vers Abou Simbel.",
+        text: "Felouques autour de l’île Éléphantine, jardins de Kitchener, villages nubiens colorés et l’excursion vers Abou Simbel.",
       },
       {
         title: "La vie à bord",
-        text: "Thé à la menthe au coucher du soleil, rives défilant au rythme lent du fleuve : la croisière est un voyage dans le voyage.",
+        text: "Thé à la menthe au coucher du soleil, rives qui défilent au rythme lent du fleuve : à bord, on prend son temps.",
       },
     ],
     bestSeason:
@@ -335,7 +332,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
 const autresDestinationsContent: Record<string, DestinationContent> = {
   "ile-maurice": {
     slug: "ile-maurice",
-    metaTitle: "Voyage à l’Île Maurice sur Mesure",
+    metaTitle: "Voyage sur mesure à l’île Maurice",
     metaDescription:
       "L’île Maurice avec Rêves de Voyages : plages, lagons, Morne Brabant et douceur créole. Séjour ou voyage de noces sur mesure, devis gratuit depuis Rennes.",
     heroSubtitle: "Lagons émeraude et douceur créole : l’île de l’hospitalité",
@@ -347,7 +344,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
     highlights: [
       {
         title: "Le Morne Brabant",
-        text: "Montagne classée UNESCO plongeant dans l’un des plus beaux lagons de l’île : son ascension au lever du jour est un souvenir pour la vie.",
+        text: "Montagne classée par l’Unesco plongeant dans l’un des plus beaux lagons de l’île : à gravir au lever du jour.",
       },
       {
         title: "Chamarel et le sud sauvage",
@@ -355,11 +352,11 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       },
       {
         title: "Lagons et activités nautiques",
-        text: "Snorkeling à Blue Bay, sorties dauphins à Tamarin, catamaran vers les îlots du nord : le lagon mauricien se vit autant qu’il se contemple.",
+        text: "Snorkeling à Blue Bay, sorties dauphins à Tamarin, catamaran vers les îlots du nord : le lagon mauricien se découvre dans l’eau autant que depuis la plage.",
       },
       {
         title: "La culture créole",
-        text: "Marché de Port-Louis, maisons coloniales, street food indo-mauricienne et séga endiablé : une douceur de vivre métissée unique.",
+        text: "Marché de Port-Louis, maisons coloniales, cuisine de rue indo-mauricienne et séga : une douceur de vivre métissée.",
       },
     ],
     bestSeason:
@@ -370,7 +367,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       {
         question: "Quelle côte choisir à l’île Maurice ?",
         answer:
-          "Le nord pour l’animation et les infrastructures, l’est pour les plus belles plages et les hôtels d’exception, l’ouest pour les couchers de soleil et les activités nautiques, le sud pour l’authenticité. Nous vous orientons selon la saison et votre style de voyage.",
+          "Le nord pour l’animation et les infrastructures, l’est pour les plus belles plages et les hôtels d’exception, l’ouest pour les couchers de soleil et les activités nautiques, le sud, plus préservé. Nous vous orientons selon la saison et votre style de voyage.",
       },
       {
         question: "Quel budget pour un séjour à l’île Maurice ?",
@@ -386,14 +383,14 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
   },
   seychelles: {
     slug: "seychelles",
-    metaTitle: "Voyage aux Seychelles sur Mesure",
+    metaTitle: "Voyage sur mesure aux Seychelles",
     metaDescription:
       "Les Seychelles avec Rêves de Voyages : Mahé, Praslin, La Digue et leurs plages de rêve. Combiné d’îles sur mesure, devis gratuit depuis Rennes.",
-    heroSubtitle: "Granit sculpté, sable immaculé : l’archipel hors du temps",
+    heroSubtitle: "Granit sculpté et sable blanc",
     introTitle: "Pourquoi partir aux Seychelles ?",
     intro: [
-      "Les Seychelles ne ressemblent à aucune autre destination balnéaire : ici, les plages sont bordées de blocs de granit rose sculptés par les éléments, la végétation descend jusqu’au sable et les tortues géantes se promènent en liberté. Un paradis resté authentique, à 8 heures de vol sans décalage horaire épuisant.",
-      "Le combiné d’îles est la formule reine : Mahé la montagneuse, Praslin et sa Vallée de Mai classée UNESCO, La Digue et ses plages mythiques à parcourir à vélo. Nous composons votre itinéraire entre hôtels de charme, guesthouses créoles et adresses d’exception.",
+      "Les Seychelles ne ressemblent à aucune autre destination balnéaire : ici, les plages sont bordées de blocs de granit rose sculptés par les éléments, la végétation descend jusqu’au sable et les tortues géantes se promènent en liberté. Un archipel préservé, à 8 heures de vol et avec un faible décalage horaire.",
+      "Le combiné d’îles est la formule reine : Mahé et ses montagnes, Praslin et sa vallée de Mai classée par l’Unesco, La Digue et ses plages mythiques à parcourir à vélo. Nous composons votre itinéraire entre hôtels de charme, maisons d’hôtes créoles et adresses d’exception.",
     ],
     highlights: [
       {
@@ -402,7 +399,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       },
       {
         title: "La Vallée de Mai à Praslin",
-        text: "Forêt primaire classée UNESCO, royaume du coco de mer et du perroquet noir : une plongée dans un éden préhistorique.",
+        text: "Forêt primaire classée par l’Unesco, royaume du coco de mer et du perroquet noir.",
       },
       {
         title: "Mahé et ses 65 plages",
@@ -422,12 +419,12 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
         question:
           "Quelles îles choisir pour un premier voyage aux Seychelles ?",
         answer:
-          "Le trio Mahé – Praslin – La Digue est le combiné idéal : liaisons faciles en ferry, trois ambiances complémentaires et les plus belles plages de l’archipel. Comptez au moins trois nuits par île pour en profiter.",
+          "Mahé, Praslin et La Digue forment le combiné idéal : liaisons faciles en ferry, trois ambiances complémentaires et les plus belles plages de l’archipel. Comptez au moins trois nuits par île pour en profiter.",
       },
       {
         question: "Quel budget pour un voyage aux Seychelles ?",
         answer:
-          "À partir de 2 500 € par personne pour 10 jours en combiné 2-3 îles (vols, ferries, hôtels de charme avec petit-déjeuner). Les guesthouses créoles permettent de découvrir l’archipel à budget plus doux que sa réputation.",
+          "À partir de 2 500 € par personne pour 10 jours en combiné de 2 ou 3 îles (vols, ferries, hôtels de charme avec petit-déjeuner). Les maisons d’hôtes créoles permettent de découvrir l’archipel pour un budget moins élevé que ne le laisse croire sa réputation.",
       },
       {
         question: "Quand partir aux Seychelles ?",
@@ -438,32 +435,31 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
   },
   thailande: {
     slug: "thailande",
-    metaTitle: "Voyage en Thaïlande sur Mesure",
+    metaTitle: "Voyage sur mesure en Thaïlande",
     metaDescription:
       "La Thaïlande avec Rêves de Voyages : Bangkok, temples du nord, plages de Krabi et îles du sud. Circuit et séjour sur mesure, devis gratuit depuis Rennes.",
-    heroSubtitle:
-      "Temples dorés, sourires et plages de rêve : le royaume aux mille visages",
+    heroSubtitle: "Temples dorés, sourires et plages de sable blanc",
     introTitle: "Pourquoi partir en Thaïlande ?",
     intro: [
-      "La Thaïlande porte bien son surnom de pays du sourire : entre les temples étincelants de Bangkok, les montagnes du nord autour de Chiang Mai, les marchés flottants et les plages bordées de falaises karstiques du sud, elle offre l’un des plus beaux condensés d’Asie, à la fois accessible, accueillant et étonnamment doux pour le budget.",
-      "Circuit culturel au nord puis farniente dans les îles, ou séjour balnéaire ponctué d’escapades : nous construisons l’équilibre qui vous ressemble, avec nos guides francophones, nos hôtels testés et les étapes qui évitent les foules.",
+      "La Thaïlande porte bien son surnom de pays du sourire : entre les temples étincelants de Bangkok, les montagnes du nord autour de Chiang Mai, les marchés flottants et les plages bordées de falaises karstiques du sud, elle offre un concentré d’Asie, facile d’accès, accueillant et étonnamment abordable.",
+      "Circuit culturel au nord puis farniente dans les îles, ou séjour balnéaire ponctué d’escapades : nous trouvons avec vous le bon équilibre, avec nos guides francophones, nos hôtels testés et les étapes qui évitent les foules.",
     ],
     highlights: [
       {
         title: "Bangkok la foisonnante",
-        text: "Le Grand Palais et le Bouddha d’émeraude, les klongs en bateau-taxi, la street food de Chinatown : une capitale électrisante à apprivoiser en douceur.",
+        text: "Le Grand Palais et le Bouddha d’émeraude, les klongs en bateau-taxi, la cuisine de rue de Chinatown : une capitale trépidante, à découvrir à votre rythme.",
       },
       {
         title: "Chiang Mai et le nord",
-        text: "Temples de teck, marchés nocturnes, rencontres avec les artisans et sanctuaires éthiques d’éléphants au cœur des montagnes.",
+        text: "Temples de teck, marchés nocturnes, rencontres avec les artisans et refuges d’éléphants respectueux des animaux, dans les montagnes.",
       },
       {
         title: "Krabi et la mer d’Andaman",
-        text: "Railay et ses falaises légendaires, les îles Phi Phi, Koh Lanta la paisible : des paysages karstiques parmi les plus spectaculaires du monde.",
+        text: "Railay et ses falaises, les îles Phi Phi, la paisible Koh Lanta : des paysages karstiques parmi les plus spectaculaires du monde.",
       },
       {
         title: "La cuisine thaïe",
-        text: "Pad thaï au wok brûlant, curry vert, mangue au riz gluant : un voyage dans le voyage, du marché de rue au cours de cuisine.",
+        text: "Pad thaï au wok brûlant, curry vert, mangue au riz gluant : du marché de rue au cours de cuisine, la cuisine thaïe se découvre partout.",
       },
     ],
     bestSeason:
@@ -490,15 +486,15 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
   },
   japon: {
     slug: "japon",
-    metaTitle: "Voyage au Japon sur Mesure",
+    metaTitle: "Voyage sur mesure au Japon",
     metaDescription:
       "Le Japon sur mesure avec Rêves de Voyages : Tokyo, Kyoto, Alpes japonaises, ryokans et onsen. Circuit personnalisé, devis gratuit depuis Rennes.",
     heroSubtitle:
-      "Temples millénaires, mégapoles futuristes et art de vivre raffiné",
+      "Temples millénaires, grandes villes modernes et art de vivre",
     introTitle: "Pourquoi partir au Japon ?",
     intro: [
       "Aucun pays ne ressemble au Japon. En quelques heures de train, on passe des carrefours géants de Tokyo aux ruelles de bois de Kyoto, d’un jardin zen à une auberge de montagne où l’on dîne en yukata avant de se plonger dans une source chaude. Le pays est d’une sécurité rare, d’une propreté étonnante et d’une politesse qui marque tous les voyageurs.",
-      "Pour un premier voyage, la langue et l’organisation peuvent intimider : trains, réservations de ryokans, choix des étapes. C’est là que nous intervenons, avec un itinéraire fluide, des hébergements choisis et des guides francophones aux étapes où ils font la différence.",
+      "Pour un premier voyage, la langue et l’organisation peuvent intimider : trains, réservations de ryokans, choix des étapes. C’est là que nous intervenons, avec un itinéraire fluide, des hébergements choisis et des guides francophones aux étapes où ils sont vraiment utiles.",
     ],
     highlights: [
       {
@@ -511,7 +507,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       },
       {
         title: "Les Alpes japonaises",
-        text: "Takayama et ses maisons de marchands, les fermes aux toits de chaume de Shirakawa-go, Kanazawa et son jardin Kenroku-en : le Japon rural et authentique.",
+        text: "Takayama et ses maisons de marchands, les fermes aux toits de chaume de Shirakawa-go, Kanazawa et son jardin Kenroku-en : le Japon des campagnes.",
       },
       {
         title: "Ryokans et onsen",
@@ -531,7 +527,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       {
         question: "Quel budget pour un voyage au Japon ?",
         answer:
-          "À partir de 3 790 € par personne en chambre double, pour 14 jours (vols internationaux, trains entre les étapes, 11 nuits d’hôtel avec petits déjeuners dont une nuit en ryokan à Hakone, assistance 7j/7), selon saison. Les visites sont en supplément. Le printemps et l’automne sont les périodes les plus demandées et les plus chères.",
+          "À partir de 3 790 € par personne en chambre double, pour 14 jours (vols internationaux, trains entre les étapes, 11 nuits d’hôtel avec petits déjeuners dont une nuit en ryokan à Hakone, assistance 7 jours sur 7), selon saison. Les visites sont en supplément. Le printemps et l’automne sont les périodes les plus demandées et les plus chères.",
       },
       {
         question: "Le Japan Rail Pass est-il toujours intéressant ?",
@@ -542,7 +538,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
   },
   grece: {
     slug: "grece",
-    metaTitle: "Voyage en Grèce sur Mesure",
+    metaTitle: "Voyage sur mesure en Grèce",
     metaDescription:
       "La Grèce sur mesure avec Rêves de Voyages : Athènes, combiné d’îles des Cyclades, Péloponnèse et Météores. Séjour personnalisé, devis gratuit depuis Rennes.",
     heroSubtitle: "Îles blanches, mer turquoise et trésors de l’Antiquité",
@@ -558,7 +554,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       },
       {
         title: "Le combiné Cyclades",
-        text: "Santorin et sa caldeira, Naxos la généreuse, Paros la charmante, Milos et ses criques sculptées : deux ou trois îles bien choisies valent mieux que cinq en courant.",
+        text: "Santorin et sa caldeira, Naxos, Paros, Milos et ses criques sculptées : deux ou trois îles bien choisies valent mieux que cinq en courant.",
       },
       {
         title: "Le Péloponnèse",
