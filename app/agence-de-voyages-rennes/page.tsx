@@ -11,7 +11,7 @@ import heroNew from "@/public/images/hero-new.jpg";
 export const metadata: Metadata = {
   title: "Agence de voyages sur mesure près de Rennes (Bruz)",
   description:
-    "Votre agence de voyages haut de gamme à Bruz, près de Rennes : voyages sur mesure, séjours, circuits et croisières, en visio, par téléphone ou sur rendez-vous.",
+    "Agence de voyages haut de gamme à Bruz, près de Rennes : voyages sur mesure, séjours, circuits et croisières, préparés en visio, par téléphone ou sur rendez-vous.",
   alternates: { canonical: "/agence-de-voyages-rennes" },
 };
 
@@ -69,10 +69,10 @@ export default function AgenceDeVoyagesRennes() {
           </h2>
           <p className="mb-4 text-lg leading-relaxed text-gray-600">
             Installée à Bruz, aux portes de Rennes,{" "}
-            <strong>Rêves de Voyages</strong> accompagne depuis{" "}
+            <strong>Rêves de Voyages</strong> aide depuis{" "}
             {siteConfig.foundedYear} les voyageurs de Rennes, de Bruz et de
-            toute l’Ille-et-Vilaine dans la préparation de leurs voyages :
-            séjours, circuits, croisières, voyages de noces et week-ends.
+            toute l’Ille-et-Vilaine à préparer leurs voyages : séjours,
+            circuits, croisières, voyages de noces et week-ends.
           </p>
           <p className="mb-8 text-lg leading-relaxed text-gray-600">
             {siteConfig.advisor}, votre conseillère, vous accompagne sur

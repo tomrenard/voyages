@@ -25,7 +25,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
     metaTitle: "Voyage sur mesure à New York",
     metaDescription:
       "Partez à New York avec Rêves de Voyages : séjour sur mesure, hôtels bien situés, conseils d’experte et bonnes adresses. Devis gratuit depuis Rennes.",
-    heroSubtitle: "Manhattan, Brooklyn et Broadway, à votre rythme",
+    heroSubtitle: "La grande ville, à votre rythme",
     introTitle: "Pourquoi partir à New York ?",
     intro: [
       "Première fois à Manhattan ou énième visite : la ville change sans cesse. Entre les grands classiques (Times Square, Central Park, la statue de la Liberté) et les quartiers qui montent, Brooklyn en tête, mieux vaut savoir où aller.",
@@ -441,7 +441,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
     heroSubtitle: "Temples dorés, sourires et plages de sable blanc",
     introTitle: "Pourquoi partir en Thaïlande ?",
     intro: [
-      "La Thaïlande porte bien son surnom de pays du sourire : entre les temples étincelants de Bangkok, les montagnes du nord autour de Chiang Mai, les marchés flottants et les plages bordées de falaises karstiques du sud, elle offre un concentré d’Asie, dans un pays accueillant où l’on voyage facilement et pour un budget étonnamment doux.",
+      "La Thaïlande porte bien son surnom de pays du sourire : entre les temples étincelants de Bangkok, les montagnes du nord autour de Chiang Mai, les marchés flottants et les plages bordées de falaises karstiques du sud, elle offre un concentré d’Asie. On y est bien accueilli, on y circule facilement et le budget reste étonnamment doux.",
       "Circuit culturel au nord puis farniente dans les îles, ou séjour balnéaire ponctué d’escapades : nous trouvons avec vous le bon équilibre, grâce à nos guides francophones, nos hôtels testés et des étapes à l’écart des foules.",
     ],
     highlights: [
