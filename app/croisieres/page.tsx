@@ -10,7 +10,7 @@ import croisiereImg from "@/public/images/croisiere.jpg";
 export const metadata: Metadata = {
   title: "Croisières",
   description:
-    "Croisières maritimes, fluviales, tours du monde... Naviguez sur les plus belles mers avec Rêves de Voyages.",
+    "Croisières en mer, croisières fluviales, tours du monde… Naviguez sur les plus belles mers avec Rêves de Voyages.",
   alternates: { canonical: "/croisieres" },
 };
 
@@ -18,7 +18,7 @@ export default function Croisieres() {
   return (
     <div className="flex min-h-screen flex-col">
       <PageHeader
-        title="Nos Croisières"
+        title="Nos croisières"
         subtitle="Naviguez sur les plus belles mers du monde"
         backgroundImage={croisiereImg}
       />
@@ -30,11 +30,11 @@ export default function Croisieres() {
               L’élégance au fil de l’eau
             </h2>
             <p className="text-lg leading-relaxed text-gray-600">
-              RÊVES DE VOYAGES organise tous types de croisière en tenant compte
-              des envies, des conditions et du budget de ses clients. Que vous
-              rêviez d’une traversée transatlantique, d’une exploration polaire
-              ou d’une escapade en Méditerranée, nous trouvons le navire qui
-              vous correspond.
+              Rêves de Voyages organise tous les types de croisières, selon vos
+              envies, vos contraintes et votre budget. Que vous rêviez d’une
+              traversée transatlantique, d’une exploration polaire ou d’une
+              escapade en Méditerranée, nous trouvons le navire qui vous
+              correspond.
             </p>
             <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               {[
@@ -83,7 +83,7 @@ export default function Croisieres() {
             {
               icon: Sun,
               title: "Destinations de rêve",
-              text: "Caraïbes, Méditerranée, Fjords, Asie...",
+              text: "Caraïbes, Méditerranée, fjords, Asie…",
             },
             {
               icon: Map,

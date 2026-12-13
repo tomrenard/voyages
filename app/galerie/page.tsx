@@ -10,7 +10,7 @@ import gallery4 from "@/public/images/gallery-4.jpg";
 import heroNew from "@/public/images/hero-new.jpg";
 
 export const metadata: Metadata = {
-  title: "Galerie Photos",
+  title: "Galerie photos",
   description:
     "Plages, montagnes, villes et grands sites : une galerie d’inspirations pour imaginer votre prochain voyage sur mesure.",
   alternates: { canonical: "/galerie" },
@@ -47,8 +47,8 @@ export default function Galerie() {
   return (
     <div className="flex min-h-screen flex-col">
       <PageHeader
-        title="Galerie Photos"
-        subtitle="Instants volés aux quatre coins du monde"
+        title="Galerie photos"
+        subtitle="Quelques images des destinations que nous proposons"
         backgroundImage={heroNew}
       />
 

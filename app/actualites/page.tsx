@@ -9,7 +9,7 @@ import { nbsp } from "@/lib/utils";
 import actualitesImg from "@/public/images/actualites.jpg";
 
 export const metadata: Metadata = {
-  title: "Actualités & Blog",
+  title: "Actualités et blog",
   description:
     "Conseils de voyage, inspirations et guides pratiques par Rêves de Voyages : destinations, croisières, voyages de noces et week-ends.",
   alternates: { canonical: "/actualites" },
@@ -25,7 +25,7 @@ export default function Actualites() {
   return (
     <div className="flex min-h-screen flex-col">
       <PageHeader
-        title="Actualités & Blog"
+        title="Actualités et blog"
         subtitle="Inspirations, conseils et nouvelles du monde"
         backgroundImage={actualitesImg}
       />

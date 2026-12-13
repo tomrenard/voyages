@@ -9,9 +9,9 @@ import contentSurMesure from "@/public/images/content-sur-mesure.jpg";
 import surMesure from "@/public/images/sur-mesure.jpg";
 
 export const metadata: Metadata = {
-  title: "Voyage sur Mesure",
+  title: "Voyage sur mesure",
   description:
-    "Créez le voyage de vos rêves avec Rêves de Voyages. Itinéraires personnalisés, hôtels de charme et expériences uniques.",
+    "Rêves de Voyages construit votre voyage avec vous : itinéraire personnalisé, hôtels de charme et visites choisies selon vos envies.",
   alternates: { canonical: "/voyage-sur-mesure" },
 };
 
@@ -20,7 +20,7 @@ export default function VoyageSurMesure() {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Voyage sur mesure"
-        subtitle="Votre voyage ne ressemblera à aucun autre"
+        subtitle="Un voyage construit avec vous, étape par étape"
         backgroundImage={surMesure}
       />
 
@@ -30,11 +30,9 @@ export default function VoyageSurMesure() {
             L’art du voyage personnalisé
           </h2>
           <p className="mb-8 text-lg leading-relaxed text-gray-600">
-            Parce que chacun a ses rêves, l’agence de voyage RÊVES DE VOYAGES
-            est à l’écoute de vos envies pour créer un voyage personnalisé selon
-            votre budget et vos désirs. Nous construisons avec vous l’itinéraire
-            idéal, en choisissant chaque étape, chaque hébergement et chaque
-            expérience.
+            Rêves de Voyages part de vos envies et de votre budget pour
+            construire un voyage personnalisé. Nous choisissons avec vous chaque
+            étape, chaque hébergement et chaque visite.
           </p>
           <Button
             asChild
@@ -55,12 +53,12 @@ export default function VoyageSurMesure() {
             {
               icon: Heart,
               title: "Passion",
-              text: "Des conseillers passionnés qui partagent leurs coups de cœur et secrets.",
+              text: "Une conseillère passionnée, qui partage ses coups de cœur et ses bonnes adresses.",
             },
             {
               icon: Globe,
               title: "Liberté",
-              text: "Voyagez à votre rythme, avec la flexibilité de modifier votre programme.",
+              text: "Voyagez à votre rythme, avec un programme que vous pouvez faire évoluer.",
             },
           ].map((item, idx) => (
             <div

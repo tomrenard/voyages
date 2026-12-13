@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/site";
 import heroContact from "@/public/images/hero-contact.jpg";
 
 export const metadata: Metadata = {
-  title: "Devis Gratuit pour un Voyage sur Mesure",
+  title: "Devis gratuit pour un voyage sur mesure",
   description:
     "Demandez votre devis gratuit et sans engagement : destination, dates, budget. Rêves de Voyages construit une proposition personnalisée pour votre prochain voyage.",
   alternates: { canonical: "/devis" },
@@ -28,7 +28,7 @@ export default async function Devis({ searchParams }: Props) {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Votre devis gratuit"
-        subtitle="Racontez-nous votre projet : nous revenons vers vous avec une proposition sur mesure"
+        subtitle="Racontez-nous votre projet : nous vous préparons une proposition sur mesure"
         backgroundImage={heroContact}
       />
 

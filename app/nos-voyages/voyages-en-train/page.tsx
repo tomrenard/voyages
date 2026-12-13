@@ -58,7 +58,7 @@ const trips: {
     priceFrom: 5760,
     text: "Une nuit à bord du train de légende entre Paris et Venise : cabine boisée, dîner en voiture-restaurant, tenue habillée de rigueur. Puis deux nuits à Venise, et le retour en avion, ou l’inverse.",
     included:
-      "le train en cabine historique double en pension complète, le vol retour (ou aller), les transferts à Venise, 2 nuits d’hôtel 4* avec petits déjeuners.",
+      "le train en cabine historique double en pension complète, le vol retour (ou aller), les transferts à Venise, 2 nuits d’hôtel 4 étoiles avec petits déjeuners.",
   },
   {
     title: "La boucle scandinave",
@@ -67,7 +67,7 @@ const trips: {
     priceFrom: 1710,
     text: "Au départ de Paris, sans avion : un train de nuit vers Stockholm, le train à grande vitesse jusqu’à Oslo, une nuit en ferry vers Copenhague, puis le retour par Hambourg.",
     included:
-      "les trains, le train de nuit, le ferry de nuit en cabine double, 6 nuits d’hôtel 3* en chambre double. En option : hôtels 4*, 1ʳᵉ classe.",
+      "les trains, le train de nuit, le ferry de nuit en cabine double, 6 nuits d’hôtel 3 étoiles en chambre double. En option : hôtels 4 étoiles, 1ʳᵉ classe.",
   },
   {
     title: "L’Italie en train",
@@ -86,16 +86,16 @@ const trips: {
     priceFrom: 1930,
     text: "Quatre villes, et le train entre chacune : la Tour CN à Toronto, le Parlement d’Ottawa, le Vieux-Port de Montréal et le Vieux-Québec fortifié.",
     included:
-      "les vols France, Canada aller-retour, les trains en classe économique, les hôtels 3* en chambre double, une assistance francophone 7j/7.",
+      "les vols aller-retour entre la France et le Canada, les trains en classe économique, les hôtels 3 étoiles en chambre double, une assistance francophone 7 jours sur 7.",
   },
   {
     title: "Rails d’exception, le Japon en train",
     route: "Tokyo, Nikko, Shizuoka, Kyoto, Ise, Osaka",
     duration: "19 jours / 16 nuits",
     priceFrom: 4890,
-    text: "Un itinéraire où chaque trajet est une expérience : le Spacia X vers Nikko, un train à vapeur dans les plantations de thé (selon disponibilité), le Sagano Romantic Train à Kyoto, le Shimakaze vers Ise.",
+    text: "Un itinéraire où le train compte autant que les étapes : le Spacia X vers Nikko, un train à vapeur dans les plantations de thé (selon disponibilité), le Sagano Romantic Train à Kyoto, le Shimakaze vers Ise.",
     included:
-      "les vols, les pass et billets de train, 16 nuits d’hôtel avec petits déjeuners, une cérémonie du thé, quelques repas, une assistance 7j/7.",
+      "les vols, les pass et billets de train, 16 nuits d’hôtel avec petits déjeuners, une cérémonie du thé, quelques repas, une assistance 7 jours sur 7.",
     link: { href: "/destinations/japon", label: "Voir notre page Japon" },
   },
 ];
@@ -209,7 +209,7 @@ export default function VoyagesEnTrain() {
         <div className="mb-20 grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div>
             <h2 className="font-serif text-4xl leading-tight text-gray-900 md:text-5xl">
-              Le voyage commence dès le départ
+              Le voyage commence dans le train
             </h2>
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-gray-700">
               <p>

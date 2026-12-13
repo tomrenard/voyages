@@ -9,7 +9,7 @@ import { coupsDeCoeur } from "@/lib/destinations";
 import heroNew from "@/public/images/hero-new.jpg";
 
 export const metadata: Metadata = {
-  title: "Agence de Voyages Sur-Mesure et Premium près de Rennes (Bruz)",
+  title: "Agence de voyages sur mesure haut de gamme près de Rennes (Bruz)",
   description:
     "Votre agence de voyages à Bruz, près de Rennes, depuis 2006 : voyages sur mesure, séjours, circuits et croisières. Conseil personnalisé en visio, par téléphone ou sur rendez-vous.",
   alternates: { canonical: "/agence-de-voyages-rennes" },
@@ -19,7 +19,7 @@ const faq = [
   {
     question: "Où se trouve votre agence de voyages ?",
     answer:
-      "Rêves de Voyages est une agence indépendante basée à Bruz, dans la métropole rennaise. Nous ne recevons pas dans une boutique : nous vous conseillons sur rendez-vous, par téléphone, en visioconférence ou en personne, et Véronique peut se déplacer à votre domicile. Un service plus souple, aux mêmes garanties qu’une agence de quartier.",
+      "Rêves de Voyages est une agence indépendante installée à Bruz, dans la métropole rennaise. Nous ne recevons pas dans une boutique : nous vous conseillons sur rendez-vous, par téléphone, en visioconférence ou en personne, et Véronique peut se déplacer à votre domicile. Un service plus souple, aux mêmes garanties qu’une agence de quartier.",
   },
   {
     question: "Quels types de voyages organisez-vous depuis Rennes ?",
@@ -28,7 +28,7 @@ const faq = [
   },
   {
     question: "Quelles garanties offre votre agence ?",
-    answer: `Nous sommes immatriculés Atout France (${siteConfig.legal.atoutFrance}), couverts par la garantie financière de l’APST et une assurance responsabilité civile professionnelle MMA. Vos fonds et votre rapatriement sont protégés, comme l’exige le Code du tourisme.`,
+    answer: `Nous sommes immatriculés au registre des opérateurs de voyages d’Atout France (${siteConfig.legal.atoutFrance}), couverts par la garantie financière de l’APST et une assurance responsabilité civile professionnelle MMA. Vos fonds et votre rapatriement sont protégés, comme l’exige le Code du tourisme.`,
   },
   {
     question: "Pourquoi passer par une agence plutôt que réserver en ligne ?",
@@ -57,7 +57,7 @@ export default function AgenceDeVoyagesRennes() {
 
       <PageHeader
         title="Votre agence de voyages près de Rennes"
-        subtitle="Le sur-mesure d’une agence indépendante basée à Bruz, au service des voyageurs rennais depuis 2006"
+        subtitle="Le sur-mesure d’une agence indépendante installée à Bruz, au service des voyageurs rennais depuis 2006"
         backgroundImage={heroNew}
       />
 
@@ -76,7 +76,7 @@ export default function AgenceDeVoyagesRennes() {
             week-ends.
           </p>
           <p className="mb-8 text-lg leading-relaxed text-gray-600">
-            {siteConfig.advisor}, votre conseillère dédiée, vous reçoit sur
+            {siteConfig.advisor}, votre conseillère, vous reçoit sur
             rendez-vous, par téléphone ou en visioconférence : la proximité
             d’une agence de quartier, la liberté en plus.
           </p>
@@ -109,7 +109,7 @@ export default function AgenceDeVoyagesRennes() {
             },
             {
               icon: ShieldCheck,
-              title: "Garanties totales",
+              title: "Vos garanties",
               text: "Immatriculation Atout France, garantie financière APST et assurance RCP MMA : voyagez l’esprit tranquille.",
             },
           ].map((item, idx) => (
@@ -134,7 +134,7 @@ export default function AgenceDeVoyagesRennes() {
             Les destinations préférées de nos voyageurs rennais
           </h2>
           <p className="mx-auto mb-10 max-w-2xl text-center text-gray-600">
-            Des grands classiques aux pépites confidentielles, découvrez les
+            Des grands classiques aux destinations moins connues, voici les
             coups de cœur que {siteConfig.advisor} recommande le plus souvent.
           </p>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">

@@ -7,7 +7,7 @@ import { nbsp } from "@/lib/utils";
 import heroBg from "@/public/images/hero-bg.jpg";
 
 export const metadata: Metadata = {
-  title: "Plan du Site",
+  title: "Plan du site",
   description:
     "Plan du site de Rêves de Voyages pour naviguer facilement vers toutes nos pages.",
   alternates: { canonical: "/plan-du-site" },
@@ -38,7 +38,7 @@ export default function PlanDuSite() {
                 href="/reves-de-voyages"
                 className="hover:text-primary font-serif font-bold text-gray-900 transition-colors"
               >
-                Rêves de voyages
+                Rêves de Voyages
               </Link>
             </li>
             <li>
@@ -111,7 +111,7 @@ export default function PlanDuSite() {
                     href="/nos-voyages/week-end"
                     className="hover:text-primary text-gray-600 transition-colors"
                   >
-                    Week-end
+                    Week-ends
                   </Link>
                 </li>
               </ul>

@@ -8,7 +8,7 @@ import sejourImg from "@/public/images/sejour.jpg";
 export const metadata: Metadata = {
   title: "Séjours",
   description:
-    "Séjours tout compris, hôtels clubs, vacances farniente... Nos meilleures offres pour se détendre au soleil.",
+    "Séjours tout compris, hôtels-clubs, farniente au soleil… Nos idées de séjours pour se détendre.",
   alternates: { canonical: "/nos-voyages/sejours" },
 };
 
@@ -27,10 +27,9 @@ export default function Sejours() {
             Vos vacances, à votre rythme
           </h2>
           <p className="text-lg leading-relaxed text-gray-600">
-            RÊVES DE VOYAGES vous propose une grande sélection de séjours longue
-            ou courte durée dédiée à satisfaire tous les goûts et les budgets.
-            Hôtels de charme, clubs tout inclus ou resorts de luxe, nous avons
-            l’adresse qu’il vous faut.
+            Rêves de Voyages vous propose des séjours courts ou longs, pour tous
+            les goûts et tous les budgets. Hôtel de charme, club tout compris ou
+            hôtel de luxe : nous trouvons l’adresse qui vous convient.
           </p>
         </div>
 
@@ -44,17 +43,17 @@ export default function Sejours() {
             {
               icon: Umbrella,
               title: "Plages de rêve",
-              text: "Sable fin et eaux turquoises.",
+              text: "Sable fin et eaux turquoise.",
             },
             {
               icon: Palmtree,
-              title: "Tout inclus",
+              title: "Tout compris",
               text: "Ne pensez à rien, profitez de tout.",
             },
             {
               icon: Hotel,
-              title: "Charme & Luxe",
-              text: "Des adresses exclusives pour se ressourcer.",
+              title: "Charme et luxe",
+              text: "Des hôtels de caractère pour se ressourcer.",
             },
           ].map((item, idx) => (
             <div
@@ -76,7 +75,7 @@ export default function Sejours() {
             size="lg"
             className="bg-primary hover:bg-primary/90 text-white"
           >
-            <Link href="/contact">Réserver mon séjour</Link>
+            <Link href="/contact">Préparer mon séjour</Link>
           </Button>
         </div>
       </div>

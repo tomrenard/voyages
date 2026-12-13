@@ -29,7 +29,7 @@ export default function RevesDeVoyages() {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Rêves de Voyages"
-        subtitle="Votre agence de voyages 100% personnalisés, près de Rennes"
+        subtitle="Votre agence de voyages sur mesure, près de Rennes"
         backgroundImage={heroReves}
       />
 
@@ -43,8 +43,7 @@ export default function RevesDeVoyages() {
             est spécialisée dans la création de voyages sur mesure depuis 2006.
             Nous vous recevons sur rendez-vous et restons disponibles par
             téléphone ou en visioconférence ; Véronique peut aussi se déplacer à
-            votre domicile. Parce que chaque voyageur est unique, chaque voyage
-            doit l’être aussi.
+            votre domicile.
           </p>
         </div>
 
@@ -66,8 +65,8 @@ export default function RevesDeVoyages() {
               Que ce soit pour un <strong>week-end</strong>, un{" "}
               <strong>voyage de noces</strong> ou vos grandes vacances
               annuelles, Véronique vous accompagne avant, pendant et après votre
-              séjour. Son engagement : vous assurer des prestations de qualité,
-              parfaitement adaptées à vos envies et à votre budget.
+              séjour. Son engagement : des prestations de qualité, adaptées à
+              vos envies et à votre budget.
             </p>
             <ul className="space-y-3 text-gray-700">
               <li className="flex items-center gap-3">
@@ -95,8 +94,7 @@ export default function RevesDeVoyages() {
             Nos destinations phares
           </h3>
           <p className="mx-auto mb-8 max-w-3xl text-gray-600">
-            Nous vous proposons une multitude de destinations pour assouvir
-            votre soif de découverte :
+            Voici quelques-unes des destinations que nous vous proposons :
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
@@ -105,14 +103,14 @@ export default function RevesDeVoyages() {
               "Canada",
               "Île Maurice",
               "Seychelles",
-              "République Dominicaine",
-              "Antilles Françaises",
+              "République dominicaine",
+              "Antilles françaises",
               "Cuba",
               "Thaïlande",
               "Philippines",
               "Vietnam",
               "Hong Kong",
-              "Taiwan",
+              "Taïwan",
               "Polynésie",
               "Grèce",
               "Turquie",
@@ -122,7 +120,7 @@ export default function RevesDeVoyages() {
               "Espagne",
               "Italie",
               "Londres",
-              "Cap Vert",
+              "Cap-Vert",
             ].map((dest) =>
               destinationLinks[dest] ? (
                 <Link

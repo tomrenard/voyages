@@ -291,7 +291,7 @@ export const photoCredits: PhotoCredit[] = [
   {
     usage: "Article : Seychelles",
     author: "A.Savin",
-    license: "Free Art License",
+    license: "Licence Art Libre",
     licenseUrl: FAL,
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:La_Digue_asv2024-10_img22_Union_Estate.jpg",

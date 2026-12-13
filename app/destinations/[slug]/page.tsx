@@ -171,7 +171,7 @@ export default async function DestinationPage({ params }: Props) {
             </ol>
 
             <h2 className="mt-20 mb-8 font-serif text-4xl text-gray-900">
-              Vos questions sur {card.title}
+              Vos questions avant de partir
             </h2>
             <FaqList items={content.faq} />
           </div>
@@ -221,9 +221,9 @@ export default async function DestinationPage({ params }: Props) {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-gray-600">
-                Prix indicatifs : chaque voyage est unique, votre devis aussi.{" "}
-                {siteConfig.advisor} vous prépare une proposition personnalisée,
-                sans engagement.
+                Prix indicatifs : votre devis tient compte de vos dates et de
+                vos choix. {siteConfig.advisor} vous prépare une proposition
+                personnalisée, sans engagement.
               </p>
             </div>
           </aside>

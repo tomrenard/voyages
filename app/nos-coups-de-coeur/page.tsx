@@ -5,7 +5,7 @@ import { Metadata } from "next";
 import heroCoupsDeCoeur from "@/public/images/hero-coups-de-coeur.jpg";
 
 export const metadata: Metadata = {
-  title: "Nos Coups de Cœur",
+  title: "Nos coups de cœur",
   description:
     "Les destinations coups de cœur de Rêves de Voyages : New York, la Sicile orientale, le Vietnam, l’Australie, la Polynésie et la croisière sur le Nil.",
   alternates: { canonical: "/nos-coups-de-coeur" },
