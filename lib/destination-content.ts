@@ -463,7 +463,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       },
     ],
     bestSeason:
-      "Novembre à février : saison sèche et chaleur agréable sur la côte andamane (Phuket, Krabi) et dans le nord, où les brûlis dégradent l’air de fin février à avril. Les îles du golfe (Koh Samui) suivent un calendrier décalé, plus clément de février à août.",
+      "Novembre à février : saison sèche et chaleur agréable sur la côte d’Andaman (Phuket, Krabi) et dans le nord, où les brûlis dégradent l’air de fin février à avril. Les îles du golfe (Koh Samui) suivent un calendrier décalé, plus clément de février à août.",
     idealDuration: "12 à 16 jours",
     budgetFrom: 1900,
     faq: [

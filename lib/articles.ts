@@ -142,7 +142,7 @@ export const articles: Article[] = [
           "Voyage de noces : le printemps ou l’automne, avec une ou deux nuits en ryokan. Pour un mariage en été, attendez l’automne ou privilégiez Hokkaido, plus frais.",
           "En famille : pendant les vacances de printemps, les cerisiers sont souvent passés à Tokyo et à Kyoto, mais il fait doux et ils fleurissent encore plus au nord. Les vacances de la Toussaint tombent bien : il fait beau et les couleurs d’automne commencent en montagne. L’été reste possible, en ralentissant le rythme.",
           "Neige et onsen : de décembre à mars pour le ski, janvier et février pour les paysages de neige.",
-          "Budget plus serré : l’hiver hors fêtes, ou juin : les hôtels sont plus faciles à trouver et souvent moins chers.",
+          "Budget plus serré : l’hiver (hors fêtes) ou juin, quand les hôtels sont plus faciles à trouver et souvent moins chers.",
         ],
       },
       {
@@ -160,7 +160,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: `Cerisiers, érables ou neige : chaque saison donne un voyage différent. À titre indicatif, notre voyage de 14 jours au Japon démarre à ${japonBudget} par personne en chambre double, selon la saison, avec les vols internationaux et les trains entre les étapes. Les visites sont en supplément. Dites-nous quand vous pouvez partir et ce qui vous fait rêver : nous construisons un itinéraire qui tombe au bon moment. Parlons-en, sans engagement.`,
+        text: `Cerisiers, érables ou neige : chaque saison donne un voyage différent. À titre indicatif, notre voyage de 14 jours au Japon coûte à partir de ${japonBudget} par personne en chambre double, selon la saison, avec les vols internationaux et les trains entre les étapes. Les visites sont en supplément. Dites-nous quand vous pouvez partir et ce qui vous fait rêver : nous construisons un itinéraire qui tombe au bon moment. Parlons-en, sans engagement.`,
         link: { href: "/destinations/japon", label: "Voir notre page Japon" },
       },
     ],
@@ -203,7 +203,7 @@ export const articles: Article[] = [
     content: [
       {
         type: "p",
-        text: "La Polynésie française se visite toute l’année : il y fait chaud douze mois sur douze et l’eau du lagon reste chaude toute l’année. Mais l’archipel connaît deux saisons bien marquées, et certains moments forts (les baleines, le Heiva, les grandes plongées) n’ont lieu qu’à une période précise. Le voyage étant long et le budget important, mieux vaut choisir ses dates en connaissance de cause. Voici notre guide saison par saison.",
+        text: "La Polynésie française se visite toute l’année : il y fait chaud douze mois sur douze, et l’eau du lagon aussi. Mais l’archipel connaît deux saisons bien marquées, et certains moments forts (les baleines, le Heiva, les grandes plongées) n’ont lieu qu’à une période précise. Le voyage étant long et le budget important, mieux vaut choisir ses dates en connaissance de cause. Voici notre guide saison par saison.",
       },
       {
         type: "h2",
@@ -219,7 +219,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "C’est l’été austral. Il fait plus chaud (souvent autour de 30 °C), l’air est lourd et les averses sont plus fréquentes, en général fortes mais courtes, suivies de belles éclaircies. La végétation est très verte et la mer est à son plus chaud. Les cyclones sont rares dans les îles de la Société : le risque, faible, se concentre de décembre à mars et varie selon les années. En contrepartie, les îles sont plus calmes et les hôtels font plus souvent des promotions. Novembre et avril sont de bons compromis : la météo y est encore très correcte.",
+        text: "C’est l’été austral. Il fait plus chaud (souvent autour de 30 °C), l’air est lourd et les averses sont plus fréquentes, en général fortes mais courtes, suivies de belles éclaircies. La végétation est très verte et la mer est à sa température la plus haute de l’année. Les cyclones sont rares dans les îles de la Société : le risque, faible, se concentre de décembre à mars et varie selon les années. En contrepartie, les îles sont plus calmes et les hôtels font plus souvent des promotions. Novembre et avril sont de bons compromis : la météo y est encore très correcte.",
       },
       {
         type: "h2",
@@ -243,7 +243,7 @@ export const articles: Article[] = [
         items: [
           "Voyage de noces : de mai à octobre pour la météo la plus sûre, ou en novembre pour plus de calme. Un mariage en été tombe bien : c’est la pleine saison sèche, à réserver tôt.",
           "En famille : juillet et août tombent en pleine saison sèche, mais ce sont aussi les dates les plus chères. Réservez dès l’automne précédent.",
-          "Plongée : toute l’année, avec deux temps forts : juin-juillet à Fakarava, de décembre à mars à Rangiroa.",
+          "Plongée : toute l’année, avec deux temps forts, en juin et juillet à Fakarava et de décembre à mars à Rangiroa.",
           "Budget plus serré : la saison chaude, hors fêtes de fin d’année, offre plus de choix et de meilleurs tarifs.",
         ],
       },
@@ -554,7 +554,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "L’hiver est la meilleure période pour une grande partie de l’Asie du Sud-Est. En Thaïlande, la côte andamane (Phuket, Krabi, Koh Lanta) est au sommet de sa forme de décembre à mars, avec une mer calme et un ciel dégagé. Au Sri Lanka, c’est la saison idéale pour la côte ouest et le sud, et aux Maldives la saison sèche s’installe pour plusieurs mois.",
+        text: "L’hiver est la meilleure période pour une grande partie de l’Asie du Sud-Est. En Thaïlande, la côte d’Andaman (Phuket, Krabi, Koh Lanta) est au sommet de sa forme de décembre à mars, avec une mer calme et un ciel dégagé. Au Sri Lanka, c’est la saison idéale pour la côte ouest et le sud, et aux Maldives la saison sèche s’installe pour plusieurs mois.",
       },
       {
         type: "p",
@@ -604,7 +604,7 @@ export const articles: Article[] = [
     slug: "quand-partir-en-thailande",
     title: "Quand partir en Thaïlande ? Le guide par saison et par région",
     excerpt:
-      "Côte andamane, îles du golfe, nord du pays : la Thaïlande ne se visite pas au même moment selon la région. Notre guide saison par saison.",
+      "Côte d’Andaman, îles du golfe, nord du pays : la Thaïlande ne se visite pas au même moment selon la région. Notre guide saison par saison.",
     date: "2026-08-28",
     author: siteConfig.advisor,
     category: "Circuits",
@@ -616,7 +616,7 @@ export const articles: Article[] = [
     content: [
       {
         type: "p",
-        text: "La Thaïlande se visite toute l’année, mais pas partout au même moment. Le pays s’étire sur plus de 1 600 kilomètres du nord au sud et connaît deux moussons qui n’arrivent pas en même temps sur ses deux façades maritimes. Résultat : un mois catastrophique pour Phuket peut être excellent pour Koh Samui, et une période idéale pour les plages du sud peut coïncider avec la saison des brûlis dans le nord. Voici comment choisir votre fenêtre de départ selon la région et le voyage que vous avez en tête.",
+        text: "La Thaïlande se visite toute l’année, mais pas partout au même moment. Le pays s’étire sur plus de 1 600 kilomètres du nord au sud et connaît deux moussons qui n’arrivent pas en même temps sur ses deux façades maritimes. Résultat : un mois catastrophique pour Phuket peut être excellent pour Koh Samui, et une période idéale pour les plages du sud peut coïncider avec la saison des brûlis dans le nord. Voici comment choisir vos dates de départ selon la région et le voyage que vous avez en tête.",
       },
       {
         type: "h2",
@@ -624,7 +624,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "C’est la saison sèche et « fraîche », et la fenêtre la plus sûre si vous ne partez qu’une fois. Les températures oscillent entre 25 et 32 °C, l’humidité retombe, le ciel est dégagé et la mer est calme sur la côte ouest. Bangkok devient beaucoup plus agréable à parcourir à pied, les temples d’Ayutthaya et de Sukhothai se visitent sans souffrir de la chaleur, et le nord affiche des matinées presque fraîches. C’est aussi la haute saison : vols, hôtels et transferts se réservent plusieurs mois à l’avance, en particulier pour les vacances de Noël et de février.",
+        text: "C’est la saison sèche et « fraîche », et la période la plus sûre si vous ne partez qu’une fois. Les températures oscillent entre 25 et 32 °C, l’humidité retombe, le ciel est dégagé et la mer est calme sur la côte ouest. Bangkok devient beaucoup plus agréable à parcourir à pied, les temples d’Ayutthaya et de Sukhothai se visitent sans souffrir de la chaleur, et le nord affiche des matinées presque fraîches. C’est aussi la haute saison : vols, hôtels et transferts se réservent plusieurs mois à l’avance, en particulier pour les vacances de Noël et de février.",
       },
       {
         type: "h2",
@@ -632,7 +632,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Le thermomètre grimpe franchement, souvent au-delà de 35 °C à Bangkok et dans les plaines centrales, avec une humidité lourde en fin de période. Les journées de visite intensive deviennent éprouvantes, surtout avec de jeunes enfants. En revanche, la mer est chaude, les tarifs baissent et les sites touristiques respirent, en gardant en tête que le mois de mai est déjà nettement arrosé sur la côte andamane. Deux points à connaître : le nord (Chiang Mai, Chiang Rai) subit de fin février à avril la saison des brûlis agricoles, qui dégrade nettement la qualité de l’air et les panoramas ; et Songkran, le nouvel an thaï célébré à la mi-avril, transforme le pays en gigantesque bataille d’eau, une expérience mémorable, mais qui perturbe les transports.",
+        text: "Le thermomètre grimpe franchement, souvent au-delà de 35 °C à Bangkok et dans les plaines centrales, avec une humidité lourde en fin de période. Les journées de visite intensive deviennent éprouvantes, surtout avec de jeunes enfants. En revanche, la mer est chaude, les tarifs baissent et les sites touristiques respirent, en gardant en tête que le mois de mai est déjà nettement arrosé sur la côte d’Andaman. Deux points à connaître : le nord (Chiang Mai, Chiang Rai) subit de fin février à avril la saison des brûlis agricoles, qui dégrade nettement la qualité de l’air et les panoramas ; et Songkran, le nouvel an thaï célébré à la mi-avril, transforme le pays en gigantesque bataille d’eau, une expérience mémorable, mais qui perturbe les transports.",
       },
       {
         type: "h2",
@@ -640,7 +640,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "La mousson du sud-ouest arrose surtout la côte andamane (Phuket, Krabi, Khao Lak, Koh Lanta), avec un pic en septembre et octobre. Les averses sont souvent brèves et concentrées en fin de journée, mais la mer se creuse et certaines excursions en bateau sont annulées ; les îles Similan, par exemple, ferment une bonne partie de cette période. C’est aussi la saison la plus verte, la plus photogénique et la moins chère : pour un circuit culturel entre Bangkok, Chiang Mai et l’Isan, les mois de juin à août restent tout à fait praticables, à condition d’accepter une averse quotidienne.",
+        text: "La mousson du sud-ouest arrose surtout la côte d’Andaman (Phuket, Krabi, Khao Lak, Koh Lanta), avec un pic en septembre et octobre. Les averses sont souvent brèves et concentrées en fin de journée, mais la mer se creuse et certaines excursions en bateau sont annulées ; les îles Similan, par exemple, ferment une bonne partie de cette période. C’est aussi la saison la plus verte, la plus photogénique et la moins chère : pour un circuit culturel entre Bangkok, Chiang Mai et l’Isan, les mois de juin à août restent tout à fait praticables, à condition d’accepter une averse quotidienne.",
       },
       {
         type: "h2",
@@ -670,7 +670,7 @@ export const articles: Article[] = [
       {
         type: "ul",
         items: [
-          "Choisissez d’abord la façade maritime, puis les dates : c’est la côte, andamane ou golfe, qui dicte le calendrier, pas l’inverse.",
+          "Choisissez d’abord la façade maritime, puis les dates : c’est la côte (mer d’Andaman ou golfe de Thaïlande) qui dicte le calendrier, pas l’inverse.",
           "Évitez de finir un circuit par une île en pleine mousson locale : mieux vaut inverser l’ordre des étapes que subir cinq jours de pluie au moment de se reposer.",
           "En haute saison, réservez les vols intérieurs en même temps que le vol international : ils se remplissent vite et leurs tarifs s’envolent.",
           "Prévoyez une assurance couvrant les activités nautiques et une trousse adaptée à la chaleur humide ; une nuit d’hôtel avant le vol retour évite bien des imprévus.",
@@ -706,7 +706,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Ces deux intersaisons constituent la meilleure fenêtre pour découvrir les Seychelles. Les alizés faiblissent, la mer est calme et limpide, et l’humidité reste modérée. C’est la période rêvée pour la plongée, le snorkeling et les longues journées de farniente sur les plages d’Anse Lazio ou d’Anse Source d’Argent.",
+        text: "Ces deux intersaisons sont la meilleure période pour découvrir les Seychelles. Les alizés faiblissent, la mer est calme et limpide, et l’humidité reste modérée. C’est la période rêvée pour la plongée, le snorkeling et les longues journées de farniente sur les plages d’Anse Lazio ou d’Anse Source d’Argent.",
       },
       {
         type: "h2",
@@ -738,7 +738,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Envie d’un séjour aux Seychelles taillé pour vous ? Nous construisons chaque itinéraire sur mesure, en fonction de vos envies et de votre budget. Parlons-en ensemble.",
+        text: "Envie d’un séjour aux Seychelles ? Nous construisons chaque itinéraire sur mesure, en fonction de vos envies et de votre budget. Parlons-en.",
       },
     ],
   },
@@ -757,7 +757,7 @@ export const articles: Article[] = [
     content: [
       {
         type: "p",
-        text: "La croisière séduit par sa promesse : défaire ses valises une seule fois tout en découvrant plusieurs destinations. Mais derrière ce mot se cache une grande diversité d’expériences. Choisir la bonne formule, le bon bateau et le bon itinéraire fait toute la différence entre un voyage agréable et un voyage inoubliable.",
+        text: "La croisière séduit par sa promesse : défaire ses valises une seule fois tout en découvrant plusieurs destinations. Mais derrière ce mot se cache une grande diversité d’expériences. Choisir la bonne formule, le bon bateau et le bon itinéraire : c’est là que tout se joue.",
       },
       {
         type: "h2",
@@ -777,7 +777,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Cabine intérieure pour optimiser le budget, cabine extérieure avec hublot, balcon privatif pour profiter de la vue, ou suite avec services dédiés : le choix dépend du temps que vous comptez passer dans votre cabine. Sur une croisière où vous êtes souvent à terre, une cabine plus simple suffit largement.",
+        text: "Cabine intérieure pour réduire le budget, cabine extérieure avec hublot, balcon privatif pour profiter de la vue, ou suite avec services réservés : le choix dépend du temps que vous comptez passer dans votre cabine. Sur une croisière où vous êtes souvent à terre, une cabine plus simple suffit largement.",
       },
       {
         type: "h2",
@@ -785,7 +785,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Le prix affiché ne dit pas tout. Pensez aux excursions à terre, aux boissons, aux pourboires d’équipage et aux éventuels forfaits (Wi-Fi, restaurants de spécialité). Certaines compagnies proposent des formules tout inclus qui simplifient grandement la gestion du budget.",
+        text: "Le prix affiché ne dit pas tout. Pensez aux excursions à terre, aux boissons, aux pourboires d’équipage et aux éventuels forfaits (Wi-Fi, restaurants de spécialité). Certaines compagnies proposent des formules tout compris qui simplifient le budget.",
       },
       {
         type: "h2",
@@ -799,7 +799,7 @@ export const articles: Article[] = [
   },
   {
     slug: "organiser-son-voyage-de-noces",
-    title: "Voyage de noces sur-mesure : nos étapes pour le réussir",
+    title: "Voyage de noces sur mesure : nos étapes pour le réussir",
     excerpt:
       "Le voyage de noces est un moment unique. Voici notre méthode pour le préparer sereinement et en faire un souvenir à la hauteur de l’événement.",
     date: "2026-05-09",
@@ -819,7 +819,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Farniente sur une plage de l’océan Indien, road trip à travers les grands espaces, immersion culturelle en Asie ou combiné plusieurs étapes : tout commence par un échange pour cerner ce qui vous fait rêver, ensemble.",
+        text: "Farniente sur une plage de l’océan Indien, road trip à travers les grands espaces, immersion culturelle en Asie ou combiné de plusieurs étapes : tout commence par un échange pour cerner ensemble ce qui vous fait rêver.",
       },
       {
         type: "h2",
@@ -847,11 +847,11 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Passeport, visa, vaccins recommandés, validité des documents au nom d’épouse ou d’époux : nous vous accompagnons sur chaque détail administratif pour partir l’esprit tranquille.",
+        text: "Passeport, visa, vaccins recommandés, validité des documents au nom d’épouse ou d’époux : nous vous aidons pour chaque démarche, pour que vous partiez l’esprit tranquille.",
       },
       {
         type: "p",
-        text: "Vous préparez votre mariage ? Parlons de votre voyage de noces dès maintenant : plus nous anticipons, plus les possibilités sont belles.",
+        text: "Vous préparez votre mariage ? Parlons de votre voyage de noces dès maintenant : plus nous nous y prenons tôt, plus le choix est large.",
       },
     ],
   },
@@ -869,7 +869,7 @@ export const articles: Article[] = [
     content: [
       {
         type: "p",
-        text: "Pas besoin de partir loin ni longtemps pour vivre une vraie évasion. L’Europe regorge de villes et de régions accessibles en quelques heures, idéales pour un week-end prolongé. Voici nos coups de cœur.",
+        text: "Pas besoin de partir loin ni longtemps pour changer d’air. L’Europe regorge de villes et de régions accessibles en quelques heures, idéales pour un week-end prolongé. Voici nos coups de cœur.",
       },
       {
         type: "h2",
@@ -877,7 +877,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Lisbonne et ses ruelles baignées de lumière, Florence et ses trésors de la Renaissance, Prague et son centre médiéval : ces capitales se découvrent à pied, au gré des cafés et des musées. Un format court qui invite à revenir.",
+        text: "Lisbonne et ses ruelles baignées de lumière, Florence et ses trésors de la Renaissance, Prague et son centre médiéval : ces villes se découvrent à pied, au gré des cafés et des musées. Un format court qui invite à revenir.",
       },
       {
         type: "h2",
@@ -885,7 +885,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Les lacs italiens, les fjords accessibles depuis les capitales nordiques ou les côtes découpées de l’Algarve offrent un dépaysement immédiat, à deux pas de la nature.",
+        text: "Les lacs italiens, les fjords accessibles depuis les capitales nordiques ou les côtes découpées de l’Algarve offrent un dépaysement immédiat, en pleine nature.",
       },
       {
         type: "h2",
