@@ -57,8 +57,8 @@ export function ContactForm() {
           Message envoyé, merci !
         </h3>
         <p className="max-w-md text-gray-600">
-          Nous avons bien reçu votre demande et reviendrons vers vous dans les
-          plus brefs délais pour construire ensemble votre voyage idéal.
+          Nous avons bien reçu votre demande. Nous vous répondons en général
+          sous 24 à 48 heures ouvrées.
         </p>
         <Button
           variant="outline"
@@ -112,7 +112,7 @@ export function ContactForm() {
 
       <div className="space-y-2">
         <label htmlFor="email" className="text-sm font-medium text-gray-700">
-          Email *
+          E-mail *
         </label>
         <input
           id="email"

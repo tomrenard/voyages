@@ -82,7 +82,10 @@ export async function POST(request: Request) {
 
   if (!firstName || !lastName || !message || !isEmail(email)) {
     return NextResponse.json(
-      { error: "Merci de renseigner les champs obligatoires." },
+      {
+        error:
+          "Merci de remplir les champs obligatoires et de vérifier votre adresse e-mail.",
+      },
       { status: 422 },
     );
   }
@@ -90,7 +93,9 @@ export async function POST(request: Request) {
   if (!process.env.RESEND_API_KEY) {
     console.error("RESEND_API_KEY is not configured.");
     return NextResponse.json(
-      { error: "Le service d’envoi est momentanément indisponible." },
+      {
+        error: `Votre message n’a pas pu être envoyé. Réessayez dans quelques minutes ou appelez-nous au ${siteConfig.phone}.`,
+      },
       { status: 500 },
     );
   }
@@ -119,7 +124,7 @@ export async function POST(request: Request) {
       subject: `Nouvelle demande de voyage : ${fullName}`,
       text: [
         `Nom : ${fullName}`,
-        `Email : ${email}`,
+        `E-mail : ${email}`,
         `Téléphone : ${phone || "non renseigné"}`,
         `Code postal : ${postalCodeLabel}`,
         "",
@@ -129,7 +134,7 @@ export async function POST(request: Request) {
       html: `
         <h2>Nouvelle demande depuis le site</h2>
         <p><strong>Nom :</strong> ${escapeHtml(fullName)}</p>
-        <p><strong>Email :</strong> ${escapeHtml(email)}</p>
+        <p><strong>E-mail :</strong> ${escapeHtml(email)}</p>
         <p><strong>Téléphone :</strong> ${escapeHtml(phone || "non renseigné")}</p>
         <p><strong>Code postal :</strong> ${escapeHtml(postalCodeLabel)}</p>
         <p><strong>Projet :</strong></p>

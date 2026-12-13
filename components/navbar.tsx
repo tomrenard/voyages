@@ -34,7 +34,7 @@ const tripTypes: { title: string; href: string; description: string }[] = [
   {
     title: "Circuits",
     href: "/nos-voyages/circuits",
-    description: "Découvrez le monde avec nos circuits organisés.",
+    description: "En petit groupe avec un guide, ou en autotour.",
   },
   {
     title: "Croisières",
@@ -42,9 +42,9 @@ const tripTypes: { title: string; href: string; description: string }[] = [
     description: "Naviguez sur les plus belles mers du monde.",
   },
   {
-    title: "Week-end",
+    title: "Week-ends",
     href: "/nos-voyages/week-end",
-    description: "Évadez-vous le temps d’un week-end inoubliable.",
+    description: "Partez le temps d’un week-end, en France ou en Europe.",
   },
 ];
 

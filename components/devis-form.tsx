@@ -70,9 +70,9 @@ export function DevisForm({
           Demande de devis envoyée, merci !
         </h3>
         <p className="max-w-md text-gray-600">
-          Nous étudions votre projet et revenons vers vous très vite avec une
-          première proposition personnalisée, sans engagement. Une question
-          d’ici là ? Appelez le{" "}
+          Nous étudions votre projet et vous envoyons très vite une première
+          proposition personnalisée, sans engagement. Une question d’ici là ?
+          Appelez le{" "}
           <a
             href={`tel:${siteConfig.phoneE164}`}
             className="text-primary font-medium underline underline-offset-4"
@@ -174,7 +174,7 @@ export function DevisForm({
             </label>
             <select id="duration" name="duration" className={selectClass}>
               <option value="">Sélectionnez…</option>
-              <option>Week-end (2-4 jours)</option>
+              <option>Week-end (2 à 4 jours)</option>
               <option>1 semaine</option>
               <option>2 semaines</option>
               <option>3 semaines ou plus</option>
@@ -223,14 +223,14 @@ export function DevisForm({
               htmlFor="budget"
               className="text-sm font-medium text-gray-700"
             >
-              Budget / personne
+              Budget par personne
             </label>
             <select id="budget" name="budget" className={selectClass}>
               <option value="">Sélectionnez…</option>
               <option>Moins de 1 000 €</option>
-              <option>1 000 – 2 000 €</option>
-              <option>2 000 – 3 500 €</option>
-              <option>3 500 – 5 000 €</option>
+              <option>De 1 000 à 2 000 €</option>
+              <option>De 2 000 à 3 500 €</option>
+              <option>De 3 500 à 5 000 €</option>
               <option>Plus de 5 000 €</option>
               <option>Je ne sais pas encore</option>
             </select>
@@ -298,7 +298,7 @@ export function DevisForm({
 
         <div className="space-y-2">
           <label htmlFor="email" className="text-sm font-medium text-gray-700">
-            Email *
+            E-mail *
           </label>
           <input
             id="email"

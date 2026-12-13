@@ -16,21 +16,21 @@ const envies = [
   },
   {
     title: "Grands circuits",
-    text: "Plusieurs étapes, un fil conducteur, aucun souci.",
+    text: "Plusieurs étapes, un itinéraire pensé de bout en bout.",
     href: "/nos-voyages/circuits",
   },
   {
     title: "Croisières",
-    text: "Fleuves mythiques et plus belles mers du monde.",
+    text: "Des grands fleuves aux plus belles mers du monde.",
     href: "/croisieres",
   },
   {
     title: "Voyages en train",
-    text: "Le paysage qui défile, et le trajet fait partie du voyage.",
+    text: "Le paysage défile : le trajet fait partie du voyage.",
     href: "/nos-voyages/voyages-en-train",
   },
   {
-    title: "Week-ends en Europe",
+    title: "Week-ends",
     text: "Une capitale, deux ou trois jours, l’esprit léger.",
     href: "/nos-voyages/week-end",
   },

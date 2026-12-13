@@ -24,16 +24,16 @@ export function AboutSection() {
           </h2>
           <p className="mt-8 font-serif text-2xl leading-snug text-gray-800 md:text-3xl">
             Chaque voyage commence par une conversation : nous vous écoutons,
-            puis nous construisons l’itinéraire qui vous ressemble.
+            puis nous construisons votre itinéraire.
           </p>
           <div className="mt-10 grid grid-cols-1 gap-6 text-gray-600 md:grid-cols-2">
             <p>
-              Spécialiste de{" "}
+              Spécialiste du{" "}
               <strong className="font-medium text-gray-900">
-                voyages personnalisés depuis {siteConfig.foundedYear}
+                voyage personnalisé depuis {siteConfig.foundedYear}
               </strong>
-              , l’agence met à votre disposition des programmes adaptés à toutes
-              les envies et à tous les budgets.
+              , l’agence vous propose des programmes pour toutes les envies et
+              tous les budgets.
             </p>
             <p>
               Week-end, vacances ou{" "}

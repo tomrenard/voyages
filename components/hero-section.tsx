@@ -29,8 +29,8 @@ export function HeroSection() {
         </h1>
         <p className="mt-6 max-w-xl text-white/90 md:text-xl">
           Depuis {siteConfig.foundedYear}, {siteConfig.advisor} conçoit des
-          voyages personnalisés, à votre rythme et selon votre budget : sur
-          rendez-vous, par téléphone ou en visio.
+          voyages personnalisés, à votre rythme et selon votre budget. Elle vous
+          conseille sur rendez-vous, par téléphone ou en visio.
         </p>
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <Button asChild size="lg">
