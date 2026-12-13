@@ -8,7 +8,7 @@ import weekendImg from "@/public/images/weekend.jpg";
 export const metadata: Metadata = {
   title: "Week-ends et courts séjours",
   description:
-    "Idées de week-ends en Europe et en France. Week-ends en ville, escapades en amoureux et découvertes culturelles.",
+    "Idées de week-ends en France et en Europe : grandes villes, escapades en amoureux et découvertes culturelles.",
   alternates: { canonical: "/nos-voyages/week-end" },
 };
 
@@ -28,7 +28,7 @@ export default function Weekend() {
           </h2>
           <p className="text-lg leading-relaxed text-gray-600">
             Londres, Rome, Barcelone, Prague… Les grandes villes d’Europe sont à
-            quelques heures de chez vous, le temps d’un week-end.
+            quelques heures de chez vous.
           </p>
         </div>
 

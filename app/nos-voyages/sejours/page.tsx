@@ -8,7 +8,7 @@ import sejourImg from "@/public/images/sejour.jpg";
 export const metadata: Metadata = {
   title: "Séjours",
   description:
-    "Séjours tout compris, hôtels-clubs, farniente au soleil… Nos idées de séjours pour se détendre.",
+    "Séjours tout compris, hôtels-clubs, farniente au soleil… Nos idées pour vous détendre.",
   alternates: { canonical: "/nos-voyages/sejours" },
 };
 
@@ -29,7 +29,7 @@ export default function Sejours() {
           <p className="text-lg leading-relaxed text-gray-600">
             Rêves de Voyages vous propose des séjours courts ou longs, pour tous
             les goûts et tous les budgets. Hôtel de charme, club tout compris ou
-            hôtel de luxe : nous trouvons l’adresse qui vous convient.
+            grand hôtel : nous trouvons l’adresse qui vous convient.
           </p>
         </div>
 

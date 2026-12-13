@@ -28,7 +28,7 @@ export default async function Devis({ searchParams }: Props) {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Votre devis gratuit"
-        subtitle="Racontez-nous votre projet : nous vous préparons une proposition sur mesure"
+        subtitle="Racontez-nous votre projet : nous vous préparons une proposition détaillée"
         backgroundImage={heroContact}
       />
 

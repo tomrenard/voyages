@@ -25,10 +25,10 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
     metaTitle: "Voyage sur mesure à New York",
     metaDescription:
       "Partez à New York avec Rêves de Voyages : séjour sur mesure, hôtels bien situés, conseils d’experte et bonnes adresses. Devis gratuit depuis Rennes.",
-    heroSubtitle: "New York, à votre rythme",
+    heroSubtitle: "Manhattan, Brooklyn et Broadway, à votre rythme",
     introTitle: "Pourquoi partir à New York ?",
     intro: [
-      "Première fois à Manhattan ou énième visite : la ville change sans cesse. Entre les classiques incontournables (Times Square, Central Park, la statue de la Liberté) et les quartiers qui montent, Brooklyn en tête : à New York, mieux vaut savoir où aller.",
+      "Première fois à Manhattan ou énième visite : la ville change sans cesse. Entre les grands classiques (Times Square, Central Park, la statue de la Liberté) et les quartiers qui montent, Brooklyn en tête, mieux vaut savoir où aller.",
       "Nous construisons votre séjour selon vos envies : l’hôtel au bon emplacement (le nerf de la guerre à New York), les pass qui valent vraiment le coup, les réservations à faire des semaines à l’avance et les adresses que l’on ne trouve pas dans les guides.",
     ],
     highlights: [
@@ -144,7 +144,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
       },
       {
         title: "Hoi An, la romantique",
-        text: "Maisons jaunes, lampions et tailleurs réputés : la vieille ville est classée par l’Unesco.",
+        text: "Maisons jaunes, lampions et tailleurs réputés, dans une vieille ville classée par l’Unesco.",
       },
       {
         title: "Le delta du Mékong",
@@ -178,7 +178,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
     metaTitle: "Voyage sur mesure en Australie",
     metaDescription:
       "L’Australie sur mesure avec Rêves de Voyages : Sydney, la Grande Barrière de corail, Uluru et la côte ouest. Autotour ou circuit privé, devis gratuit.",
-    heroSubtitle: "Aux antipodes, le grand voyage",
+    heroSubtitle: "Le grand voyage, de Sydney à Uluru",
     introTitle: "Pourquoi partir en Australie ?",
     intro: [
       "Plonger sur la Grande Barrière de corail, regarder le soleil se coucher sur Uluru, longer la Great Ocean Road, croiser kangourous et koalas en liberté, profiter de Sydney et de Melbourne : un continent entier à apprivoiser.",
@@ -194,7 +194,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
         text: "Depuis Cairns ou Port Douglas, plongée ou snorkeling sur le plus grand récif corallien du monde, avec les forêts tropicales du Daintree juste à côté.",
       },
       {
-        title: "Uluru et le Centre Rouge",
+        title: "Uluru et le Centre rouge",
         text: "Le monolithe sacré des Anangu au lever du soleil, les dômes de Kata Tjuta et le silence du désert : le cœur spirituel de l’Australie.",
       },
       {
@@ -277,7 +277,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
   },
   "croisiere-sur-le-nil": {
     slug: "croisiere-sur-le-nil",
-    metaTitle: "Croisière sur mesure sur le Nil",
+    metaTitle: "Croisière sur le Nil, sur mesure",
     metaDescription:
       "Croisière sur le Nil avec Rêves de Voyages : Louxor, Assouan, temples et vallée des Rois, en bateau 5★ ou dahabieh de charme. Devis gratuit depuis Rennes.",
     heroSubtitle:
@@ -302,7 +302,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
       },
       {
         title: "La vie à bord",
-        text: "Thé à la menthe au coucher du soleil, rives qui défilent au rythme lent du fleuve : à bord, on prend son temps.",
+        text: "Thé à la menthe au coucher du soleil, rives qui défilent au rythme lent du fleuve : ici, on prend son temps.",
       },
     ],
     bestSeason:
@@ -367,7 +367,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       {
         question: "Quelle côte choisir à l’île Maurice ?",
         answer:
-          "Le nord pour l’animation et les infrastructures, l’est pour les plus belles plages et les hôtels d’exception, l’ouest pour les couchers de soleil et les activités nautiques, le sud, plus préservé. Nous vous orientons selon la saison et votre style de voyage.",
+          "Le nord pour l’animation et les infrastructures, l’est pour les plus belles plages et les hôtels d’exception, l’ouest pour les couchers de soleil et les activités nautiques, le sud pour sa côte plus sauvage. Nous vous orientons selon la saison et votre style de voyage.",
       },
       {
         question: "Quel budget pour un séjour à l’île Maurice ?",
@@ -398,7 +398,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
         text: "À La Digue, la plage la plus photographiée du monde : blocs de granit, eau turquoise peu profonde et lumière dorée en fin de journée.",
       },
       {
-        title: "La Vallée de Mai à Praslin",
+        title: "La vallée de Mai, à Praslin",
         text: "Forêt primaire classée par l’Unesco, royaume du coco de mer et du perroquet noir.",
       },
       {
@@ -441,17 +441,17 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
     heroSubtitle: "Temples dorés, sourires et plages de sable blanc",
     introTitle: "Pourquoi partir en Thaïlande ?",
     intro: [
-      "La Thaïlande porte bien son surnom de pays du sourire : entre les temples étincelants de Bangkok, les montagnes du nord autour de Chiang Mai, les marchés flottants et les plages bordées de falaises karstiques du sud, elle offre un concentré d’Asie, facile d’accès, accueillant et étonnamment abordable.",
-      "Circuit culturel au nord puis farniente dans les îles, ou séjour balnéaire ponctué d’escapades : nous trouvons avec vous le bon équilibre, avec nos guides francophones, nos hôtels testés et les étapes qui évitent les foules.",
+      "La Thaïlande porte bien son surnom de pays du sourire : entre les temples étincelants de Bangkok, les montagnes du nord autour de Chiang Mai, les marchés flottants et les plages bordées de falaises karstiques du sud, elle offre un concentré d’Asie, dans un pays accueillant où l’on voyage facilement et pour un budget étonnamment doux.",
+      "Circuit culturel au nord puis farniente dans les îles, ou séjour balnéaire ponctué d’escapades : nous trouvons avec vous le bon équilibre, grâce à nos guides francophones, nos hôtels testés et des étapes à l’écart des foules.",
     ],
     highlights: [
       {
         title: "Bangkok la foisonnante",
-        text: "Le Grand Palais et le Bouddha d’émeraude, les klongs en bateau-taxi, la cuisine de rue de Chinatown : une capitale trépidante, à découvrir à votre rythme.",
+        text: "Le Grand Palais et le Bouddha d’émeraude, les klongs en bateau-taxi, la cuisine de rue de Chinatown : une capitale trépidante.",
       },
       {
         title: "Chiang Mai et le nord",
-        text: "Temples de teck, marchés nocturnes, rencontres avec les artisans et refuges d’éléphants respectueux des animaux, dans les montagnes.",
+        text: "Temples de teck, marchés nocturnes, rencontres avec les artisans et, dans les montagnes, des refuges qui prennent soin des éléphants.",
       },
       {
         title: "Krabi et la mer d’Andaman",
@@ -459,7 +459,7 @@ const autresDestinationsContent: Record<string, DestinationContent> = {
       },
       {
         title: "La cuisine thaïe",
-        text: "Pad thaï au wok brûlant, curry vert, mangue au riz gluant : du marché de rue au cours de cuisine, la cuisine thaïe se découvre partout.",
+        text: "Pad thaï au wok brûlant, curry vert, mangue au riz gluant : on en goûte partout, du marché de rue au cours de cuisine.",
       },
     ],
     bestSeason:

@@ -48,7 +48,7 @@ export default function Galerie() {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Galerie photos"
-        subtitle="Quelques images des destinations que nous proposons"
+        subtitle="Des images du monde entier, pour vous donner des idées"
         backgroundImage={heroNew}
       />
 

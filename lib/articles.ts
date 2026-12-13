@@ -203,7 +203,7 @@ export const articles: Article[] = [
     content: [
       {
         type: "p",
-        text: "La Polynésie française se visite toute l’année : il y fait chaud douze mois sur douze, et l’eau du lagon aussi. Mais l’archipel connaît deux saisons bien marquées, et certains moments forts (les baleines, le Heiva, les grandes plongées) n’ont lieu qu’à une période précise. Le voyage étant long et le budget important, mieux vaut choisir ses dates en connaissance de cause. Voici notre guide saison par saison.",
+        text: "La Polynésie française se visite toute l’année : l’air comme l’eau du lagon y restent chauds douze mois sur douze. Mais l’archipel connaît deux saisons bien marquées, et certains moments forts (les baleines, le Heiva, les grandes plongées) n’ont lieu qu’à une période précise. Le voyage étant long et le budget important, mieux vaut choisir ses dates en connaissance de cause. Voici notre guide saison par saison.",
       },
       {
         type: "h2",
@@ -706,7 +706,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Ces deux intersaisons sont la meilleure période pour découvrir les Seychelles. Les alizés faiblissent, la mer est calme et limpide, et l’humidité reste modérée. C’est la période rêvée pour la plongée, le snorkeling et les longues journées de farniente sur les plages d’Anse Lazio ou d’Anse Source d’Argent.",
+        text: "Ces deux intersaisons sont le meilleur moment pour découvrir les Seychelles. Les alizés faiblissent, la mer est calme et limpide, et l’humidité reste modérée. C’est la période rêvée pour la plongée, le snorkeling et les longues journées de farniente sur les plages d’Anse Lazio ou d’Anse Source d’Argent.",
       },
       {
         type: "h2",
@@ -738,7 +738,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Envie d’un séjour aux Seychelles ? Nous construisons chaque itinéraire sur mesure, en fonction de vos envies et de votre budget. Parlons-en.",
+        text: "Un séjour aux Seychelles vous tente ? Nous construisons chaque itinéraire sur mesure, en fonction de vos envies et de votre budget. Parlons-en.",
       },
     ],
   },
@@ -777,7 +777,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Cabine intérieure pour réduire le budget, cabine extérieure avec hublot, balcon privatif pour profiter de la vue, ou suite avec services réservés : le choix dépend du temps que vous comptez passer dans votre cabine. Sur une croisière où vous êtes souvent à terre, une cabine plus simple suffit largement.",
+        text: "Cabine intérieure pour réduire le budget, cabine extérieure avec hublot, balcon privatif pour profiter de la vue, ou suite avec des services réservés à ses occupants : le choix dépend du temps que vous comptez passer dans votre cabine. Sur une croisière où vous êtes souvent à terre, une cabine plus simple suffit largement.",
       },
       {
         type: "h2",
@@ -785,7 +785,7 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Le prix affiché ne dit pas tout. Pensez aux excursions à terre, aux boissons, aux pourboires d’équipage et aux éventuels forfaits (Wi-Fi, restaurants de spécialité). Certaines compagnies proposent des formules tout compris qui simplifient le budget.",
+        text: "Le prix affiché ne dit pas tout. Pensez aux excursions à terre, aux boissons, aux pourboires d’équipage et aux éventuels forfaits (Wi-Fi, restaurants de spécialité). Certaines compagnies proposent des formules tout compris qui rendent le budget plus facile à prévoir.",
       },
       {
         type: "h2",
@@ -847,11 +847,11 @@ export const articles: Article[] = [
       },
       {
         type: "p",
-        text: "Passeport, visa, vaccins recommandés, validité des documents au nom d’épouse ou d’époux : nous vous aidons pour chaque démarche, pour que vous partiez l’esprit tranquille.",
+        text: "Passeport, visa, vaccins recommandés, validité des documents au nom d’épouse ou d’époux : nous vous aidons dans chaque démarche, pour que vous partiez l’esprit tranquille.",
       },
       {
         type: "p",
-        text: "Vous préparez votre mariage ? Parlons de votre voyage de noces dès maintenant : plus nous nous y prenons tôt, plus le choix est large.",
+        text: "Vous préparez votre mariage ? Parlons de votre voyage de noces dès maintenant : plus on s’y prend tôt, plus le choix est large.",
       },
     ],
   },

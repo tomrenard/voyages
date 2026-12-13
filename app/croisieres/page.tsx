@@ -10,7 +10,7 @@ import croisiereImg from "@/public/images/croisiere.jpg";
 export const metadata: Metadata = {
   title: "Croisières",
   description:
-    "Croisières en mer, croisières fluviales, tours du monde… Naviguez sur les plus belles mers avec Rêves de Voyages.",
+    "Croisières en mer ou sur les fleuves, tours du monde… Rêves de Voyages trouve avec vous le navire qui vous correspond.",
   alternates: { canonical: "/croisieres" },
 };
 

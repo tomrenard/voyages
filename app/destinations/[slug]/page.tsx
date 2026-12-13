@@ -221,7 +221,7 @@ export default async function DestinationPage({ params }: Props) {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-gray-600">
-                Prix indicatifs : votre devis tient compte de vos dates et de
+                Prix indicatifs : votre devis tiendra compte de vos dates et de
                 vos choix. {siteConfig.advisor} vous prépare une proposition
                 personnalisée, sans engagement.
               </p>

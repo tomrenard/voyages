@@ -40,7 +40,7 @@ export default function Contact() {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Contactez-nous"
-        subtitle="Parlons de votre prochain voyage."
+        subtitle="Parlons de votre prochain voyage"
         backgroundImage={heroContact}
       />
 

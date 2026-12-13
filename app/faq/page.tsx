@@ -18,7 +18,7 @@ const faq = [
   {
     question: "Comment fonctionne votre agence de voyages ?",
     answer:
-      "Rêves de Voyages est une agence indépendante installée près de Rennes, sans boutique : les échanges se font par téléphone, en visioconférence ou en personne, sur rendez-vous, et Véronique peut aussi se déplacer à votre domicile. Vous décrivez votre projet, Véronique construit une proposition personnalisée et vous l’affinez avec elle jusqu’à ce qu’elle vous convienne. Vous partez ensuite l’esprit tranquille, avec une assistance avant, pendant et après le voyage.",
+      "Rêves de Voyages est une agence indépendante installée près de Rennes, sans boutique : les échanges se font par téléphone, en visioconférence ou en personne, sur rendez-vous, et Véronique peut aussi se déplacer à votre domicile. Vous décrivez votre projet, Véronique construit une proposition personnalisée, que vous affinez ensemble jusqu’à ce qu’elle vous convienne. Vous partez ensuite l’esprit tranquille, avec une assistance avant, pendant et après le voyage.",
   },
   {
     question: "Le devis est-il vraiment gratuit ?",
@@ -26,13 +26,13 @@ const faq = [
       "Oui : la demande de devis est gratuite et sans engagement. Vous recevez une première proposition détaillée et restez libre de votre décision.",
   },
   {
-    question: "Passer par vous coûte-t-il plus cher que réserver en ligne ?",
+    question: "Passer par vous coûte-t-il plus cher que de réserver en ligne ?",
     answer:
-      "Rarement, et c’est même souvent l’inverse, à prestations égales : nous travaillons avec les mêmes tour-opérateurs que les grandes enseignes et négocions les tarifs pour vous. Surtout, vous bénéficiez d’un conseil expert, un itinéraire réellement adapté et un interlocuteur unique en cas d’imprévu, ce qu’aucune plateforme n’offre.",
+      "Rarement. À prestations égales, c’est même souvent l’inverse : nous travaillons avec les mêmes tour-opérateurs que les grandes enseignes et négocions les tarifs pour vous. Surtout, vous bénéficiez d’un conseil expert, d’un itinéraire réellement adapté et d’un interlocuteur unique en cas d’imprévu, ce qu’aucune plateforme n’offre.",
   },
   {
     question: "Quelles garanties offre votre agence ?",
-    answer: `Nous sommes immatriculés au registre des opérateurs de voyages d’Atout France (${legal.atoutFrance}), couverts par la garantie financière de l’APST (qui protège vos fonds et votre rapatriement, même en cas de défaillance de l’agence) et par une assurance responsabilité civile professionnelle MMA.`,
+    answer: `Nous sommes immatriculés au registre des opérateurs de voyages et de séjours d’Atout France (${legal.atoutFrance}), couverts par la garantie financière de l’APST (qui protège vos fonds et votre rapatriement, même en cas de défaillance de l’agence) et par une assurance responsabilité civile professionnelle MMA.`,
   },
   {
     question: "Comment se passe le paiement ?",
@@ -42,7 +42,7 @@ const faq = [
   {
     question: "Puis-je modifier ou annuler mon voyage ?",
     answer:
-      "Oui, selon les conditions de l’organisateur du voyage, communiquées avant la réservation. Selon la date de votre demande, des frais peuvent vous être facturés. Nous vous recommandons une assurance multirisque (annulation, bagages, rapatriement) et vous proposons systématiquement les options adaptées.",
+      "Oui, selon les conditions de l’organisateur du voyage, communiquées avant la réservation. Des frais peuvent vous être facturés, en fonction de la date de votre demande. Nous vous recommandons une assurance multirisque (annulation, bagages, rapatriement) et vous proposons systématiquement les options adaptées.",
   },
   {
     question: "Qui s’occupe des formalités (passeport, visa, santé) ?",

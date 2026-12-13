@@ -9,9 +9,9 @@ import { coupsDeCoeur } from "@/lib/destinations";
 import heroNew from "@/public/images/hero-new.jpg";
 
 export const metadata: Metadata = {
-  title: "Agence de voyages sur mesure haut de gamme près de Rennes (Bruz)",
+  title: "Agence de voyages sur mesure près de Rennes (Bruz)",
   description:
-    "Votre agence de voyages à Bruz, près de Rennes, depuis 2006 : voyages sur mesure, séjours, circuits et croisières. Conseil personnalisé en visio, par téléphone ou sur rendez-vous.",
+    "Votre agence de voyages haut de gamme à Bruz, près de Rennes : voyages sur mesure, séjours, circuits et croisières, en visio, par téléphone ou sur rendez-vous.",
   alternates: { canonical: "/agence-de-voyages-rennes" },
 };
 
@@ -19,7 +19,7 @@ const faq = [
   {
     question: "Où se trouve votre agence de voyages ?",
     answer:
-      "Rêves de Voyages est une agence indépendante installée à Bruz, dans la métropole rennaise. Nous ne recevons pas dans une boutique : nous vous conseillons sur rendez-vous, par téléphone, en visioconférence ou en personne, et Véronique peut se déplacer à votre domicile. Un service plus souple, aux mêmes garanties qu’une agence de quartier.",
+      "Rêves de Voyages est une agence indépendante installée à Bruz, dans la métropole rennaise. Nous ne recevons pas dans une boutique : nous vous conseillons sur rendez-vous, par téléphone, en visioconférence ou en personne, et Véronique peut se déplacer à votre domicile. Un service plus souple, avec les mêmes garanties qu’une agence de quartier.",
   },
   {
     question: "Quels types de voyages organisez-vous depuis Rennes ?",
@@ -28,7 +28,7 @@ const faq = [
   },
   {
     question: "Quelles garanties offre votre agence ?",
-    answer: `Nous sommes immatriculés au registre des opérateurs de voyages d’Atout France (${siteConfig.legal.atoutFrance}), couverts par la garantie financière de l’APST et une assurance responsabilité civile professionnelle MMA. Vos fonds et votre rapatriement sont protégés, comme l’exige le Code du tourisme.`,
+    answer: `Nous sommes immatriculés au registre des opérateurs de voyages et de séjours d’Atout France (${siteConfig.legal.atoutFrance}), couverts par la garantie financière de l’APST et une assurance responsabilité civile professionnelle MMA. Vos fonds et votre rapatriement sont protégés, comme l’exige le Code du tourisme.`,
   },
   {
     question: "Pourquoi passer par une agence plutôt que réserver en ligne ?",
@@ -57,7 +57,7 @@ export default function AgenceDeVoyagesRennes() {
 
       <PageHeader
         title="Votre agence de voyages près de Rennes"
-        subtitle="Le sur-mesure d’une agence indépendante installée à Bruz, au service des voyageurs rennais depuis 2006"
+        subtitle="Le sur-mesure d’une agence indépendante de Bruz, au service des voyageurs rennais depuis 2006"
         backgroundImage={heroNew}
       />
 
@@ -71,12 +71,11 @@ export default function AgenceDeVoyagesRennes() {
             Installée à Bruz, aux portes de Rennes,{" "}
             <strong>Rêves de Voyages</strong> accompagne depuis{" "}
             {siteConfig.foundedYear} les voyageurs de Rennes, de Bruz et de
-            toute l’Ille-et-Vilaine dans la création de voyages qui leur
-            ressemblent : séjours, circuits, croisières, voyages de noces et
-            week-ends.
+            toute l’Ille-et-Vilaine dans la préparation de leurs voyages :
+            séjours, circuits, croisières, voyages de noces et week-ends.
           </p>
           <p className="mb-8 text-lg leading-relaxed text-gray-600">
-            {siteConfig.advisor}, votre conseillère, vous reçoit sur
+            {siteConfig.advisor}, votre conseillère, vous accompagne sur
             rendez-vous, par téléphone ou en visioconférence : la proximité
             d’une agence de quartier, la liberté en plus.
           </p>

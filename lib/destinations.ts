@@ -32,7 +32,7 @@ export const coupsDeCoeur: Destination[] = [
     slug: "new-york",
     title: "New York",
     blurb:
-      "Gratte-ciel, quartiers animés, Central Park et Broadway : la grande ville, à votre rythme.",
+      "Gratte-ciel, quartiers animés, Central Park et Broadway : la grande ville, avec nos bonnes adresses.",
     image: coupNewYork,
     imageAlt:
       "Les gratte-ciel de Lower Manhattan et le One World Trade Center au soleil couchant, vus depuis l’Hudson",
@@ -41,7 +41,7 @@ export const coupsDeCoeur: Destination[] = [
     slug: "sicile-orientale",
     title: "Sicile orientale",
     blurb:
-      "L’Etna, Taormine, Syracuse et une cuisine généreuse : le meilleur de la Sicile orientale.",
+      "L’Etna, Taormine, Syracuse et une cuisine généreuse : le meilleur de l’île.",
     image: coupSicile,
     imageAlt:
       "Le théâtre antique de Taormine avec l’Etna enneigé en arrière-plan, en Sicile",
@@ -77,7 +77,7 @@ export const coupsDeCoeur: Destination[] = [
     slug: "croisiere-sur-le-nil",
     title: "Croisière sur le Nil",
     blurb:
-      "Remontez le fil de l’Histoire entre temples millénaires et felouques, au rythme paisible du Nil.",
+      "Remontez le fil de l’Histoire entre temples millénaires et felouques, au rythme paisible du fleuve.",
     image: coupNil,
     imageAlt: "Felouques naviguant sur le Nil au coucher du soleil, à Assouan",
   },

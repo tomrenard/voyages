@@ -11,7 +11,7 @@ import surMesure from "@/public/images/sur-mesure.jpg";
 export const metadata: Metadata = {
   title: "Voyage sur mesure",
   description:
-    "Rêves de Voyages construit votre voyage avec vous : itinéraire personnalisé, hôtels de charme et visites choisies selon vos envies.",
+    "Un voyage personnalisé avec Rêves de Voyages : itinéraire, hôtels de charme et visites choisis selon vos envies.",
   alternates: { canonical: "/voyage-sur-mesure" },
 };
 
@@ -30,9 +30,9 @@ export default function VoyageSurMesure() {
             L’art du voyage personnalisé
           </h2>
           <p className="mb-8 text-lg leading-relaxed text-gray-600">
-            Rêves de Voyages part de vos envies et de votre budget pour
-            construire un voyage personnalisé. Nous choisissons avec vous chaque
-            étape, chaque hébergement et chaque visite.
+            Rêves de Voyages part de vos envies et de votre budget. Nous
+            choisissons avec vous chaque étape, chaque hébergement et chaque
+            visite.
           </p>
           <Button
             asChild
