@@ -31,7 +31,7 @@ export default function MentionsLegales() {
                 utilisateurs du site{" "}
                 <a
                   href={siteUrl}
-                  className="text-primary underline underline-offset-4"
+                  className="text-primary wrap-anywhere underline underline-offset-4"
                 >
                   {siteUrl}
                 </a>{" "}
@@ -56,20 +56,24 @@ export default function MentionsLegales() {
                   <strong>SIREN</strong> : {legal.siren}
                 </li>
                 <li>
-                  <strong>SIRET</strong> : {legal.siret}
+                  <strong>SIRET</strong> :{" "}
+                  <span className="whitespace-nowrap">{legal.siret}</span>
                 </li>
                 <li>
-                  <strong>RCS</strong> : {legal.rcs}
+                  <strong>RCS</strong> :{" "}
+                  <span className="whitespace-nowrap">{legal.rcs}</span>
                 </li>
                 <li>
                   <strong>Code APE</strong> : {legal.ape} (Activités des agences
                   de voyage)
                 </li>
                 <li>
-                  <strong>Téléphone</strong> : {siteConfig.phone}
+                  <strong>Téléphone</strong> :{" "}
+                  <span className="whitespace-nowrap">{siteConfig.phone}</span>
                 </li>
                 <li>
-                  <strong>E-mail</strong> : {siteConfig.email}
+                  <strong>E-mail</strong> :{" "}
+                  <span className="wrap-anywhere">{siteConfig.email}</span>
                 </li>
                 <li>
                   <strong>Directrice de la publication</strong> : Véronique

@@ -44,7 +44,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="inline-block text-sm text-gray-300 underline underline-offset-4 transition-colors hover:text-[#C5A059]"
             >
-              ★ Laissez-nous un avis Google
+              ★ Laisser un avis Google
             </a>
           </div>
 

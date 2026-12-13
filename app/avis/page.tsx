@@ -49,7 +49,7 @@ export default function Avis() {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="flex h-full flex-col rounded-xl border border-gray-100 bg-white p-8 shadow-sm"
+              className="flex h-full flex-col rounded-xl border border-gray-100 bg-white p-8 shadow-sm md:last:odd:col-span-2 md:last:odd:w-[calc(50%-1rem)] md:last:odd:justify-self-center"
             >
               <div className="mb-6 flex items-start justify-between">
                 <div className="flex gap-1">
@@ -94,7 +94,7 @@ export default function Avis() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              ★ Laissez-nous un avis Google
+              ★ Laisser un avis Google
             </a>
           </Button>
         </div>

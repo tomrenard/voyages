@@ -324,7 +324,9 @@ export default function ConditionsDeVente() {
                 Toute non-conformité constatée sur place doit être signalée sans
                 retard afin de permettre sa résolution. Après le retour, toute
                 réclamation doit être adressée par écrit à l’agence (courrier ou
-                e-mail à {siteConfig.email}), accompagnée des justificatifs.
+                e-mail à{" "}
+                <span className="wrap-anywhere">{siteConfig.email}</span>),
+                accompagnée des justificatifs.
               </p>
               <p>
                 À défaut de réponse satisfaisante dans un délai de 60 jours, le

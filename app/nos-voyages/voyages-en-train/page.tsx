@@ -280,7 +280,7 @@ export default function VoyagesEnTrain() {
                 <div className="mt-4 flex flex-wrap items-baseline gap-x-6 gap-y-2">
                   <p className="font-serif text-xl text-gray-900">
                     {trip.priceFrom
-                      ? `À partir de ${formatEuros(trip.priceFrom)} € / pers.`
+                      ? `À partir de ${formatEuros(trip.priceFrom)} € / pers.`
                       : "Prix sur devis"}
                   </p>
                   <Link
