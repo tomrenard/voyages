@@ -82,7 +82,10 @@ export async function POST(request: Request) {
 
   if (!firstName || !lastName || !message || !isEmail(email)) {
     return NextResponse.json(
-      { error: "Merci de renseigner les champs obligatoires." },
+      {
+        error:
+          "Merci de remplir les champs obligatoires et de vérifier votre adresse e-mail.",
+      },
       { status: 422 },
     );
   }
@@ -90,7 +93,9 @@ export async function POST(request: Request) {
   if (!process.env.RESEND_API_KEY) {
     console.error("RESEND_API_KEY is not configured.");
     return NextResponse.json(
-      { error: "Le service d'envoi est momentanément indisponible." },
+      {
+        error: `Votre message n’a pas pu être envoyé. Réessayez dans quelques minutes ou appelez-nous au ${siteConfig.phone}.`,
+      },
       { status: 500 },
     );
   }
@@ -116,23 +121,23 @@ export async function POST(request: Request) {
       from,
       to,
       replyTo: email,
-      subject: `Nouvelle demande de voyage : ${fullName}`,
+      subject: `Nouvelle demande de voyage : ${fullName}`,
       text: [
-        `Nom : ${fullName}`,
-        `Email : ${email}`,
-        `Téléphone : ${phone || "non renseigné"}`,
-        `Code postal : ${postalCodeLabel}`,
+        `Nom : ${fullName}`,
+        `E-mail : ${email}`,
+        `Téléphone : ${phone || "non renseigné"}`,
+        `Code postal : ${postalCodeLabel}`,
         "",
-        "Projet :",
+        "Projet :",
         message,
       ].join("\n"),
       html: `
         <h2>Nouvelle demande depuis le site</h2>
-        <p><strong>Nom :</strong> ${escapeHtml(fullName)}</p>
-        <p><strong>Email :</strong> ${escapeHtml(email)}</p>
-        <p><strong>Téléphone :</strong> ${escapeHtml(phone || "non renseigné")}</p>
-        <p><strong>Code postal :</strong> ${escapeHtml(postalCodeLabel)}</p>
-        <p><strong>Projet :</strong></p>
+        <p><strong>Nom :</strong> ${escapeHtml(fullName)}</p>
+        <p><strong>E-mail :</strong> ${escapeHtml(email)}</p>
+        <p><strong>Téléphone :</strong> ${escapeHtml(phone || "non renseigné")}</p>
+        <p><strong>Code postal :</strong> ${escapeHtml(postalCodeLabel)}</p>
+        <p><strong>Projet :</strong></p>
         <p>${escapeHtml(message).replace(/\n/g, "<br>")}</p>
       `,
     });
@@ -140,7 +145,7 @@ export async function POST(request: Request) {
     if (error) {
       console.error("Resend error:", error);
       return NextResponse.json(
-        { error: "L'envoi a échoué. Merci de réessayer." },
+        { error: "L’envoi a échoué. Merci de réessayer." },
         { status: 502 },
       );
     }

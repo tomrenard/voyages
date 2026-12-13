@@ -10,28 +10,28 @@ const envies = [
     href: "/actualites/organiser-son-voyage-de-noces",
   },
   {
-    title: "Soleil d'hiver",
+    title: "Soleil d’hiver",
     text: "Où trouver la chaleur de décembre à mars.",
     href: "/actualites/ou-partir-au-soleil-en-hiver",
   },
   {
     title: "Grands circuits",
-    text: "Plusieurs étapes, un fil conducteur, aucun souci.",
+    text: "Plusieurs étapes, un itinéraire pensé de bout en bout.",
     href: "/nos-voyages/circuits",
   },
   {
     title: "Croisières",
-    text: "Fleuves mythiques et plus belles mers du monde.",
+    text: "Des grands fleuves aux plus belles mers du monde.",
     href: "/croisieres",
   },
   {
     title: "Voyages en train",
-    text: "Le paysage qui défile, et le trajet fait partie du voyage.",
+    text: "Le paysage défile : le trajet fait partie du voyage.",
     href: "/nos-voyages/voyages-en-train",
   },
   {
-    title: "Week-ends en Europe",
-    text: "Une capitale, deux ou trois jours, l'esprit léger.",
+    title: "Week-ends",
+    text: "Une capitale, deux ou trois jours, l’esprit léger.",
     href: "/nos-voyages/week-end",
   },
 ];
@@ -43,11 +43,11 @@ export function EnviesSection() {
         <div className="lg:col-span-4">
           <p className="eyebrow">Par envie</p>
           <h2 className="mt-4 font-serif text-5xl leading-tight text-gray-900">
-            Et vous, de quoi avez-vous envie ?
+            Et vous, de quoi avez-vous envie ?
           </h2>
           <p className="mt-6 max-w-sm text-gray-600">
-            Pas encore de destination en tête ? Partez d'une envie, nous
-            trouverons ensemble l'endroit qui lui ressemble.
+            Pas encore de destination en tête ? Partez d’une envie, nous
+            trouverons ensemble l’endroit qui lui ressemble.
           </p>
         </div>
         <ul className="border-b border-gray-300 lg:col-span-8">

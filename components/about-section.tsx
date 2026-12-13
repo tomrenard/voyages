@@ -18,37 +18,38 @@ export function AboutSection() {
           />
         </div>
         <div className="lg:col-span-7">
-          <p className="eyebrow">L'agence</p>
+          <p className="eyebrow">L’agence</p>
           <h2 className="mt-4 font-serif text-4xl leading-tight text-gray-900 md:text-5xl">
             Rêves de Voyages, votre agence de voyages à Bruz, près de Rennes
           </h2>
           <p className="mt-8 font-serif text-2xl leading-snug text-gray-800 md:text-3xl">
-            Chaque voyage commence par une conversation : nous vous écoutons,
-            puis nous construisons l'itinéraire qui vous ressemble.
+            Chaque voyage commence par une conversation : nous vous écoutons,
+            puis nous construisons votre itinéraire.
           </p>
           <div className="mt-10 grid grid-cols-1 gap-6 text-gray-600 md:grid-cols-2">
             <p>
-              Spécialiste de{" "}
+              Spécialiste du{" "}
               <strong className="font-medium text-gray-900">
-                voyages personnalisés depuis {siteConfig.foundedYear}
+                voyage personnalisé depuis {siteConfig.foundedYear}
               </strong>
-              , l'agence met à votre disposition des programmes adaptés à toutes
-              les envies et à tous les budgets.
+              , l’agence vous propose des programmes pour toutes les envies et
+              tous les budgets.
             </p>
             <p>
               Week-end, vacances ou{" "}
               <strong className="font-medium text-gray-900">
                 voyage de noces
-              </strong>{" "}
-              : {siteConfig.advisor} vous accompagne avant, pendant et après
-              votre voyage, de l'océan Indien aux grandes capitales européennes.
+              </strong>
+              {"\u00a0"}: {siteConfig.advisor} vous accompagne avant, pendant et
+              après votre voyage, de l’océan Indien aux grandes capitales
+              européennes.
             </p>
           </div>
           <Link
             href="/reves-de-voyages"
             className="group hover:text-primary mt-10 inline-flex items-center gap-2 text-sm font-medium tracking-wide text-gray-900"
           >
-            Découvrir l'agence
+            Découvrir l’agence
             <ArrowRight
               className="h-4 w-4 transition-transform group-hover:translate-x-1"
               aria-hidden="true"

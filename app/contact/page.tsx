@@ -8,7 +8,7 @@ import heroContact from "@/public/images/hero-contact.jpg";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contactez Rêves de Voyages pour préparer votre prochain voyage : devis gratuit, conseil sur mesure, sur rendez-vous, par téléphone ou en visioconférence.",
+    "Contactez Rêves de Voyages pour préparer votre prochain voyage : devis gratuit, conseil sur mesure, sur rendez-vous, par téléphone ou en visioconférence.",
   alternates: { canonical: "/contact" },
 };
 
@@ -16,7 +16,7 @@ const channels = [
   {
     icon: CalendarCheck,
     title: "Sur rendez-vous",
-    text: "Prenez rendez-vous pour un échange dédié à votre projet de voyage.",
+    text: "Prenez rendez-vous pour parler de votre projet de voyage.",
   },
   {
     icon: Phone,
@@ -40,7 +40,7 @@ export default function Contact() {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Contactez-nous"
-        subtitle="Prêt à réaliser votre rêve ? Discutons de votre projet."
+        subtitle="Parlons de votre prochain voyage"
         backgroundImage={heroContact}
       />
 
@@ -52,9 +52,8 @@ export default function Contact() {
                 Envoyez-nous un message
               </h2>
               <p className="text-gray-600">
-                Remplissez le formulaire ci-dessous et nous vous recontacterons
-                dans les plus brefs délais pour construire ensemble votre voyage
-                idéal.
+                Décrivez votre projet dans le formulaire ci-dessous : nous vous
+                répondrons rapidement.
               </p>
             </div>
 
@@ -110,8 +109,8 @@ export default function Contact() {
                   <Mail className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-gray-900">Email</h4>
-                  <p className="group-hover:text-primary break-all text-gray-600 transition-colors">
+                  <h4 className="font-bold text-gray-900">E-mail</h4>
+                  <p className="group-hover:text-primary wrap-anywhere text-gray-600 transition-colors">
                     {siteConfig.email}
                   </p>
                 </div>

@@ -1,10 +1,11 @@
 import { Metadata } from "next";
 import { siteConfig, siteUrl } from "@/lib/site";
+import { nbsp } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Mentions Légales",
+  title: "Mentions légales",
   description:
-    "Mentions légales du site Rêves de Voyages : éditeur, hébergeur, immatriculation et informations légales de l'agence de voyages.",
+    "Mentions légales du site Rêves de Voyages : éditeur, hébergeur, immatriculation et informations légales de l’agence de voyages.",
   alternates: { canonical: "/mentions-legales" },
 };
 
@@ -15,7 +16,7 @@ export default function MentionsLegales() {
     <div className="flex min-h-screen flex-col bg-gray-50">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <h1 className="mb-12 text-center font-serif text-4xl font-bold text-gray-900">
-          Mentions Légales
+          Mentions légales
         </h1>
 
         <div className="space-y-10 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
@@ -30,47 +31,53 @@ export default function MentionsLegales() {
                 utilisateurs du site{" "}
                 <a
                   href={siteUrl}
-                  className="text-primary underline underline-offset-4"
+                  className="text-primary wrap-anywhere underline underline-offset-4"
                 >
                   {siteUrl}
                 </a>{" "}
                 l’identité des différents intervenants dans le cadre de sa
-                réalisation et de son suivi :
+                réalisation et de son suivi :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
-                  <strong>Dénomination</strong> : Rêves de Voyages, EURL{" "}
+                  <strong>Dénomination</strong> : Rêves de Voyages, EURL{" "}
                   {siteConfig.legalName}
                 </li>
                 <li>
-                  <strong>Forme juridique</strong> : Entreprise unipersonnelle à
-                  responsabilité limitée (EURL) au capital de {legal.capital}
+                  <strong>Forme juridique</strong> : Entreprise unipersonnelle à
+                  responsabilité limitée (EURL) au capital de{" "}
+                  {nbsp(legal.capital)}
                 </li>
                 <li>
-                  <strong>Siège social</strong> : {legal.address},{" "}
+                  <strong>Siège social</strong> : {legal.address},{" "}
                   {legal.postalCode} {legal.city}
                 </li>
                 <li>
-                  <strong>SIREN</strong> : {legal.siren}
+                  <strong>SIREN</strong> :{" "}
+                  <span className="whitespace-nowrap">{legal.siren}</span>
                 </li>
                 <li>
-                  <strong>SIRET</strong> : {legal.siret}
+                  <strong>SIRET</strong> :{" "}
+                  <span className="whitespace-nowrap">{legal.siret}</span>
                 </li>
                 <li>
-                  <strong>RCS</strong> : {legal.rcs}
+                  <strong>RCS</strong> :{" "}
+                  <span className="whitespace-nowrap">{legal.rcs}</span>
                 </li>
                 <li>
-                  <strong>Code APE</strong> : {legal.ape} (Activités des agences
+                  <strong>Code APE</strong> : {legal.ape} (Activités des agences
                   de voyage)
                 </li>
                 <li>
-                  <strong>Téléphone</strong> : {siteConfig.phone}
+                  <strong>Téléphone</strong> :{" "}
+                  <span className="whitespace-nowrap">{siteConfig.phone}</span>
                 </li>
                 <li>
-                  <strong>Email</strong> : {siteConfig.email}
+                  <strong>E-mail</strong> :{" "}
+                  <span className="wrap-anywhere">{siteConfig.email}</span>
                 </li>
                 <li>
-                  <strong>Directrice de la publication</strong> : Véronique
+                  <strong>Directrice de la publication</strong> : Véronique
                   Guyomard
                 </li>
               </ul>
@@ -84,21 +91,21 @@ export default function MentionsLegales() {
             <div className="space-y-2 leading-relaxed text-gray-600">
               <p>
                 Conformément au Code du tourisme, l’agence exerce son activité
-                sous les références suivantes :
+                sous les références suivantes :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
-                  <strong>Immatriculation Atout France</strong> :{" "}
+                  <strong>Immatriculation Atout France</strong> :{" "}
                   {legal.atoutFrance}
                 </li>
                 <li>
-                  <strong>Garantie financière</strong> : {legal.guarantee}
+                  <strong>Garantie financière</strong> : {legal.guarantee}
                 </li>
                 <li>
                   <strong>
                     Assurance responsabilité civile professionnelle
-                  </strong>{" "}
-                  : {legal.insurance}
+                  </strong>
+                  {"\u00a0"}: {legal.insurance}
                 </li>
               </ul>
             </div>
@@ -111,7 +118,8 @@ export default function MentionsLegales() {
             <div className="leading-relaxed text-gray-600">
               <p>
                 Le site est hébergé par <strong>Vercel Inc.</strong>, 340 S
-                Lemon Ave #4133, Walnut, CA 91789, États-Unis,{" "}
+                Lemon Ave #4133, Walnut, CA 91789, États-Unis, téléphone :
+                +1 559 288 7060,{" "}
                 <a
                   href="https://vercel.com"
                   className="text-primary underline underline-offset-4"
@@ -190,7 +198,7 @@ export default function MentionsLegales() {
                 de réponse satisfaisante dans un délai de 60 jours, vous pouvez
                 saisir gratuitement le médiateur du Tourisme et du Voyage, dont
                 les coordonnées et modalités de saisine sont disponibles sur son
-                site :
+                site :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
@@ -208,19 +216,6 @@ export default function MentionsLegales() {
                   </a>
                 </li>
               </ul>
-              <p>
-                Vous pouvez également utiliser la plateforme européenne de
-                règlement en ligne des litiges :{" "}
-                <a
-                  href="https://ec.europa.eu/consumers/odr/"
-                  className="text-primary underline underline-offset-4"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  ec.europa.eu/consumers/odr
-                </a>
-                .
-              </p>
             </div>
           </section>
 

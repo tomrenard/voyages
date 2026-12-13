@@ -6,9 +6,9 @@ import { siteConfig } from "@/lib/site";
 import heroContact from "@/public/images/hero-contact.jpg";
 
 export const metadata: Metadata = {
-  title: "Devis Gratuit pour un Voyage sur Mesure",
+  title: "Devis gratuit pour un voyage sur mesure",
   description:
-    "Demandez votre devis gratuit et sans engagement : destination, dates, budget. Rêves de Voyages construit une proposition personnalisée pour votre prochain voyage.",
+    "Demandez votre devis gratuit et sans engagement : destination, dates, budget. Rêves de Voyages construit une proposition personnalisée pour votre prochain voyage.",
   alternates: { canonical: "/devis" },
 };
 
@@ -28,7 +28,7 @@ export default async function Devis({ searchParams }: Props) {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Votre devis gratuit"
-        subtitle="Racontez-nous votre projet : nous revenons vers vous avec une proposition sur mesure"
+        subtitle="Racontez-nous votre projet : nous vous préparons une proposition détaillée"
         backgroundImage={heroContact}
       />
 
@@ -42,13 +42,13 @@ export default async function Devis({ searchParams }: Props) {
             },
             {
               icon: Sparkles,
-              title: "100 % sur mesure",
+              title: "100 % sur mesure",
               text: `Un projet construit avec ${siteConfig.advisor}, selon vos envies.`,
             },
             {
               icon: ShieldCheck,
               title: "Sans engagement",
-              text: "Le devis est gratuit : vous décidez ensuite, librement.",
+              text: "Le devis est gratuit : vous décidez ensuite, librement.",
             },
           ].map((item, idx) => (
             <div
@@ -74,14 +74,14 @@ export default async function Devis({ searchParams }: Props) {
         </div>
 
         <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-gray-500">
-          Vous préférez en parler de vive voix ? Appelez-nous au{" "}
+          Vous préférez en parler de vive voix ? Appelez-nous au{" "}
           <a
             href={`tel:${siteConfig.phoneE164}`}
             className="text-primary font-medium hover:underline"
           >
             {siteConfig.phone}
-          </a>{" "}
-          : {siteConfig.advisor} vous répond avec plaisir.
+          </a>
+          {"\u00a0"}: {siteConfig.advisor} vous répond avec plaisir.
         </p>
       </div>
     </div>

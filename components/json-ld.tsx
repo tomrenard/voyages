@@ -41,7 +41,7 @@ export default function JsonLd() {
       "Séjours",
       "Circuits",
       "Voyages en train",
-      "Week-ends en Europe",
+      "Week-ends et courts séjours",
     ],
     sameAs: [siteConfig.social.facebook, siteConfig.social.instagram],
   };

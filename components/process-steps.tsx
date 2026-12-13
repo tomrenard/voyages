@@ -1,23 +1,23 @@
 export const processSteps = [
   {
     step: "01",
-    title: "Rencontre & Échange",
+    title: "Rencontre et échange",
     text: "Nous discutons de vos envies, de votre rythme et de votre budget.",
   },
   {
     step: "02",
     title: "Création",
-    text: "Nous élaborons une première proposition détaillée et sur-mesure.",
+    text: "Nous élaborons une première proposition détaillée et sur mesure.",
   },
   {
     step: "03",
     title: "Ajustements",
-    text: "Nous affinons ensemble le projet jusqu'à ce qu'il soit parfait.",
+    text: "Nous affinons ensemble le projet jusqu’à ce qu’il vous convienne.",
   },
   {
     step: "04",
     title: "Voyage",
-    text: "Partez l'esprit tranquille avec notre carnet de voyage et notre assistance.",
+    text: "Partez l’esprit tranquille avec notre carnet de voyage et notre assistance.",
   },
 ];
 

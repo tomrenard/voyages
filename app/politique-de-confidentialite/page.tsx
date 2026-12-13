@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { siteConfig, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Politique de Confidentialité",
+  title: "Politique de confidentialité",
   description:
     "Politique de confidentialité et de protection des données personnelles du site Rêves de Voyages, conformément au RGPD.",
   alternates: { canonical: "/politique-de-confidentialite" },
@@ -13,7 +13,7 @@ export default function PolitiqueDeConfidentialite() {
     <div className="flex min-h-screen flex-col bg-gray-50">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <h1 className="mb-12 text-center font-serif text-4xl font-bold text-gray-900">
-          Politique de Confidentialité
+          Politique de confidentialité
         </h1>
 
         <div className="space-y-10 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
@@ -39,7 +39,7 @@ export default function PolitiqueDeConfidentialite() {
                 contacter à l’adresse{" "}
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="text-primary break-all hover:underline"
+                  className="text-primary wrap-anywhere hover:underline"
                 >
                   {siteConfig.email}
                 </a>
@@ -59,10 +59,10 @@ export default function PolitiqueDeConfidentialite() {
                 </h3>
                 <p className="leading-relaxed text-gray-600">
                   Lorsque vous utilisez nos formulaires de contact ou de devis,
-                  nous collectons votre nom, votre prénom, votre adresse email,
+                  nous collectons votre nom, votre prénom, votre adresse e-mail,
                   votre numéro de téléphone (facultatif), votre code postal
                   (facultatif) et le contenu de votre message. Le formulaire de
-                  devis recueille en outre les éléments de votre projet :
+                  devis recueille en outre les éléments de votre projet :
                   destination, type de voyage, période et durée envisagées,
                   nombre de voyageurs et budget indicatif. Le code postal nous
                   sert uniquement à situer votre demande, notamment pour vous
@@ -102,19 +102,19 @@ export default function PolitiqueDeConfidentialite() {
                 Vos données ne sont jamais vendues ni cédées à des tiers à des
                 fins commerciales. Elles sont uniquement accessibles à l’agence
                 Rêves de Voyages et, le cas échéant, à nos prestataires
-                techniques agissant en qualité de sous-traitants :
+                techniques agissant en qualité de sous-traitants :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
-                  <strong>Vercel Inc.</strong> : hébergement du site ;
+                  <strong>Vercel Inc.</strong> : hébergement du site ;
                 </li>
                 <li>
-                  <strong>Resend</strong> : acheminement des messages envoyés
+                  <strong>Resend</strong> : acheminement des messages envoyés
                   via les formulaires du site.
                 </li>
               </ul>
               <p className="mt-2">
-                Ces deux prestataires sont établis aux États-Unis :
+                Ces deux prestataires sont établis aux États-Unis :
                 l’hébergement du site et l’acheminement de vos messages
                 impliquent donc un transfert de vos données hors de l’Union
                 européenne. Ces transferts sont encadrés par les clauses
@@ -146,7 +146,7 @@ export default function PolitiqueDeConfidentialite() {
             <div className="space-y-2 leading-relaxed text-gray-600">
               <p>
                 Conformément au Règlement général sur la protection des données
-                (RGPD) et à la loi « Informatique et Libertés », vous disposez
+                (RGPD) et à la loi « Informatique et Libertés », vous disposez
                 d’un droit d’accès, de rectification, d’effacement, de
                 limitation et d’opposition au traitement de vos données, ainsi
                 que d’un droit à la portabilité.
@@ -155,7 +155,7 @@ export default function PolitiqueDeConfidentialite() {
                 Vous pouvez exercer ces droits en nous écrivant à{" "}
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="text-primary break-all hover:underline"
+                  className="text-primary wrap-anywhere hover:underline"
                 >
                   {siteConfig.email}
                 </a>

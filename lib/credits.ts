@@ -23,7 +23,7 @@ const FAL = "https://artlibre.org/licence/lal/en/";
 
 export const photoCredits: PhotoCredit[] = [
   {
-    usage: "Contact et devis (clavier d'ordinateur)",
+    usage: "Contact et devis (clavier d’ordinateur)",
     author: "Glenn Carstens-Peters",
     license: "Licence Unsplash",
     licenseUrl: UNSPLASH,
@@ -65,7 +65,7 @@ export const photoCredits: PhotoCredit[] = [
     sourceUrl: "https://unsplash.com/photos/oBgpcawL_WI",
   },
   {
-    usage: "Article voyages en train (ligne de l'Albula, Suisse)",
+    usage: "Article voyages en train (ligne de l’Albula, Suisse)",
     author: "Xavier von Erlach",
     license: "Licence Unsplash",
     licenseUrl: UNSPLASH,
@@ -107,7 +107,7 @@ export const photoCredits: PhotoCredit[] = [
     sourceUrl: "https://unsplash.com/photos/AjBzl6gdCL0",
   },
   {
-    usage: "Article croisières (pont d'un navire, Caraïbes)",
+    usage: "Article croisières (pont d’un navire, Caraïbes)",
     author: "AO NURA",
     license: "Licence Unsplash",
     licenseUrl: UNSPLASH,
@@ -142,7 +142,7 @@ export const photoCredits: PhotoCredit[] = [
     sourceUrl: "https://unsplash.com/photos/woymfMHJjuM",
   },
   {
-    usage: "L'agence (aile d'avion au-dessus des nuages)",
+    usage: "L’agence (aile d’avion au-dessus des nuages)",
     author: "Johny Goerend",
     license: "Licence Unsplash",
     licenseUrl: UNSPLASH,
@@ -163,7 +163,7 @@ export const photoCredits: PhotoCredit[] = [
     sourceUrl: "https://unsplash.com/photos/Nuy4BBPz83A",
   },
   {
-    usage: "L'agence (Pura Ulun Danu Bratan, Bali)",
+    usage: "L’agence (Pura Ulun Danu Bratan, Bali)",
     author: "Santhosh Mocharla",
     license: "Licence Unsplash",
     licenseUrl: UNSPLASH,
@@ -291,7 +291,7 @@ export const photoCredits: PhotoCredit[] = [
   {
     usage: "Article : Seychelles",
     author: "A.Savin",
-    license: "Free Art License",
+    license: "Licence Art Libre",
     licenseUrl: FAL,
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:La_Digue_asv2024-10_img22_Union_Estate.jpg",

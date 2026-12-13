@@ -2,9 +2,9 @@ import { Metadata } from "next";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Conditions de Vente",
+  title: "Conditions de vente",
   description:
-    "Conditions de vente de l'agence Rêves de Voyages : information précontractuelle, prix, réservation, modification, annulation, réclamation et médiation.",
+    "Conditions de vente de l’agence Rêves de Voyages : information précontractuelle, prix, réservation, modification, annulation, réclamation et médiation.",
   alternates: { canonical: "/conditions-de-vente" },
 };
 
@@ -24,7 +24,7 @@ export default function ConditionsDeVente() {
     <div className="flex min-h-screen flex-col bg-gray-50">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <h1 className="mb-12 text-center font-serif text-4xl font-bold text-gray-900">
-          Conditions de Vente
+          Conditions de vente
         </h1>
 
         <div className="space-y-10 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
@@ -49,12 +49,12 @@ export default function ConditionsDeVente() {
                 voyages à forfait et aux prestations de voyage liées.
               </p>
               <p>
-                Rêves de Voyages agit en qualité de <strong>détaillant</strong>{" "}
-                : elle commercialise des forfaits touristiques et prestations
-                conçus par des organisateurs (tour-opérateurs, compagnies de
-                croisière, réceptifs) dont les conditions particulières de vente
-                sont remises au client avant la conclusion du contrat et
-                prévalent pour l’exécution du voyage.
+                Rêves de Voyages agit en qualité de <strong>détaillant</strong>
+                {"\u00a0"}: elle commercialise des forfaits touristiques et
+                prestations conçus par des organisateurs (tour-opérateurs,
+                compagnies de croisière, réceptifs) dont les conditions
+                particulières de vente sont remises au client avant la
+                conclusion du contrat et prévalent pour l’exécution du voyage.
               </p>
             </div>
           </section>
@@ -67,8 +67,8 @@ export default function ConditionsDeVente() {
               <p>
                 Avant toute conclusion de contrat, le client reçoit le{" "}
                 <strong>formulaire d’information standard</strong> prévu par
-                l’arrêté du 1er mars 2018, ainsi que les informations sur les
-                caractéristiques principales des prestations proposées : dates,
+                l’arrêté du 1ᵉʳ mars 2018, ainsi que les informations sur les
+                caractéristiques principales des prestations proposées : dates,
                 destinations, moyens de transport, hébergement, repas,
                 itinéraire, formalités administratives et sanitaires, prix et
                 modalités de paiement, conditions d’annulation et de
@@ -76,7 +76,7 @@ export default function ConditionsDeVente() {
               </p>
               <p>
                 Les informations précontractuelles engagent l’agence et
-                l’organisateur ; toute modification avant la conclusion du
+                l’organisateur ; toute modification avant la conclusion du
                 contrat est communiquée au client de manière claire et
                 compréhensible.
               </p>
@@ -91,8 +91,8 @@ export default function ConditionsDeVente() {
               <p>
                 Les prix sont indiqués en euros, toutes taxes comprises, par
                 personne sauf mention contraire. Ils comprennent les prestations
-                expressément mentionnées au contrat ; ne sont jamais compris,
-                sauf mention contraire : les frais de formalités (passeport,
+                expressément mentionnées au contrat ; ne sont jamais compris,
+                sauf mention contraire : les frais de formalités (passeport,
                 visas, vaccins), les assurances facultatives, les dépenses
                 personnelles, les pourboires et les excursions non prévues au
                 programme.
@@ -102,7 +102,7 @@ export default function ConditionsDeVente() {
                 peut être révisé après la conclusion du contrat, au plus tard 20
                 jours avant le départ, uniquement pour tenir compte de
                 l’évolution du coût du transport (carburant), des redevances et
-                taxes, ou des taux de change. Si la majoration dépasse 8 % du
+                taxes, ou des taux de change. Si la majoration dépasse 8 % du
                 prix total, le client peut résoudre le contrat sans frais.
               </p>
             </div>
@@ -116,20 +116,20 @@ export default function ConditionsDeVente() {
               <p>
                 La réservation devient ferme à la signature du contrat de voyage
                 (ou du bulletin d’inscription) et au versement d’un acompte.
-                Sauf conditions particulières de l’organisateur :
+                Sauf conditions particulières de l’organisateur :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 {/* À CONFIRMER — acompte par défaut : 30 %. */}
                 <li>
-                  Acompte à la réservation :{" "}
-                  <strong>30 % du montant total du voyage</strong>
+                  Acompte à la réservation :{" "}
+                  <strong>30 % du montant total du voyage</strong>
                 </li>
                 {/* À CONFIRMER — délai de solde par défaut : 30 jours. */}
                 <li>
-                  Solde : <strong>au plus tard 30 jours avant le départ</strong>
+                  Solde : <strong>au plus tard 30 jours avant le départ</strong>
                 </li>
                 <li>
-                  Réservation à moins de 30 jours du départ : paiement intégral
+                  Réservation à moins de 30 jours du départ : paiement intégral
                   à l’inscription.
                 </li>
               </ul>
@@ -154,7 +154,7 @@ export default function ConditionsDeVente() {
                 réservation.{" "}
                 {/* À CONFIRMER — frais de dossier modification : 30 €/personne. */}
                 L’agence applique en outre des{" "}
-                <strong>frais de dossier de 30 € par personne</strong> en cas de
+                <strong>frais de dossier de 30 € par personne</strong> en cas de
                 modification à la demande du client, en sus des éventuels frais
                 facturés par l’organisateur.
               </p>
@@ -162,7 +162,7 @@ export default function ConditionsDeVente() {
                 Conformément à l’article L211-11 du Code du tourisme, le client
                 peut céder son contrat à une personne remplissant les mêmes
                 conditions, en prévenant l’agence au plus tard 7 jours avant le
-                départ ; les frais réels engendrés par la cession restent à la
+                départ ; les frais réels engendrés par la cession restent à la
                 charge du cédant et du cessionnaire, solidairement.
               </p>
             </div>
@@ -177,29 +177,29 @@ export default function ConditionsDeVente() {
                 Le client peut résoudre le contrat à tout moment avant le début
                 du voyage, moyennant des frais de résolution. Sauf barème
                 spécifique de l’organisateur (communiqué avant la réservation),
-                le barème indicatif suivant s’applique :
+                le barème indicatif suivant s’applique :
               </p>
               {/* À CONFIRMER — barème d'annulation par défaut (frais de dossier + paliers). */}
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
-                  Plus de 60 jours avant le départ :{" "}
-                  <strong>50 € de frais de dossier par personne</strong>
+                  Plus de 60 jours avant le départ :{" "}
+                  <strong>50 € de frais de dossier par personne</strong>
                 </li>
                 <li>
-                  De 60 à 31 jours avant le départ :{" "}
-                  <strong>25 % du montant total</strong>
+                  De 60 à 31 jours avant le départ :{" "}
+                  <strong>25 % du montant total</strong>
                 </li>
                 <li>
-                  De 30 à 21 jours avant le départ :{" "}
-                  <strong>50 % du montant total</strong>
+                  De 30 à 21 jours avant le départ :{" "}
+                  <strong>50 % du montant total</strong>
                 </li>
                 <li>
-                  De 20 à 8 jours avant le départ :{" "}
-                  <strong>75 % du montant total</strong>
+                  De 20 à 8 jours avant le départ :{" "}
+                  <strong>75 % du montant total</strong>
                 </li>
                 <li>
-                  À 7 jours ou moins du départ, ou en cas de non-présentation :{" "}
-                  <strong>100 % du montant total</strong>
+                  À 7 jours ou moins du départ, ou en cas de non-présentation :{" "}
+                  <strong>100 % du montant total</strong>
                 </li>
               </ul>
               <p>
@@ -212,7 +212,7 @@ export default function ConditionsDeVente() {
                 indemnisation supplémentaire.
               </p>
               <p>
-                <strong>Important</strong> : conformément à l’article L221-28 du
+                <strong>Important</strong> : conformément à l’article L221-28 du
                 Code de la consommation, les prestations de voyage ne sont pas
                 soumises au droit de rétractation de 14 jours applicable à la
                 vente à distance.
@@ -228,7 +228,7 @@ export default function ConditionsDeVente() {
             <div className="space-y-4 leading-relaxed text-gray-600">
               <p>
                 Si, avant le départ, un élément essentiel du contrat est modifié
-                de façon significative ou si le prix est majoré de plus de 8 %,
+                de façon significative ou si le prix est majoré de plus de 8 %,
                 le client peut accepter la modification ou résoudre le contrat
                 sans frais et obtenir le remboursement des sommes versées dans
                 les 14 jours.
@@ -253,7 +253,7 @@ export default function ConditionsDeVente() {
                 d’identité, visa, autorisations de voyage électroniques,
                 vaccins) sont communiquées pour les ressortissants français
                 avant la conclusion du contrat. Il appartient au client de s’y
-                conformer et de vérifier la validité de ses documents ; les
+                conformer et de vérifier la validité de ses documents ; les
                 frais et conséquences d’un défaut de formalité (refus
                 d’embarquement notamment) restent à sa charge exclusive.
               </p>
@@ -309,8 +309,8 @@ export default function ConditionsDeVente() {
               <p>
                 L’agence est couverte par une assurance responsabilité civile
                 professionnelle ({legal.insurance}) et dispose d’une garantie
-                financière auprès de l’{legal.guarantee}, couvrant notamment le
-                rapatriement et le remboursement des fonds déposés.
+                financière auprès de l’{legal.guarantee}. Cette garantie couvre
+                notamment le rapatriement et le remboursement des fonds déposés.
               </p>
             </div>
           </section>
@@ -324,12 +324,14 @@ export default function ConditionsDeVente() {
                 Toute non-conformité constatée sur place doit être signalée sans
                 retard afin de permettre sa résolution. Après le retour, toute
                 réclamation doit être adressée par écrit à l’agence (courrier ou
-                email à {siteConfig.email}), accompagnée des justificatifs.
+                e-mail à{" "}
+                <span className="wrap-anywhere">{siteConfig.email}</span>),
+                accompagnée des justificatifs.
               </p>
               <p>
                 À défaut de réponse satisfaisante dans un délai de 60 jours, le
                 client peut saisir gratuitement le médiateur du Tourisme et du
-                Voyage : <strong>{legal.mediator.name}</strong>,{" "}
+                Voyage : <strong>{legal.mediator.name}</strong>,{" "}
                 {legal.mediator.address},{" "}
                 <a
                   href={legal.mediator.url}
@@ -361,8 +363,8 @@ export default function ConditionsDeVente() {
               </p>
               <p>
                 Conformément à l’article R211-12 du Code du tourisme, les
-                articles R211-3 à R211-11 du Code du tourisme, dont le texte
-                intégral est consultable sur{" "}
+                articles R211-3 à R211-11 de ce code, dont le texte intégral est
+                consultable sur{" "}
                 <a
                   href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074073/LEGISCTA000006158517/"
                   className="text-primary underline underline-offset-4"

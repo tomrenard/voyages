@@ -33,12 +33,12 @@ const text = Inter_Tight({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    template: "%s - Rêves de Voyages",
+    template: "%s | Rêves de Voyages",
     default:
       "Rêves de Voyages | Agence de voyages sur mesure près de Rennes (35)",
   },
   description:
-    "Rêves de Voyages, votre agence de voyages indépendante près de Rennes. Spécialiste du sur mesure : séjours, circuits, croisières, voyages de noces et week-ends, sur rendez-vous, par téléphone ou en visio.",
+    "Rêves de Voyages, votre agence de voyages indépendante près de Rennes. Spécialiste du sur-mesure : séjours, circuits, croisières, voyages de noces et week-ends, sur rendez-vous, par téléphone ou en visio.",
   keywords: [
     "agence de voyage",
     "Bruz",

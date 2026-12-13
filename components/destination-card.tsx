@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Destination } from "@/lib/destinations";
 import { getDestinationContent } from "@/lib/destination-content";
-import { formatEuros } from "@/lib/utils";
+import { formatEuros, nbsp } from "@/lib/utils";
 
 export function DestinationCard({ destination }: { destination: Destination }) {
   const content = getDestinationContent(destination.slug);
@@ -27,14 +27,16 @@ export function DestinationCard({ destination }: { destination: Destination }) {
         </h3>
         {content && (
           <p className="shrink-0 text-sm text-gray-600">
-            dès {formatEuros(content.budgetFrom)} € / pers.
+            dès {formatEuros(content.budgetFrom)} € / pers.
           </p>
         )}
       </div>
-      <p className="mt-2 leading-relaxed text-gray-600">{destination.blurb}</p>
+      <p className="mt-2 leading-relaxed text-gray-600">
+        {nbsp(destination.blurb)}
+      </p>
       {content && (
         <p className="mt-3 text-xs tracking-wide text-gray-500 uppercase">
-          Durée idéale : {content.idealDuration}
+          Durée idéale : {nbsp(content.idealDuration)}
         </p>
       )}
     </Link>

@@ -5,12 +5,13 @@ import Image from "next/image";
 import { Calendar, User } from "lucide-react";
 import { Metadata } from "next";
 import { articles } from "@/lib/articles";
+import { nbsp } from "@/lib/utils";
 import actualitesImg from "@/public/images/actualites.jpg";
 
 export const metadata: Metadata = {
-  title: "Actualités & Blog",
+  title: "Actualités et blog",
   description:
-    "Conseils de voyage, inspirations et guides pratiques par Rêves de Voyages : destinations, croisières, voyages de noces et week-ends.",
+    "Conseils de voyage, inspirations et guides pratiques par Rêves de Voyages : destinations, croisières, voyages de noces et week-ends.",
   alternates: { canonical: "/actualites" },
 };
 
@@ -24,7 +25,7 @@ export default function Actualites() {
   return (
     <div className="flex min-h-screen flex-col">
       <PageHeader
-        title="Actualités & Blog"
+        title="Actualités et blog"
         subtitle="Inspirations, conseils et nouvelles du monde"
         backgroundImage={actualitesImg}
       />
@@ -65,10 +66,12 @@ export default function Actualites() {
                   </div>
                 </div>
                 <h2 className="group-hover:text-primary mb-4 font-serif text-2xl font-bold text-gray-900 transition-colors">
-                  <Link href={`/actualites/${post.slug}`}>{post.title}</Link>
+                  <Link href={`/actualites/${post.slug}`}>
+                    {nbsp(post.title)}
+                  </Link>
                 </h2>
                 <p className="mb-6 flex-grow leading-relaxed text-gray-600">
-                  {post.excerpt}
+                  {nbsp(post.excerpt)}
                 </p>
                 <Button
                   variant="link"

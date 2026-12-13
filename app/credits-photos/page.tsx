@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { photoCredits } from "@/lib/credits";
+import { nbsp } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Crédits photos",
@@ -16,12 +17,12 @@ export default function CreditsPhotos() {
           Crédits photos
         </h1>
         <p className="mx-auto mb-12 max-w-2xl text-center text-gray-600">
-          La plupart des photographies de ce site proviennent d'Unsplash
-          (licence Unsplash) ; quelques-unes viennent de Wikimedia Commons, sous
+          La plupart des photographies de ce site proviennent d’Unsplash
+          (licence Unsplash) ; quelques-unes viennent de Wikimedia Commons, sous
           licence libre (Creative Commons / Licence Art Libre). Conformément à
           ces licences, nous en créditons les auteurs ci-dessous. Ces images ont
-          pu être redimensionnées ou recadrées pour les besoins du site ; elles
-          restent soumises à leur licence d'origine.
+          pu être redimensionnées ou recadrées pour les besoins du site ; elles
+          restent soumises à leur licence d’origine.
         </p>
 
         <div className="mx-auto max-w-3xl overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
@@ -32,7 +33,9 @@ export default function CreditsPhotos() {
                 className="flex flex-col gap-1 p-5 sm:flex-row sm:items-center sm:justify-between"
               >
                 <div>
-                  <p className="font-medium text-gray-900">{credit.usage}</p>
+                  <p className="font-medium text-gray-900">
+                    {nbsp(credit.usage)}
+                  </p>
                   <p className="text-sm text-gray-600">
                     © {credit.author},{" "}
                     <a

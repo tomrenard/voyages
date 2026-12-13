@@ -10,7 +10,7 @@ import croisiereImg from "@/public/images/croisiere.jpg";
 export const metadata: Metadata = {
   title: "Croisières",
   description:
-    "Croisières maritimes, fluviales, tours du monde... Naviguez sur les plus belles mers avec Rêves de Voyages.",
+    "Croisières en mer ou sur les fleuves, tours du monde… Rêves de Voyages trouve avec vous le navire qui vous correspond.",
   alternates: { canonical: "/croisieres" },
 };
 
@@ -18,7 +18,7 @@ export default function Croisieres() {
   return (
     <div className="flex min-h-screen flex-col">
       <PageHeader
-        title="Nos Croisières"
+        title="Nos croisières"
         subtitle="Naviguez sur les plus belles mers du monde"
         backgroundImage={croisiereImg}
       />
@@ -27,14 +27,14 @@ export default function Croisieres() {
         <div className="mb-20 grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div className="space-y-6">
             <h2 className="text-primary font-serif text-3xl font-bold">
-              L'élégance au fil de l'eau
+              L’élégance au fil de l’eau
             </h2>
             <p className="text-lg leading-relaxed text-gray-600">
-              RÊVES DE VOYAGES organise tous types de croisière en tenant compte
-              des envies, des conditions et du budget de ses clients. Que vous
-              rêviez d'une traversée transatlantique, d'une exploration polaire
-              ou d'une escapade en Méditerranée, nous trouvons le navire qui
-              vous correspond.
+              Rêves de Voyages organise tous les types de croisières, selon vos
+              envies, vos contraintes et votre budget. Que vous rêviez d’une
+              traversée transatlantique, d’une exploration polaire ou d’une
+              escapade en Méditerranée, nous trouvons le navire qui vous
+              correspond.
             </p>
             <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               {[
@@ -77,13 +77,13 @@ export default function Croisieres() {
           {[
             {
               icon: Ship,
-              title: "Navires d'exception",
+              title: "Navires d’exception",
               text: "Des paquebots majestueux aux yachts intimistes.",
             },
             {
               icon: Sun,
               title: "Destinations de rêve",
-              text: "Caraïbes, Méditerranée, Fjords, Asie...",
+              text: "Caraïbes, Méditerranée, fjords, Asie…",
             },
             {
               icon: Map,
