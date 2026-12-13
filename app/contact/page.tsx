@@ -110,7 +110,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900">E-mail</h4>
-                  <p className="group-hover:text-primary break-all text-gray-600 transition-colors">
+                  <p className="group-hover:text-primary wrap-anywhere text-gray-600 transition-colors">
                     {siteConfig.email}
                   </p>
                 </div>

@@ -39,7 +39,7 @@ export default function PolitiqueDeConfidentialite() {
                 contacter à l’adresse{" "}
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="text-primary break-all hover:underline"
+                  className="text-primary wrap-anywhere hover:underline"
                 >
                   {siteConfig.email}
                 </a>
@@ -155,7 +155,7 @@ export default function PolitiqueDeConfidentialite() {
                 Vous pouvez exercer ces droits en nous écrivant à{" "}
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="text-primary break-all hover:underline"
+                  className="text-primary wrap-anywhere hover:underline"
                 >
                   {siteConfig.email}
                 </a>

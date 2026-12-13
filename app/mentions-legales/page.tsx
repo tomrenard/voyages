@@ -53,7 +53,8 @@ export default function MentionsLegales() {
                   {legal.postalCode} {legal.city}
                 </li>
                 <li>
-                  <strong>SIREN</strong> : {legal.siren}
+                  <strong>SIREN</strong> :{" "}
+                  <span className="whitespace-nowrap">{legal.siren}</span>
                 </li>
                 <li>
                   <strong>SIRET</strong> :{" "}

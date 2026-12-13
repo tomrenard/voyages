@@ -65,7 +65,7 @@ export default function Footer() {
             </a>
             <a
               href={`mailto:${siteConfig.email}`}
-              className="flex items-center space-x-3 break-all transition-colors hover:text-white"
+              className="flex items-center space-x-3 wrap-anywhere transition-colors hover:text-white"
             >
               <Mail className="h-5 w-5 shrink-0 text-[#C5A059]" />
               <span>{siteConfig.email}</span>

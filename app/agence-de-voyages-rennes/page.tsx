@@ -11,7 +11,7 @@ import heroNew from "@/public/images/hero-new.jpg";
 export const metadata: Metadata = {
   title: "Agence de voyages sur mesure près de Rennes (Bruz)",
   description:
-    "Agence de voyages haut de gamme à Bruz, près de Rennes : voyages sur mesure, séjours, circuits et croisières, préparés en visio, par téléphone ou sur rendez-vous.",
+    "Votre agence haut de gamme à Bruz, près de Rennes : séjours, circuits et croisières sur mesure, préparés en visio, par téléphone ou sur rendez-vous.",
   alternates: { canonical: "/agence-de-voyages-rennes" },
 };
 

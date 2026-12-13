@@ -25,7 +25,7 @@ const coupsDeCoeurContent: Record<string, DestinationContent> = {
     metaTitle: "Voyage sur mesure à New York",
     metaDescription:
       "Partez à New York avec Rêves de Voyages : séjour sur mesure, hôtels bien situés, conseils d’experte et bonnes adresses. Devis gratuit depuis Rennes.",
-    heroSubtitle: "La grande ville, à votre rythme",
+    heroSubtitle: "Gratte-ciel, quartiers et spectacles, à votre rythme",
     introTitle: "Pourquoi partir à New York ?",
     intro: [
       "Première fois à Manhattan ou énième visite : la ville change sans cesse. Entre les grands classiques (Times Square, Central Park, la statue de la Liberté) et les quartiers qui montent, Brooklyn en tête, mieux vaut savoir où aller.",
