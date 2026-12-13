@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { siteConfig, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Politique de Confidentialité",
+  title: "Politique de confidentialité",
   description:
     "Politique de confidentialité et de protection des données personnelles du site Rêves de Voyages, conformément au RGPD.",
   alternates: { canonical: "/politique-de-confidentialite" },
@@ -13,7 +13,7 @@ export default function PolitiqueDeConfidentialite() {
     <div className="flex min-h-screen flex-col bg-gray-50">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <h1 className="mb-12 text-center font-serif text-4xl font-bold text-gray-900">
-          Politique de Confidentialité
+          Politique de confidentialité
         </h1>
 
         <div className="space-y-10 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
@@ -59,7 +59,7 @@ export default function PolitiqueDeConfidentialite() {
                 </h3>
                 <p className="leading-relaxed text-gray-600">
                   Lorsque vous utilisez nos formulaires de contact ou de devis,
-                  nous collectons votre nom, votre prénom, votre adresse email,
+                  nous collectons votre nom, votre prénom, votre adresse e-mail,
                   votre numéro de téléphone (facultatif), votre code postal
                   (facultatif) et le contenu de votre message. Le formulaire de
                   devis recueille en outre les éléments de votre projet :

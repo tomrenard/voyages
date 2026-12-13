@@ -3,7 +3,7 @@ import { siteConfig, siteUrl } from "@/lib/site";
 import { nbsp } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Mentions Légales",
+  title: "Mentions légales",
   description:
     "Mentions légales du site Rêves de Voyages : éditeur, hébergeur, immatriculation et informations légales de l’agence de voyages.",
   alternates: { canonical: "/mentions-legales" },
@@ -16,7 +16,7 @@ export default function MentionsLegales() {
     <div className="flex min-h-screen flex-col bg-gray-50">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <h1 className="mb-12 text-center font-serif text-4xl font-bold text-gray-900">
-          Mentions Légales
+          Mentions légales
         </h1>
 
         <div className="space-y-10 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
@@ -69,7 +69,7 @@ export default function MentionsLegales() {
                   <strong>Téléphone</strong> : {siteConfig.phone}
                 </li>
                 <li>
-                  <strong>Email</strong> : {siteConfig.email}
+                  <strong>E-mail</strong> : {siteConfig.email}
                 </li>
                 <li>
                   <strong>Directrice de la publication</strong> : Véronique
@@ -113,7 +113,8 @@ export default function MentionsLegales() {
             <div className="leading-relaxed text-gray-600">
               <p>
                 Le site est hébergé par <strong>Vercel Inc.</strong>, 340 S
-                Lemon Ave #4133, Walnut, CA 91789, États-Unis,{" "}
+                Lemon Ave #4133, Walnut, CA 91789, États-Unis, téléphone :
+                +1 559 288 7060,{" "}
                 <a
                   href="https://vercel.com"
                   className="text-primary underline underline-offset-4"
@@ -210,19 +211,6 @@ export default function MentionsLegales() {
                   </a>
                 </li>
               </ul>
-              <p>
-                Vous pouvez également utiliser la plateforme européenne de
-                règlement en ligne des litiges :{" "}
-                <a
-                  href="https://ec.europa.eu/consumers/odr/"
-                  className="text-primary underline underline-offset-4"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  ec.europa.eu/consumers/odr
-                </a>
-                .
-              </p>
             </div>
           </section>
 

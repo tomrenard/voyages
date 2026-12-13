@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Conditions de Vente",
+  title: "Conditions de vente",
   description:
     "Conditions de vente de l’agence Rêves de Voyages : information précontractuelle, prix, réservation, modification, annulation, réclamation et médiation.",
   alternates: { canonical: "/conditions-de-vente" },
@@ -24,7 +24,7 @@ export default function ConditionsDeVente() {
     <div className="flex min-h-screen flex-col bg-gray-50">
       <div className="container mx-auto px-4 py-16 md:py-24">
         <h1 className="mb-12 text-center font-serif text-4xl font-bold text-gray-900">
-          Conditions de Vente
+          Conditions de vente
         </h1>
 
         <div className="space-y-10 rounded-2xl border border-gray-100 bg-white p-8 shadow-sm md:p-12">
@@ -67,7 +67,7 @@ export default function ConditionsDeVente() {
               <p>
                 Avant toute conclusion de contrat, le client reçoit le{" "}
                 <strong>formulaire d’information standard</strong> prévu par
-                l’arrêté du 1er mars 2018, ainsi que les informations sur les
+                l’arrêté du 1ᵉʳ mars 2018, ainsi que les informations sur les
                 caractéristiques principales des prestations proposées : dates,
                 destinations, moyens de transport, hébergement, repas,
                 itinéraire, formalités administratives et sanitaires, prix et
@@ -309,8 +309,8 @@ export default function ConditionsDeVente() {
               <p>
                 L’agence est couverte par une assurance responsabilité civile
                 professionnelle ({legal.insurance}) et dispose d’une garantie
-                financière auprès de l’{legal.guarantee}, couvrant notamment le
-                rapatriement et le remboursement des fonds déposés.
+                financière auprès de l’{legal.guarantee}. Cette garantie couvre
+                notamment le rapatriement et le remboursement des fonds déposés.
               </p>
             </div>
           </section>
@@ -324,7 +324,7 @@ export default function ConditionsDeVente() {
                 Toute non-conformité constatée sur place doit être signalée sans
                 retard afin de permettre sa résolution. Après le retour, toute
                 réclamation doit être adressée par écrit à l’agence (courrier ou
-                email à {siteConfig.email}), accompagnée des justificatifs.
+                e-mail à {siteConfig.email}), accompagnée des justificatifs.
               </p>
               <p>
                 À défaut de réponse satisfaisante dans un délai de 60 jours, le
@@ -361,8 +361,8 @@ export default function ConditionsDeVente() {
               </p>
               <p>
                 Conformément à l’article R211-12 du Code du tourisme, les
-                articles R211-3 à R211-11 du Code du tourisme, dont le texte
-                intégral est consultable sur{" "}
+                articles R211-3 à R211-11 de ce code, dont le texte intégral est
+                consultable sur{" "}
                 <a
                   href="https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074073/LEGISCTA000006158517/"
                   className="text-primary underline underline-offset-4"
