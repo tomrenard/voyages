@@ -67,12 +67,12 @@ export function DevisForm({
       >
         <CheckCircle2 className="text-primary mb-4 h-14 w-14" />
         <h3 className="mb-2 font-serif text-2xl font-bold text-gray-900">
-          Demande de devis envoyée, merci !
+          Demande de devis envoyée, merci !
         </h3>
         <p className="max-w-md text-gray-600">
           Nous étudions votre projet et revenons vers vous très vite avec une
           première proposition personnalisée, sans engagement. Une question
-          d'ici là ? Appelez le{" "}
+          d’ici là ? Appelez le{" "}
           <a
             href={`tel:${siteConfig.phoneE164}`}
             className="text-primary font-medium underline underline-offset-4"
@@ -100,7 +100,7 @@ export function DevisForm({
           <span className="text-primary mr-3">1</span>Votre projet de voyage
         </legend>
         <p className="text-sm text-gray-600">
-          Seuls les champs marqués d'un * sont obligatoires. Plus vous nous en
+          Seuls les champs marqués d’un * sont obligatoires. Plus vous nous en
           dites, plus la première proposition sera juste.
         </p>
 
@@ -161,7 +161,7 @@ export function DevisForm({
               name="period"
               type="text"
               className={inputClass}
-              placeholder="Ex. : septembre 2027, flexible…"
+              placeholder="Ex. : septembre 2027, flexible…"
               defaultValue={defaultPeriod}
             />
           </div>
@@ -227,11 +227,11 @@ export function DevisForm({
             </label>
             <select id="budget" name="budget" className={selectClass}>
               <option value="">Sélectionnez…</option>
-              <option>Moins de 1 000 €</option>
-              <option>1 000 – 2 000 €</option>
-              <option>2 000 – 3 500 €</option>
-              <option>3 500 – 5 000 €</option>
-              <option>Plus de 5 000 €</option>
+              <option>Moins de 1 000 €</option>
+              <option>1 000 – 2 000 €</option>
+              <option>2 000 – 3 500 €</option>
+              <option>3 500 – 5 000 €</option>
+              <option>Plus de 5 000 €</option>
               <option>Je ne sais pas encore</option>
             </select>
           </div>
@@ -248,7 +248,7 @@ export function DevisForm({
             id="message"
             name="message"
             className="border-input flex min-h-[140px] w-full rounded-md border bg-white px-3.5 py-3 text-base placeholder:text-gray-500 disabled:cursor-not-allowed disabled:opacity-50"
-            placeholder="Plage ou aventure ? Hôtels de charme ? Occasions à fêter ? Dites-nous tout…"
+            placeholder="Plage ou aventure ? Hôtels de charme ? Occasions à fêter ? Dites-nous tout…"
           ></textarea>
         </div>
       </fieldset>

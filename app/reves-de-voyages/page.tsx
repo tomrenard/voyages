@@ -18,7 +18,7 @@ const destinationLinks: Record<string, string> = {
 };
 
 export const metadata: Metadata = {
-  title: "Qui sommes-nous ?",
+  title: "Qui sommes-nous ?",
   description:
     "Découvrez Rêves de Voyages, votre agence de voyages sur mesure depuis 2006. Véronique vous accompagne avant, pendant et après votre voyage.",
   alternates: { canonical: "/reves-de-voyages" },
@@ -42,9 +42,9 @@ export default function RevesDeVoyages() {
             Implantée dans la région de Rennes (35), notre agence indépendante
             est spécialisée dans la création de voyages sur mesure depuis 2006.
             Nous vous recevons sur rendez-vous et restons disponibles par
-            téléphone ou en visioconférence ; Véronique peut aussi se déplacer à
+            téléphone ou en visioconférence ; Véronique peut aussi se déplacer à
             votre domicile. Parce que chaque voyageur est unique, chaque voyage
-            doit l'être aussi.
+            doit l’être aussi.
           </p>
         </div>
 
@@ -60,13 +60,13 @@ export default function RevesDeVoyages() {
           </div>
           <div className="space-y-6">
             <h3 className="font-serif text-2xl font-bold text-gray-900">
-              L'expertise de Véronique
+              L’expertise de Véronique
             </h3>
             <p className="leading-relaxed text-gray-600">
               Que ce soit pour un <strong>week-end</strong>, un{" "}
               <strong>voyage de noces</strong> ou vos grandes vacances
               annuelles, Véronique vous accompagne avant, pendant et après votre
-              séjour. Son engagement : vous assurer des prestations de qualité,
+              séjour. Son engagement : vous assurer des prestations de qualité,
               parfaitement adaptées à vos envies et à votre budget.
             </p>
             <ul className="space-y-3 text-gray-700">
@@ -96,7 +96,7 @@ export default function RevesDeVoyages() {
           </h3>
           <p className="mx-auto mb-8 max-w-3xl text-gray-600">
             Nous vous proposons une multitude de destinations pour assouvir
-            votre soif de découverte :
+            votre soif de découverte :
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
@@ -146,10 +146,10 @@ export default function RevesDeVoyages() {
 
         <div className="mt-16 bg-gray-950 p-10 text-center text-white md:p-14">
           <h3 className="mb-4 font-serif text-3xl font-bold">
-            Et si on parlait de votre prochain voyage ?
+            Et si on parlait de votre prochain voyage ?
           </h3>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-white/90">
-            Racontez vos envies à {siteConfig.advisor} : vous recevrez une
+            Racontez vos envies à {siteConfig.advisor} : vous recevrez une
             première proposition personnalisée, gratuite et sans engagement.
           </p>
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">

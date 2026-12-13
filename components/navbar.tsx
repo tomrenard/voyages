@@ -44,13 +44,13 @@ const tripTypes: { title: string; href: string; description: string }[] = [
   {
     title: "Week-end",
     href: "/nos-voyages/week-end",
-    description: "Évadez-vous le temps d'un week-end inoubliable.",
+    description: "Évadez-vous le temps d’un week-end inoubliable.",
   },
 ];
 
 // "Nos voyages" (the dropdown) sits after the first two entries.
 const linksBefore = [
-  { title: "L'agence", href: "/reves-de-voyages" },
+  { title: "L’agence", href: "/reves-de-voyages" },
   { title: "Nos coups de cœur", href: "/nos-coups-de-coeur" },
 ];
 const linksAfter = [
@@ -99,7 +99,7 @@ export function Navbar() {
         <Link href="/" className="flex shrink-0 items-center">
           <Image
             src={logoImg}
-            alt="Rêves de Voyages, retour à l'accueil"
+            alt="Rêves de Voyages, retour à l’accueil"
             width={180}
             height={80}
             className="h-14 w-auto object-contain"

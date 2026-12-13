@@ -62,7 +62,7 @@ export default function PolitiqueDeConfidentialite() {
                   nous collectons votre nom, votre prénom, votre adresse email,
                   votre numéro de téléphone (facultatif), votre code postal
                   (facultatif) et le contenu de votre message. Le formulaire de
-                  devis recueille en outre les éléments de votre projet :
+                  devis recueille en outre les éléments de votre projet :
                   destination, type de voyage, période et durée envisagées,
                   nombre de voyageurs et budget indicatif. Le code postal nous
                   sert uniquement à situer votre demande, notamment pour vous
@@ -102,19 +102,19 @@ export default function PolitiqueDeConfidentialite() {
                 Vos données ne sont jamais vendues ni cédées à des tiers à des
                 fins commerciales. Elles sont uniquement accessibles à l’agence
                 Rêves de Voyages et, le cas échéant, à nos prestataires
-                techniques agissant en qualité de sous-traitants :
+                techniques agissant en qualité de sous-traitants :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
-                  <strong>Vercel Inc.</strong> : hébergement du site ;
+                  <strong>Vercel Inc.</strong> : hébergement du site ;
                 </li>
                 <li>
-                  <strong>Resend</strong> : acheminement des messages envoyés
+                  <strong>Resend</strong> : acheminement des messages envoyés
                   via les formulaires du site.
                 </li>
               </ul>
               <p className="mt-2">
-                Ces deux prestataires sont établis aux États-Unis :
+                Ces deux prestataires sont établis aux États-Unis :
                 l’hébergement du site et l’acheminement de vos messages
                 impliquent donc un transfert de vos données hors de l’Union
                 européenne. Ces transferts sont encadrés par les clauses
@@ -146,7 +146,7 @@ export default function PolitiqueDeConfidentialite() {
             <div className="space-y-2 leading-relaxed text-gray-600">
               <p>
                 Conformément au Règlement général sur la protection des données
-                (RGPD) et à la loi « Informatique et Libertés », vous disposez
+                (RGPD) et à la loi « Informatique et Libertés », vous disposez
                 d’un droit d’accès, de rectification, d’effacement, de
                 limitation et d’opposition au traitement de vos données, ainsi
                 que d’un droit à la portabilité.

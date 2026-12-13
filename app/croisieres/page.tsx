@@ -27,13 +27,13 @@ export default function Croisieres() {
         <div className="mb-20 grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div className="space-y-6">
             <h2 className="text-primary font-serif text-3xl font-bold">
-              L'élégance au fil de l'eau
+              L’élégance au fil de l’eau
             </h2>
             <p className="text-lg leading-relaxed text-gray-600">
               RÊVES DE VOYAGES organise tous types de croisière en tenant compte
               des envies, des conditions et du budget de ses clients. Que vous
-              rêviez d'une traversée transatlantique, d'une exploration polaire
-              ou d'une escapade en Méditerranée, nous trouvons le navire qui
+              rêviez d’une traversée transatlantique, d’une exploration polaire
+              ou d’une escapade en Méditerranée, nous trouvons le navire qui
               vous correspond.
             </p>
             <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -77,7 +77,7 @@ export default function Croisieres() {
           {[
             {
               icon: Ship,
-              title: "Navires d'exception",
+              title: "Navires d’exception",
               text: "Des paquebots majestueux aux yachts intimistes.",
             },
             {

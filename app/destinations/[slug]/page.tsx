@@ -12,7 +12,7 @@ import {
   destinationContent,
   getDestinationContent,
 } from "@/lib/destination-content";
-import { formatEuros } from "@/lib/utils";
+import { formatEuros, nbsp } from "@/lib/utils";
 import { siteConfig, siteUrl } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -116,7 +116,7 @@ export default async function DestinationPage({ params }: Props) {
 
       <div className="container mx-auto px-4 py-12 md:px-8 md:py-16">
         <nav
-          aria-label="Fil d'Ariane"
+          aria-label="Fil d’Ariane"
           className="mb-12 flex flex-wrap items-center gap-1 text-sm text-gray-600"
         >
           <Link href="/" className="hover:text-primary transition-colors">
@@ -138,11 +138,11 @@ export default async function DestinationPage({ params }: Props) {
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <h2 className="font-serif text-4xl leading-tight text-gray-900 md:text-5xl">
-              {content.introTitle}
+              {nbsp(content.introTitle)}
             </h2>
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-gray-700">
               {content.intro.map((paragraph, idx) => (
-                <p key={idx}>{paragraph}</p>
+                <p key={idx}>{nbsp(paragraph)}</p>
               ))}
             </div>
 
@@ -160,10 +160,10 @@ export default async function DestinationPage({ params }: Props) {
                   </span>
                   <div>
                     <h3 className="font-serif text-2xl text-gray-900">
-                      {highlight.title}
+                      {nbsp(highlight.title)}
                     </h3>
                     <p className="mt-2 leading-relaxed text-gray-600">
-                      {highlight.text}
+                      {nbsp(highlight.text)}
                     </p>
                   </div>
                 </li>
@@ -185,7 +185,7 @@ export default async function DestinationPage({ params }: Props) {
                     Budget indicatif
                   </dt>
                   <dd className="mt-1 font-serif text-2xl text-gray-900">
-                    À partir de {formatEuros(content.budgetFrom)} € / pers.
+                    À partir de {formatEuros(content.budgetFrom)} € / pers.
                   </dd>
                 </div>
                 <div className="py-4">
@@ -193,7 +193,7 @@ export default async function DestinationPage({ params }: Props) {
                     Durée idéale
                   </dt>
                   <dd className="mt-1 font-serif text-2xl text-gray-900">
-                    {content.idealDuration}
+                    {nbsp(content.idealDuration)}
                   </dd>
                 </div>
                 <div className="py-4">
@@ -201,7 +201,7 @@ export default async function DestinationPage({ params }: Props) {
                     Meilleure saison
                   </dt>
                   <dd className="mt-1 text-sm leading-relaxed text-gray-700">
-                    {content.bestSeason}
+                    {nbsp(content.bestSeason)}
                   </dd>
                 </div>
               </dl>
@@ -221,7 +221,7 @@ export default async function DestinationPage({ params }: Props) {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-gray-600">
-                Prix indicatifs : chaque voyage est unique, votre devis aussi.{" "}
+                Prix indicatifs : chaque voyage est unique, votre devis aussi.{" "}
                 {siteConfig.advisor} vous prépare une proposition personnalisée,
                 sans engagement.
               </p>
@@ -243,10 +243,10 @@ export default async function DestinationPage({ params }: Props) {
                   >
                     <span>
                       <span className="group-hover:text-primary block font-serif text-2xl text-gray-900 transition-colors">
-                        {article.title}
+                        {nbsp(article.title)}
                       </span>
                       <span className="mt-1 block text-gray-600">
-                        {article.excerpt}
+                        {nbsp(article.excerpt)}
                       </span>
                     </span>
                     <ArrowRight
@@ -263,7 +263,7 @@ export default async function DestinationPage({ params }: Props) {
         <section className="mt-24">
           <p className="eyebrow">Continuer le voyage</p>
           <h2 className="mt-4 mb-12 font-serif text-4xl text-gray-900">
-            D&apos;autres destinations à découvrir
+            D’autres destinations à découvrir
           </h2>
           <div className="grid grid-cols-1 gap-x-8 gap-y-14 md:grid-cols-3">
             {others.map((destination) => (

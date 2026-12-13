@@ -40,7 +40,7 @@ export function FooterCta() {
           />
         </label>
         <label className="flex flex-col gap-2 text-sm text-gray-300">
-          Quand ?
+          Quand ?
           <input
             name="period"
             type="text"

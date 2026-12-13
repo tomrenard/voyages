@@ -24,16 +24,16 @@ export default function Circuits() {
       <div className="container mx-auto px-4 py-16 md:py-24">
         <div className="mx-auto mb-16 max-w-3xl text-center">
           <h2 className="text-primary mb-6 font-serif text-3xl font-bold">
-            L'aventure organisée
+            L’aventure organisée
           </h2>
           <p className="text-lg leading-relaxed text-gray-600">
             Découvrez le monde avec notre agence et profitez d’un service
             d’excellence à la hauteur de vos attentes. Pour ce faire, nous vous
-            proposons un éventail de circuits, tels que : les USA, le Sri Lanka,
+            proposons un éventail de circuits, tels que : les USA, le Sri Lanka,
             l’Indonésie, Cuba…
           </p>
           <p className="mt-4 text-lg leading-relaxed text-gray-600">
-            Envie de prendre le temps entre les étapes ? Découvrez nos{" "}
+            Envie de prendre le temps entre les étapes ? Découvrez nos{" "}
             <Link
               href="/nos-voyages/voyages-en-train"
               className="text-primary underline underline-offset-4"

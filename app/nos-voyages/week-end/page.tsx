@@ -28,7 +28,7 @@ export default function Weekend() {
           </h2>
           <p className="text-lg leading-relaxed text-gray-600">
             Découvrez nos destinations pour un week-end et profitez d’un voyage
-            inoubliable. Londres, Rome, Barcelone, Prague... L'Europe est à
+            inoubliable. Londres, Rome, Barcelone, Prague... L’Europe est à
             portée de main pour une pause bien méritée.
           </p>
         </div>

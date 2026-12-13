@@ -269,7 +269,7 @@ export default async function ArticlePage({
             </div>
             <div>
               <p className="mb-1 text-sm font-semibold tracking-wide text-gray-500 uppercase">
-                À propos de l&apos;auteure
+                À propos de l’auteure
               </p>
               <h2 className="mb-2 font-serif text-lg font-bold text-gray-900">
                 {article.author}, conseillère voyages
@@ -283,7 +283,7 @@ export default async function ArticlePage({
                   href="/reves-de-voyages"
                   className="text-primary underline underline-offset-4"
                 >
-                  En savoir plus sur l&apos;agence
+                  En savoir plus sur l’agence
                 </Link>
                 .
               </p>
@@ -292,10 +292,10 @@ export default async function ArticlePage({
 
           <div className="mt-8 rounded-2xl border border-gray-100 bg-gray-50 p-8 text-center">
             <h2 className="mb-3 font-serif text-2xl font-bold text-gray-900">
-              Envie de partir ?
+              Envie de partir ?
             </h2>
             <p className="mx-auto mb-6 max-w-xl text-gray-600">
-              Parlons de votre projet : nous construisons avec vous un voyage
+              Parlons de votre projet : nous construisons avec vous un voyage
               sur mesure, à votre rythme et selon votre budget.
             </p>
             <Button

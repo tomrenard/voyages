@@ -27,12 +27,12 @@ export default function VoyageSurMesure() {
       <div className="container mx-auto px-4 py-16 md:py-24">
         <div className="mx-auto mb-16 max-w-4xl text-center">
           <h2 className="text-primary mb-6 font-serif text-3xl font-bold">
-            L'art du voyage personnalisé
+            L’art du voyage personnalisé
           </h2>
           <p className="mb-8 text-lg leading-relaxed text-gray-600">
             Parce que chacun a ses rêves, l’agence de voyage RÊVES DE VOYAGES
             est à l’écoute de vos envies pour créer un voyage personnalisé selon
-            votre budget et vos désirs. Nous construisons avec vous l'itinéraire
+            votre budget et vos désirs. Nous construisons avec vous l’itinéraire
             idéal, en choisissant chaque étape, chaque hébergement et chaque
             expérience.
           </p>
@@ -81,7 +81,7 @@ export default function VoyageSurMesure() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div className="space-y-6">
             <h3 className="font-serif text-2xl font-bold text-gray-900">
-              Comment ça marche ?
+              Comment ça marche ?
             </h3>
             <div className="space-y-6">
               {processSteps.map((step) => (

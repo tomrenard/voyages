@@ -40,7 +40,7 @@ const testimonials = [
   },
   {
     name: "Pierre Durand",
-    text: "Un voyage de noces inoubliable aux Maldives ! Tout était parfait, de l'avion à l'hôtel. Merci pour cette organisation sans faille.",
+    text: "Un voyage de noces inoubliable aux Maldives ! Tout était parfait, de l’avion à l’hôtel. Merci pour cette organisation sans faille.",
     date: "Il y a 1 an",
   },
 ];
@@ -89,11 +89,11 @@ export default function Avis() {
 
         <div className="mx-auto mt-16 max-w-2xl rounded-2xl bg-gray-50 p-8 text-center md:p-12">
           <h2 className="mb-3 font-serif text-2xl font-bold text-gray-900">
-            Vous avez voyagé avec nous ?
+            Vous avez voyagé avec nous ?
           </h2>
           <p className="mb-6 text-gray-600">
-            Votre expérience compte : partagez-la avec les futurs voyageurs en
-            laissant un avis sur Google. Merci pour votre confiance !
+            Votre expérience compte : partagez-la avec les futurs voyageurs en
+            laissant un avis sur Google. Merci pour votre confiance !
           </p>
           <Button
             asChild

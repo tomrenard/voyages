@@ -12,12 +12,12 @@ export const processSteps = [
   {
     step: "03",
     title: "Ajustements",
-    text: "Nous affinons ensemble le projet jusqu'à ce qu'il soit parfait.",
+    text: "Nous affinons ensemble le projet jusqu’à ce qu’il soit parfait.",
   },
   {
     step: "04",
     title: "Voyage",
-    text: "Partez l'esprit tranquille avec notre carnet de voyage et notre assistance.",
+    text: "Partez l’esprit tranquille avec notre carnet de voyage et notre assistance.",
   },
 ];
 

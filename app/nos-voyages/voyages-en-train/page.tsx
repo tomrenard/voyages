@@ -13,7 +13,7 @@ import contentTrain from "@/public/images/content-train.jpg";
 const path = "/nos-voyages/voyages-en-train";
 const title = "Voyages et circuits en train sur mesure";
 const description =
-  "Voyages et circuits en train : Orient-Express, Scandinavie, Italie, Suisse, Est canadien, Japon. Trains et hôtels dans un seul devis gratuit.";
+  "Voyages et circuits en train : Orient-Express, Scandinavie, Italie, Suisse, Est canadien, Japon. Trains et hôtels dans un seul devis gratuit.";
 const tripType = "Voyage en train";
 const devisHref = (destination?: string) =>
   `/devis?type=${encodeURIComponent(tripType)}${
@@ -56,74 +56,74 @@ const trips: {
     route: "Paris, Venise",
     duration: "4 jours / 3 nuits",
     priceFrom: 5760,
-    text: "Une nuit à bord du train de légende entre Paris et Venise : cabine boisée, dîner en voiture-restaurant, tenue habillée de rigueur. Puis deux nuits à Venise, et le retour en avion, ou l'inverse.",
+    text: "Une nuit à bord du train de légende entre Paris et Venise : cabine boisée, dîner en voiture-restaurant, tenue habillée de rigueur. Puis deux nuits à Venise, et le retour en avion, ou l’inverse.",
     included:
-      "le train en cabine historique double en pension complète, le vol retour (ou aller), les transferts à Venise, 2 nuits d'hôtel 4* avec petits déjeuners.",
+      "le train en cabine historique double en pension complète, le vol retour (ou aller), les transferts à Venise, 2 nuits d’hôtel 4* avec petits déjeuners.",
   },
   {
     title: "La boucle scandinave",
     route: "Hambourg, Stockholm, Oslo, Copenhague",
     duration: "9 jours / 8 nuits",
     priceFrom: 1710,
-    text: "Au départ de Paris, sans avion : un train de nuit vers Stockholm, le train à grande vitesse jusqu'à Oslo, une nuit en ferry vers Copenhague, puis le retour par Hambourg.",
+    text: "Au départ de Paris, sans avion : un train de nuit vers Stockholm, le train à grande vitesse jusqu’à Oslo, une nuit en ferry vers Copenhague, puis le retour par Hambourg.",
     included:
-      "les trains, le train de nuit, le ferry de nuit en cabine double, 6 nuits d'hôtel 3* en chambre double. En option : hôtels 4*, 1ʳᵉ classe.",
+      "les trains, le train de nuit, le ferry de nuit en cabine double, 6 nuits d’hôtel 3* en chambre double. En option : hôtels 4*, 1ʳᵉ classe.",
   },
   {
-    title: "L'Italie en train",
+    title: "L’Italie en train",
     route: "Venise, Florence, Rome, Naples, Cinque Terre",
-    text: "Deux ou trois villes reliées en train rapide, ou un itinéraire plus libre de la Toscane à la Ligurie, de Bologne à Venise, de Rome à la baie de Naples. L'aller peut se faire à bord de l'Orient-Express.",
+    text: "Deux ou trois villes reliées en train rapide, ou un itinéraire plus libre de la Toscane à la Ligurie, de Bologne à Venise, de Rome à la baie de Naples. L’aller peut se faire à bord de l’Orient-Express.",
   },
   {
     title: "La Suisse en train panoramique",
     route: "Glacier Express, Bernina Express",
-    text: "De grandes vitres, des viaducs et des glaciers. Les lignes de l'Albula et de la Bernina sont inscrites au patrimoine mondial de l'Unesco.",
+    text: "De grandes vitres, des viaducs et des glaciers. Les lignes de l’Albula et de la Bernina sont inscrites au patrimoine mondial de l’Unesco.",
   },
   {
-    title: "L'Est canadien de train en train",
+    title: "L’Est canadien de train en train",
     route: "Toronto, Ottawa, Montréal, Québec",
     duration: "10 jours / 8 nuits",
     priceFrom: 1930,
-    text: "Quatre villes, et le train entre chacune : la Tour CN à Toronto, le Parlement d'Ottawa, le Vieux-Port de Montréal et le Vieux-Québec fortifié.",
+    text: "Quatre villes, et le train entre chacune : la Tour CN à Toronto, le Parlement d’Ottawa, le Vieux-Port de Montréal et le Vieux-Québec fortifié.",
     included:
       "les vols France, Canada aller-retour, les trains en classe économique, les hôtels 3* en chambre double, une assistance francophone 7j/7.",
   },
   {
-    title: "Rails d'exception, le Japon en train",
+    title: "Rails d’exception, le Japon en train",
     route: "Tokyo, Nikko, Shizuoka, Kyoto, Ise, Osaka",
     duration: "19 jours / 16 nuits",
     priceFrom: 4890,
-    text: "Un itinéraire où chaque trajet est une expérience : le Spacia X vers Nikko, un train à vapeur dans les plantations de thé (selon disponibilité), le Sagano Romantic Train à Kyoto, le Shimakaze vers Ise.",
+    text: "Un itinéraire où chaque trajet est une expérience : le Spacia X vers Nikko, un train à vapeur dans les plantations de thé (selon disponibilité), le Sagano Romantic Train à Kyoto, le Shimakaze vers Ise.",
     included:
-      "les vols, les pass et billets de train, 16 nuits d'hôtel avec petits déjeuners, une cérémonie du thé, quelques repas, une assistance 7j/7.",
+      "les vols, les pass et billets de train, 16 nuits d’hôtel avec petits déjeuners, une cérémonie du thé, quelques repas, une assistance 7j/7.",
     link: { href: "/destinations/japon", label: "Voir notre page Japon" },
   },
 ];
 
 const faq = [
   {
-    question: "Pourquoi réserver un voyage en train avec une agence ?",
-    answer: `Un voyage en train demande souvent plusieurs billets, des correspondances et des hôtels près des gares. ${siteConfig.advisor} réunit tout dans un seul dossier, choisit les bons horaires et reste votre interlocutrice en cas de retard ou de grève. Vous profitez aussi des garanties d'une agence immatriculée Atout France, avec la garantie financière de l'APST.`,
+    question: "Pourquoi réserver un voyage en train avec une agence ?",
+    answer: `Un voyage en train demande souvent plusieurs billets, des correspondances et des hôtels près des gares. ${siteConfig.advisor} réunit tout dans un seul dossier, choisit les bons horaires et reste votre interlocutrice en cas de retard ou de grève. Vous profitez aussi des garanties d’une agence immatriculée Atout France, avec la garantie financière de l’APST.`,
   },
   {
-    question: "Vendez-vous des billets de train seuls ?",
+    question: "Vendez-vous des billets de train seuls ?",
     answer:
-      "Non. Le train fait toujours partie d'un voyage complet, avec les hôtels et, selon le voyage, les vols, les transferts ou les visites. C'est ce qui nous permet de tout organiser et de vous accompagner du départ au retour.",
+      "Non. Le train fait toujours partie d’un voyage complet, avec les hôtels et, selon le voyage, les vols, les transferts ou les visites. C’est ce qui nous permet de tout organiser et de vous accompagner du départ au retour.",
   },
   {
-    question: "Combien coûte un voyage en train ?",
+    question: "Combien coûte un voyage en train ?",
     answer:
-      "Comptez à partir de 1 710 € par personne pour la boucle scandinave (9 jours) et à partir de 5 760 € par personne pour l'Orient-Express (4 jours). Le prix dépend des dates, de la classe et des hôtels : nous vous envoyons un devis gratuit et détaillé.",
+      "Comptez à partir de 1 710 € par personne pour la boucle scandinave (9 jours) et à partir de 5 760 € par personne pour l’Orient-Express (4 jours). Le prix dépend des dates, de la classe et des hôtels : nous vous envoyons un devis gratuit et détaillé.",
   },
   {
-    question: "Combien de temps à l'avance faut-il réserver ?",
+    question: "Combien de temps à l’avance faut-il réserver ?",
     answer:
-      "Les trains de légende et les trains panoramiques en été partent souvent complets plusieurs mois à l'avance : mieux vaut en parler dès que vos dates se précisent. Pour un week-end en Europe, quelques semaines suffisent souvent.",
+      "Les trains de légende et les trains panoramiques en été partent souvent complets plusieurs mois à l’avance : mieux vaut en parler dès que vos dates se précisent. Pour un week-end en Europe, quelques semaines suffisent souvent.",
   },
   {
-    question: "Peut-on partir de Rennes ?",
+    question: "Peut-on partir de Rennes ?",
     answer:
-      "Oui. Les TGV relient Rennes à Paris en 1 h 30 environ, et de nombreux trains vers l'Europe partent de Paris. Nous prévoyons les correspondances, et une nuit à Paris si l'horaire l'impose.",
+      "Oui. Les TGV relient Rennes à Paris en 1 h 30 environ, et de nombreux trains vers l’Europe partent de Paris. Nous prévoyons les correspondances, et une nuit à Paris si l’horaire l’impose.",
   },
 ];
 
@@ -194,7 +194,7 @@ export default function VoyagesEnTrain() {
 
       <div className="container mx-auto px-4 py-12 md:px-8 md:py-16">
         <nav
-          aria-label="Fil d'Ariane"
+          aria-label="Fil d’Ariane"
           className="mb-12 flex flex-wrap items-center gap-1 text-sm text-gray-600"
         >
           <Link href="/" className="hover:text-primary transition-colors">
@@ -213,15 +213,14 @@ export default function VoyagesEnTrain() {
             </h2>
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-gray-700">
               <p>
-                En train, on ne saute pas d&apos;un aéroport à l&apos;autre : on
-                traverse les paysages, on arrive en plein centre-ville, et le
-                trajet devient un moment du voyage. Une belle façon de partir si
-                vous préférez éviter l&apos;avion, ou simplement prendre votre
-                temps.
+                En train, on ne saute pas d’un aéroport à l’autre : on traverse
+                les paysages, on arrive en plein centre-ville, et le trajet
+                devient un moment du voyage. Une belle façon de partir si vous
+                préférez éviter l’avion, ou simplement prendre votre temps.
               </p>
               <p>
                 {siteConfig.advisor} organise des voyages et des circuits en
-                train sur mesure : trains de légende, trains panoramiques,
+                train sur mesure : trains de légende, trains panoramiques,
                 grands voyages dont les étapes se font en train. Les trains et
                 les hôtels sont réunis dans un seul devis, avec les transferts
                 si besoin.
@@ -274,7 +273,7 @@ export default function VoyagesEnTrain() {
                 </p>
                 {trip.included && (
                   <p className="mt-3 text-sm leading-relaxed text-gray-600">
-                    <span className="font-medium text-gray-900">Compris :</span>{" "}
+                    <span className="font-medium text-gray-900">Compris :</span>{" "}
                     {trip.included}
                   </p>
                 )}
@@ -307,7 +306,7 @@ export default function VoyagesEnTrain() {
         </ol>
         <p className="mt-6 mb-20 max-w-3xl text-sm text-gray-600">
           Prix indicatifs TTC par personne, en chambre ou cabine double, selon
-          les dates et les disponibilités. Chaque voyage s&apos;adapte : durée,
+          les dates et les disponibilités. Chaque voyage s’adapte : durée,
           hôtels, classe de train.
         </p>
 

@@ -1,10 +1,11 @@
 import { Metadata } from "next";
 import { siteConfig, siteUrl } from "@/lib/site";
+import { nbsp } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Mentions Légales",
   description:
-    "Mentions légales du site Rêves de Voyages : éditeur, hébergeur, immatriculation et informations légales de l'agence de voyages.",
+    "Mentions légales du site Rêves de Voyages : éditeur, hébergeur, immatriculation et informations légales de l’agence de voyages.",
   alternates: { canonical: "/mentions-legales" },
 };
 
@@ -35,42 +36,43 @@ export default function MentionsLegales() {
                   {siteUrl}
                 </a>{" "}
                 l’identité des différents intervenants dans le cadre de sa
-                réalisation et de son suivi :
+                réalisation et de son suivi :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
-                  <strong>Dénomination</strong> : Rêves de Voyages, EURL{" "}
+                  <strong>Dénomination</strong> : Rêves de Voyages, EURL{" "}
                   {siteConfig.legalName}
                 </li>
                 <li>
-                  <strong>Forme juridique</strong> : Entreprise unipersonnelle à
-                  responsabilité limitée (EURL) au capital de {legal.capital}
+                  <strong>Forme juridique</strong> : Entreprise unipersonnelle à
+                  responsabilité limitée (EURL) au capital de{" "}
+                  {nbsp(legal.capital)}
                 </li>
                 <li>
-                  <strong>Siège social</strong> : {legal.address},{" "}
+                  <strong>Siège social</strong> : {legal.address},{" "}
                   {legal.postalCode} {legal.city}
                 </li>
                 <li>
-                  <strong>SIREN</strong> : {legal.siren}
+                  <strong>SIREN</strong> : {legal.siren}
                 </li>
                 <li>
-                  <strong>SIRET</strong> : {legal.siret}
+                  <strong>SIRET</strong> : {legal.siret}
                 </li>
                 <li>
-                  <strong>RCS</strong> : {legal.rcs}
+                  <strong>RCS</strong> : {legal.rcs}
                 </li>
                 <li>
-                  <strong>Code APE</strong> : {legal.ape} (Activités des agences
+                  <strong>Code APE</strong> : {legal.ape} (Activités des agences
                   de voyage)
                 </li>
                 <li>
-                  <strong>Téléphone</strong> : {siteConfig.phone}
+                  <strong>Téléphone</strong> : {siteConfig.phone}
                 </li>
                 <li>
-                  <strong>Email</strong> : {siteConfig.email}
+                  <strong>Email</strong> : {siteConfig.email}
                 </li>
                 <li>
-                  <strong>Directrice de la publication</strong> : Véronique
+                  <strong>Directrice de la publication</strong> : Véronique
                   Guyomard
                 </li>
               </ul>
@@ -84,21 +86,21 @@ export default function MentionsLegales() {
             <div className="space-y-2 leading-relaxed text-gray-600">
               <p>
                 Conformément au Code du tourisme, l’agence exerce son activité
-                sous les références suivantes :
+                sous les références suivantes :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
-                  <strong>Immatriculation Atout France</strong> :{" "}
+                  <strong>Immatriculation Atout France</strong> :{" "}
                   {legal.atoutFrance}
                 </li>
                 <li>
-                  <strong>Garantie financière</strong> : {legal.guarantee}
+                  <strong>Garantie financière</strong> : {legal.guarantee}
                 </li>
                 <li>
                   <strong>
                     Assurance responsabilité civile professionnelle
-                  </strong>{" "}
-                  : {legal.insurance}
+                  </strong>
+                  {"\u00a0"}: {legal.insurance}
                 </li>
               </ul>
             </div>
@@ -190,7 +192,7 @@ export default function MentionsLegales() {
                 de réponse satisfaisante dans un délai de 60 jours, vous pouvez
                 saisir gratuitement le médiateur du Tourisme et du Voyage, dont
                 les coordonnées et modalités de saisine sont disponibles sur son
-                site :
+                site :
               </p>
               <ul className="mt-2 list-inside list-disc space-y-1 pl-4">
                 <li>
@@ -210,7 +212,7 @@ export default function MentionsLegales() {
               </ul>
               <p>
                 Vous pouvez également utiliser la plateforme européenne de
-                règlement en ligne des litiges :{" "}
+                règlement en ligne des litiges :{" "}
                 <a
                   href="https://ec.europa.eu/consumers/odr/"
                   className="text-primary underline underline-offset-4"

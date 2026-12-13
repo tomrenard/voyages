@@ -33,14 +33,14 @@ export function TestimonialsSection() {
         <p className="eyebrow">Ils ont voyagé avec nous</p>
         <h2 className="sr-only">Avis de nos voyageurs</h2>
         <figure className="mt-8 max-w-5xl">
-          <div className="flex gap-1" role="img" aria-label="Note : 5 sur 5">
+          <div className="flex gap-1" role="img" aria-label="Note : 5 sur 5">
             {[...Array(5)].map((_, i) => (
               <Star key={i} className="text-primary fill-primary h-4 w-4" />
             ))}
           </div>
           <blockquote className="mt-6 !shadow-none">
             <p className="font-serif text-3xl leading-snug text-gray-900 md:text-5xl md:leading-tight">
-              « {featured.text} »
+              « {featured.text} »
             </p>
           </blockquote>
           <figcaption className="mt-6 text-sm tracking-wide text-gray-600 uppercase">
@@ -56,7 +56,7 @@ export function TestimonialsSection() {
             >
               <blockquote className="!shadow-none">
                 <p className="leading-relaxed text-gray-700">
-                  « {testimonial.text} »
+                  « {testimonial.text} »
                 </p>
               </blockquote>
               <figcaption className="mt-4 text-xs tracking-wide text-gray-600 uppercase">

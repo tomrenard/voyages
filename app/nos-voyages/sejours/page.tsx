@@ -30,7 +30,7 @@ export default function Sejours() {
             RÊVES DE VOYAGES vous propose une grande sélection de séjours longue
             ou courte durée dédiée à satisfaire tous les goûts et les budgets.
             Hôtels de charme, clubs tout inclus ou resorts de luxe, nous avons
-            l'adresse qu'il vous faut.
+            l’adresse qu’il vous faut.
           </p>
         </div>
 
@@ -38,7 +38,7 @@ export default function Sejours() {
           {[
             {
               icon: Sun,
-              title: "Soleil d'hiver",
+              title: "Soleil d’hiver",
               text: "Cap vers la chaleur quand il fait froid ici.",
             },
             {

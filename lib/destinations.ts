@@ -32,37 +32,37 @@ export const coupsDeCoeur: Destination[] = [
     slug: "new-york",
     title: "New York",
     blurb:
-      "La ville qui ne dort jamais : gratte-ciel vertigineux, quartiers bouillonnants et énergie unique. L'escapade urbaine par excellence.",
+      "La ville qui ne dort jamais : gratte-ciel vertigineux, quartiers bouillonnants et énergie unique. L’escapade urbaine par excellence.",
     image: coupNewYork,
     imageAlt:
-      "Les gratte-ciel de Lower Manhattan et le One World Trade Center au soleil couchant, vus depuis l'Hudson",
+      "Les gratte-ciel de Lower Manhattan et le One World Trade Center au soleil couchant, vus depuis l’Hudson",
   },
   {
     slug: "sicile-orientale",
     title: "Sicile orientale",
     blurb:
-      "Entre l'Etna, les villages baroques de Taormine et Syracuse et une cuisine généreuse : la Méditerranée dans ce qu'elle a de plus authentique.",
+      "Entre l’Etna, les villages baroques de Taormine et Syracuse et une cuisine généreuse : la Méditerranée dans ce qu’elle a de plus authentique.",
     image: coupSicile,
     imageAlt:
-      "Le théâtre antique de Taormine avec l'Etna enneigé en arrière-plan, en Sicile",
+      "Le théâtre antique de Taormine avec l’Etna enneigé en arrière-plan, en Sicile",
   },
   {
     slug: "vietnam",
     title: "Vietnam",
     blurb:
-      "Des rizières en terrasse à la baie d'Halong, un voyage haut en couleurs au cœur de paysages spectaculaires et d'une culture chaleureuse.",
+      "Des rizières en terrasse à la baie d’Halong, un voyage haut en couleurs au cœur de paysages spectaculaires et d’une culture chaleureuse.",
     image: coupVietnam,
     imageAlt:
-      "Les îlots karstiques de la baie d'Halong vus du ciel, au Vietnam",
+      "Les îlots karstiques de la baie d’Halong vus du ciel, au Vietnam",
   },
   {
     slug: "australie",
     title: "Australie",
     blurb:
-      "Grands espaces, faune fascinante et villes au bord de l'océan : un voyage au long cours pour les amoureux de nature et d'aventure.",
+      "Grands espaces, faune fascinante et villes au bord de l’océan : un voyage au long cours pour les amoureux de nature et d’aventure.",
     image: coupAustralie,
     imageAlt:
-      "Le monolithe d'Uluru au soleil couchant, au cœur du désert australien",
+      "Le monolithe d’Uluru au soleil couchant, au cœur du désert australien",
   },
   {
     slug: "polynesie-francaise",
@@ -77,7 +77,7 @@ export const coupsDeCoeur: Destination[] = [
     slug: "croisiere-sur-le-nil",
     title: "Croisière sur le Nil",
     blurb:
-      "Remontez le fil de l'Histoire entre temples millénaires et felouques, au rythme paisible du plus célèbre fleuve d'Égypte.",
+      "Remontez le fil de l’Histoire entre temples millénaires et felouques, au rythme paisible du plus célèbre fleuve d’Égypte.",
     image: coupNil,
     imageAlt: "Felouques naviguant sur le Nil au coucher du soleil, à Assouan",
   },
@@ -93,10 +93,10 @@ export const autresDestinations: Destination[] = [
     slug: "ile-maurice",
     title: "Île Maurice",
     blurb:
-      "Plages de sable blanc, lagons émeraude et douceur créole : l'île de l'hospitalité par excellence, idéale en séjour comme en voyage de noces.",
+      "Plages de sable blanc, lagons émeraude et douceur créole : l’île de l’hospitalité par excellence, idéale en séjour comme en voyage de noces.",
     image: destMaurice,
     imageAlt:
-      "Le Morne Brabant et sa plage dans la lumière du matin, à l'île Maurice",
+      "Le Morne Brabant et sa plage dans la lumière du matin, à l’île Maurice",
   },
   {
     slug: "seychelles",
@@ -129,7 +129,7 @@ export const autresDestinations: Destination[] = [
     slug: "grece",
     title: "Grèce",
     blurb:
-      "Villages blancs des Cyclades, criques turquoise et sites antiques : la Grèce se vit d'île en île, entre baignades, tavernes et histoire.",
+      "Villages blancs des Cyclades, criques turquoise et sites antiques : la Grèce se vit d’île en île, entre baignades, tavernes et histoire.",
     image: destGrece,
     imageAlt:
       "Le monastère de la Sainte-Trinité perché sur un rocher des Météores, en Grèce",

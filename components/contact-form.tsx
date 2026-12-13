@@ -54,7 +54,7 @@ export function ContactForm() {
       >
         <CheckCircle2 className="text-primary mb-4 h-14 w-14" />
         <h3 className="mb-2 font-serif text-2xl font-bold text-gray-900">
-          Message envoyé, merci !
+          Message envoyé, merci !
         </h3>
         <p className="max-w-md text-gray-600">
           Nous avons bien reçu votre demande et reviendrons vers vous dans les

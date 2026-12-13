@@ -3,6 +3,7 @@ import { PageHeader } from "@/components/page-header";
 import { Metadata } from "next";
 import { allDestinations } from "@/lib/destinations";
 import { articles } from "@/lib/articles";
+import { nbsp } from "@/lib/utils";
 import heroBg from "@/public/images/hero-bg.jpg";
 
 export const metadata: Metadata = {
@@ -153,7 +154,7 @@ export default function PlanDuSite() {
                       href={`/actualites/${item.slug}`}
                       className="hover:text-primary text-gray-600 transition-colors"
                     >
-                      {item.title}
+                      {nbsp(item.title)}
                     </Link>
                   </li>
                 ))}

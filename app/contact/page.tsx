@@ -8,7 +8,7 @@ import heroContact from "@/public/images/hero-contact.jpg";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contactez Rêves de Voyages pour préparer votre prochain voyage : devis gratuit, conseil sur mesure, sur rendez-vous, par téléphone ou en visioconférence.",
+    "Contactez Rêves de Voyages pour préparer votre prochain voyage : devis gratuit, conseil sur mesure, sur rendez-vous, par téléphone ou en visioconférence.",
   alternates: { canonical: "/contact" },
 };
 
@@ -40,7 +40,7 @@ export default function Contact() {
     <div className="flex min-h-screen flex-col">
       <PageHeader
         title="Contactez-nous"
-        subtitle="Prêt à réaliser votre rêve ? Discutons de votre projet."
+        subtitle="Prêt à réaliser votre rêve ? Discutons de votre projet."
         backgroundImage={heroContact}
       />
 

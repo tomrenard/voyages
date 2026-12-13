@@ -100,7 +100,7 @@ export async function POST(request: Request) {
   if (!process.env.RESEND_API_KEY) {
     console.error("RESEND_API_KEY is not configured.");
     return NextResponse.json(
-      { error: "Le service d'envoi est momentanément indisponible." },
+      { error: "Le service d’envoi est momentanément indisponible." },
       { status: 500 },
     );
   }
@@ -142,11 +142,11 @@ export async function POST(request: Request) {
       from,
       to,
       replyTo: email,
-      subject: `Demande de devis : ${destination}, ${fullName}`,
+      subject: `Demande de devis : ${destination}, ${fullName}`,
       text: [
-        ...rows.map(([label, value]) => `${label} : ${value}`),
+        ...rows.map(([label, value]) => `${label} : ${value}`),
         "",
-        "Envies / précisions :",
+        "Envies / précisions :",
         message || "(non renseigné)",
       ].join("\n"),
       html: `
@@ -159,7 +159,7 @@ export async function POST(request: Request) {
             )
             .join("")}
         </table>
-        <p><strong>Envies / précisions :</strong></p>
+        <p><strong>Envies / précisions :</strong></p>
         <p>${escapeHtml(message || "(non renseigné)").replace(/\n/g, "<br>")}</p>
       `,
     });
@@ -167,7 +167,7 @@ export async function POST(request: Request) {
     if (error) {
       console.error("Resend error:", error);
       return NextResponse.json(
-        { error: "L'envoi a échoué. Merci de réessayer." },
+        { error: "L’envoi a échoué. Merci de réessayer." },
         { status: 502 },
       );
     }

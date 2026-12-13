@@ -7,7 +7,7 @@ import heroCoupsDeCoeur from "@/public/images/hero-coups-de-coeur.jpg";
 export const metadata: Metadata = {
   title: "Nos Coups de Cœur",
   description:
-    "Les destinations coups de cœur de Rêves de Voyages : New York, la Sicile orientale, le Vietnam, l'Australie, la Polynésie et la croisière sur le Nil.",
+    "Les destinations coups de cœur de Rêves de Voyages : New York, la Sicile orientale, le Vietnam, l’Australie, la Polynésie et la croisière sur le Nil.",
   alternates: { canonical: "/nos-coups-de-coeur" },
 };
 
@@ -35,10 +35,9 @@ export default function NosCoupsDeCoeur() {
         </div>
 
         <section className="mt-28 border-t border-gray-300 pt-16">
-          <p className="eyebrow">Envie d&apos;ailleurs ?</p>
+          <p className="eyebrow">Envie d’ailleurs ?</p>
           <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-tight text-gray-900 md:text-5xl">
-            D&apos;autres destinations que nous connaissons sur le bout des
-            doigts
+            D’autres destinations que nous connaissons sur le bout des doigts
           </h2>
           <div className="mt-12 grid grid-cols-1 gap-x-8 gap-y-16 md:grid-cols-2 lg:grid-cols-3">
             {autresDestinations.map((destination) => (
