@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
-import { MapPin, ShieldCheck, Video, Star } from "lucide-react";
+import { MapPin, ShieldCheck, Video } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import { coupsDeCoeur } from "@/lib/destinations";
 import heroNew from "@/public/images/hero-new.jpg";
@@ -160,35 +160,6 @@ export default function AgenceDeVoyagesRennes() {
               </Link>
             ))}
           </div>
-        </div>
-
-        {/* Social proof */}
-        <div className="mb-20 rounded-2xl bg-gray-50 p-8 text-center md:p-12">
-          <div className="mb-4 flex justify-center gap-1">
-            {Array.from({ length: 5 }).map((_, i) => (
-              <Star
-                key={i}
-                className="text-primary h-6 w-6 fill-current"
-                aria-hidden
-              />
-            ))}
-          </div>
-          <blockquote className="mx-auto max-w-3xl">
-            <p className="mb-4 font-serif text-xl text-gray-700 italic">
-              « Une agence à taille humaine où l’on se sent écouté. Véronique a
-              organisé notre voyage de A à Z avec un professionnalisme rare.
-              Nous recommandons les yeux fermés ! »
-            </p>
-            <footer className="text-sm text-gray-500">
-              Un couple de voyageurs rennais ·{" "}
-              <Link
-                href="/avis"
-                className="text-primary underline underline-offset-4"
-              >
-                lire tous les avis
-              </Link>
-            </footer>
-          </blockquote>
         </div>
 
         {/* FAQ */}

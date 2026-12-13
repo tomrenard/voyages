@@ -33,10 +33,6 @@ const testimonials = [
     name: "Martine Lefevre",
     text: "Excellents conseils sur la destination en fonction du budget et de la saison, des coutumes locales ainsi que des visites incontournables. Je recommande Véronique et Vanessa de rêves de voyage à Bruz",
   },
-  {
-    name: "Pierre Durand",
-    text: "Un voyage de noces inoubliable aux Maldives ! Tout était parfait, de l’avion à l’hôtel. Merci pour cette organisation sans faille.",
-  },
 ];
 
 export default function Avis() {
